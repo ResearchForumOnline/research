@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 36,
+    "manuscript": 37,
     "manuscript-companion": 2,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 128,
+    "reproducibility-artifact": 136,
     "source-ledger": 2
   },
-  "file_count": 205,
+  "file_count": 214,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -140,6 +140,18 @@
       "category": "reproducibility-artifact",
       "bytes": 888,
       "sha256": "c81c7b3594c5c1060ba824051994af71dc1fd57f6cab04f05d063e72340e86a3"
+    },
+    {
+      "path": "artifacts/evidence-ledger-audit-2026/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 1023,
+      "sha256": "0c71cff8d06fdff9a255e6e784744806a5f7eece8f49f6a9bb62c8e685a044ba"
+    },
+    {
+      "path": "artifacts/evidence-ledger-audit-2026/audit.py",
+      "category": "reproducibility-artifact",
+      "bytes": 2498,
+      "sha256": "a25acb9409a0db11c9ddaabd13fac1ee7d986e0ad4825eee7fdf40de797fcf0f"
     },
     {
       "path": "artifacts/offline-circuit-protocol-1.0/AI_ASSISTANCE.md",
@@ -418,6 +430,42 @@
       "category": "reproducibility-artifact",
       "bytes": 863,
       "sha256": "aff188ab7afc59182bc7dc6aa903690ca34d7e56d1974537699fab6e421e43b4"
+    },
+    {
+      "path": "artifacts/phyllotaxis-explorer-2026/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 1410,
+      "sha256": "b6dc23f4f65b9cd0541d8988cf63d9cc5aef814884f4381ae635f760ff5cb7d7"
+    },
+    {
+      "path": "artifacts/phyllotaxis-explorer-2026/app.mjs",
+      "category": "reproducibility-artifact",
+      "bytes": 3722,
+      "sha256": "b0118c885a072ea95a875935b9773db2599cd6761199172cada735c8f13fdaf4"
+    },
+    {
+      "path": "artifacts/phyllotaxis-explorer-2026/index.html",
+      "category": "reproducibility-artifact",
+      "bytes": 4379,
+      "sha256": "a945510bcf418831f75bff44ce22c6ccf2c3dc49a32de4b0039363aa7bfd5f4c"
+    },
+    {
+      "path": "artifacts/phyllotaxis-explorer-2026/model.mjs",
+      "category": "reproducibility-artifact",
+      "bytes": 1860,
+      "sha256": "afbae7c52bdca4542e853431681a37c30cc12495fd2c242a1d2db2cfa988905d"
+    },
+    {
+      "path": "artifacts/phyllotaxis-explorer-2026/model.test.mjs",
+      "category": "reproducibility-artifact",
+      "bytes": 1608,
+      "sha256": "2991884e59851b76d8490e130dca54bd5f8a28df570686ca8219cd703076726a"
+    },
+    {
+      "path": "artifacts/phyllotaxis-explorer-2026/style.css",
+      "category": "reproducibility-artifact",
+      "bytes": 2917,
+      "sha256": "f296583f0047a55cef9dbc69ed51730294705c4056ae97147e3c668db0b1c439"
     },
     {
       "path": "artifacts/phyllotaxis-spacing-2026/README.md",
@@ -1123,6 +1171,15 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-08-18",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/evidence-ledger-duplicate-audit-2026.md",
+      "category": "manuscript",
+      "bytes": 3795,
+      "sha256": "1ec51c76449536f37ecc3cbe80130daf34e12483ff8b22803b4ef5a96c3bf9fe",
+      "title": "When a Citation Row Is Counted Twice",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-07"
     },
     {
       "path": "papers/flower-patterns-synthetic-spacing-2026.md",

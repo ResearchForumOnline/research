@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phyllotaxis Explorer | TalkToAI</title>
+  <meta name="description" content="Explore how changing the angle between points changes synthetic spiral patterns and nearest-neighbour spacing.">
+  <link rel="canonical" href="https://talktoai.org/tools/phyllotaxis/">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="bar"><nav class="wrap" aria-label="Site">
+    <a class="brand" href="https://talktoai.org/about/">TalkToAI Research</a>
+    <a href="https://github.com/sponsors/ResearchForumOnline">Sponsor on GitHub</a>
+  </nav></header>
+  <main class="wrap">
+    <header class="intro">
+      <h1>Phyllotaxis Explorer</h1>
+      <p>Change the angle between consecutive points and compare the resulting pattern with the golden angle. Both patterns use the same number of points and radial scale.</p>
+    </header>
+
+    <form id="controls" class="panel">
+      <div class="inputs">
+        <label>Angle in degrees <input id="angle" type="number" value="140" min="0" max="360" step="any" required></label>
+        <label>Number of points <input id="count" type="number" value="200" min="12" max="600" step="1" required></label>
+        <button class="primary" type="submit">Update comparison</button>
+      </div>
+      <div class="presets" aria-label="Preset angles">
+        <button type="button" data-angle="90">90°</button>
+        <button type="button" data-angle="137">137°</button>
+        <button type="button" data-angle="140">140°</button>
+        <button type="button" data-angle="golden">Golden angle</button>
+      </div>
+    </form>
+    <p id="feedback" class="feedback" role="status"></p>
+    <noscript><p>Enable JavaScript to run the comparison. To reproduce it in Python, use the reference code linked below.</p></noscript>
+
+    <div class="visuals" aria-label="Synthetic patterns">
+      <figure class="panel"><figcaption>Your angle</figcaption><canvas id="selected-plot" width="330" height="330" role="img" aria-label="Point pattern at the selected angle. A numeric comparison follows."></canvas></figure>
+      <figure class="panel"><figcaption>Golden angle <span>≈ 137.507764°</span></figcaption><canvas id="reference-plot" width="330" height="330" role="img" aria-label="Point pattern at the golden angle. A numeric comparison follows."></canvas></figure>
+    </div>
+    <p class="legend"><span aria-hidden="true"></span> One closest pair is highlighted in each plot.</p>
+
+    <section class="panel results">
+      <h2>Nearest-neighbour spacing</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>Distances in model units</caption>
+          <thead><tr><th scope="col">Pattern</th><th scope="col">Angle (°)</th><th scope="col">Closest pair</th><th scope="col">Mean nearest</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Your angle</th><td id="selected-angle">—</td><td id="selected-minimum">—</td><td id="selected-mean">—</td></tr>
+            <tr><th scope="row">Golden angle</th><td>137.507764</td><td id="reference-minimum">—</td><td id="reference-mean">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <button id="download" type="button" disabled>Download comparison CSV</button>
+    </section>
+
+    <section class="methods">
+      <h2>How the model works</h2>
+      <p>Point <var>i</var> sits at radius √(<var>i</var> + 0.5) and angle <var>i</var> × the chosen turn, starting at <var>i</var> = 0. The closest-pair value is the shortest straight-line distance between any two points. The mean nearest value averages each point’s distance to its closest neighbour.</p>
+      <p>This is a synthetic geometry exercise in arbitrary units. The comparison covers the angles and point count you choose. Measured sunflower heads show a range of patterns. <a href="https://doi.org/10.1098/rsos.160091">Sunflower study</a></p>
+      <p><a href="https://github.com/ResearchForumOnline/research/blob/main/papers/flower-patterns-synthetic-spacing-2026.md">Read the working paper</a> · <a href="https://github.com/ResearchForumOnline/research/tree/main/artifacts/phyllotaxis-explorer-2026">Get the MIT-licensed source</a></p>
+    </section>
+  </main>
+</body>
+</html>

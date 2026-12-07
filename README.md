@@ -37,6 +37,11 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### Reproducible teaching examples (7 December 2026)
+
+- [Evidence Ledger Audit](papers/evidence-ledger-duplicate-audit-2026.md) uses synthetic records to illustrate why repeated rows and locator coverage answer different questions.
+- [Phyllotaxis Explorer](artifacts/phyllotaxis-explorer-2026/README.md) is a browser companion to the synthetic spacing paper. Compare angles at a shared point count and export the numerical results.
+
 ### Recovered forum ideas: new research protocols (7 December 2026)
 
 Five independent working papers revisit ideas found in recovered ResearchForumOnline forum posts. Three propose studies without new experiments; one reports a reproducible synthetic calculation rather than observations of flowers, and one provides theoretical electromagnetic calculations without device measurements. They disclose AI assistance, prior work, limitations and the unverified provenance of the original posts. None republishes the forum text, database or private messages.
