@@ -2,6 +2,8 @@
 
 Preserved public research papers, mathematical specifications and reproducibility artifacts by Shafaet Brady Hussain and identified contributors. GitHub is the durable publication location; former hosted services are not required to read this repository.
 
+[Start with runnable examples](docs/START_HERE.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
+
 [Reuse rights](LICENSE.md): the author's original manuscripts are CC BY 4.0 and original reproducibility code and maintenance tools are MIT. Third-party material, separately licensed applications and existing notices keep their own terms. The [research catalog](docs/OPEN_RESEARCH.md) distinguishes papers, reference implementations and full applications.
 
 This repo is designed for clean, citeable public work:

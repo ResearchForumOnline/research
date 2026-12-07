@@ -1,0 +1,31 @@
+# Start with the research you can run
+
+This archive brings together working papers, code, fixtures and evaluations by Shafaet Brady Hussain. Use the paths below to find an example for a class, a review or an independent reproduction.
+
+| If you want to… | Start here | What you can check |
+| --- | --- | --- |
+| Reproduce a result with standard Python | [Flower Patterns Revisited](../papers/flower-patterns-synthetic-spacing-2026.md) and [source](../artifacts/phyllotaxis-spacing-2026/README.md) | Recompute the nearest-neighbour distances for three synthetic arrangements of 200 points. Change the angle or point count and compare how the results move. |
+| Check an offline quantum-circuit benchmark | [Offline Circuit Research Protocol](../artifacts/offline-circuit-protocol-1.0/README.md) | Verify file hashes, reproduce the expected distributions for ten circuits, and run checks for bit ordering and fixture integrity. The results come from an exact local simulator. |
+| Trace a literature outline to source notes | [Paper Creator Research Demo](https://github.com/ResearchForumOnline/paper-creator-research-demo) | Run the local Node.js demo and follow the evidence ledger to the source IDs behind the outline. The example operates on curated notes and metadata. |
+| Design an AI reliability evaluation | [Tool-protocol reliability](../papers/tool-protocol-reliability-local-models-2026.md) and [selective answering under domain shift](../papers/selective-answering-domain-shift-2026.md) | Compare tool-call failure categories and design an answer-or-abstain evaluation that reports coverage alongside error. The selective-answering paper is a proposed study. |
+
+## Reproduce two examples
+
+Clone this repository and use Python 3.10 or later. Run each command from the repository root.
+
+```console
+python artifacts/phyllotaxis-spacing-2026/spacing.py
+python artifacts/offline-circuit-protocol-1.0/verify_release.py
+python artifacts/offline-circuit-protocol-1.0/protocol.py
+```
+
+The spacing script prints three CSV data rows. The circuit commands check the package hashes and report ten local circuits with zero external jobs. Each artifact's README explains the test commands and how to interpret the output.
+
+## Cite, review and contribute
+
+- Cite the specific paper or artifact you used. Include the release tag or commit when reproducing code. Use the [repository citation](../CITATION.cff) for the archive as a whole and the artifact's own citation file where available.
+- Use the [research and reuse catalog](OPEN_RESEARCH.md) to check whether an item is a proposal, a working paper, a source release or an evaluation. Follow its applicable licence and attribution notices.
+- If an example behaves differently on your machine, [open a research issue](https://github.com/ResearchForumOnline/research/issues/new) with the artifact, commit, Python or Node.js version, and expected and observed outcomes.
+- [Sponsor the work](https://github.com/sponsors/ResearchForumOnline) to help maintain public examples, documentation and reproducibility checks.
+
+Browse the [full research index](../README.md) for more papers and supporting software.

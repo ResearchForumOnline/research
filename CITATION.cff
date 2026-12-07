@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this record for the archive as a whole. For individual papers and artifacts, use their own citation and include the version or commit you used."
+title: "ResearchForumOnline Research Archive"
+type: dataset
+authors:
+  - family-names: Hussain
+    given-names: Shafaet Brady
+url: "https://github.com/ResearchForumOnline/research"
+abstract: "A public collection of working papers, benchmark notes, and reproducibility artifacts. Individual works retain their own authorship and reuse terms."
