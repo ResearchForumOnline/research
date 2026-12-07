@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 33,
+    "manuscript": 35,
     "manuscript-companion": 2,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 125,
+    "reproducibility-artifact": 128,
     "source-ledger": 2
   },
-  "file_count": 199,
+  "file_count": 204,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -418,6 +418,24 @@
       "category": "reproducibility-artifact",
       "bytes": 863,
       "sha256": "aff188ab7afc59182bc7dc6aa903690ca34d7e56d1974537699fab6e421e43b4"
+    },
+    {
+      "path": "artifacts/phyllotaxis-spacing-2026/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 788,
+      "sha256": "cc97aa22988af52b6c01f54e916753705829907cf068e60868d01d99e0e040f9"
+    },
+    {
+      "path": "artifacts/phyllotaxis-spacing-2026/spacing.py",
+      "category": "reproducibility-artifact",
+      "bytes": 1197,
+      "sha256": "11fc0654ceb8f9907f505c105dc050d06b21e303c927c6bf6801c27ba6c9aa84"
+    },
+    {
+      "path": "artifacts/phyllotaxis-spacing-2026/test_spacing.py",
+      "category": "reproducibility-artifact",
+      "bytes": 904,
+      "sha256": "eaa9b003983264fc5d34643e388585bb60e31a498f110ac5f821a98fb86d2b43"
     },
     {
       "path": "artifacts/probability-goodness-routing-1.0/CITATION.cff",
@@ -1059,6 +1077,16 @@
       "license": "CC BY 4.0"
     },
     {
+      "path": "papers/ai-assisted-rewriting-finetuning-protocol-2026.md",
+      "category": "manuscript",
+      "bytes": 13705,
+      "sha256": "972988c988ace298ae6e7ce3597652546c402060cdb2746f9c1f499d49139b39",
+      "title": "AI-Assisted Rewriting for Language-Model Fine-Tuning: A Controlled Evaluation Protocol",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-07",
+      "license": "CC BY 4.0 for the author's original manuscript"
+    },
+    {
       "path": "papers/bio-digital-research-boundaries.md",
       "category": "manuscript",
       "bytes": 9395,
@@ -1095,6 +1123,16 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-08-18",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/flower-patterns-synthetic-spacing-2026.md",
+      "category": "manuscript",
+      "bytes": 5383,
+      "sha256": "c1caa01ec3e47b5344b52b7a68ce008d9fea56d3989cdf4cf52c2c3535bc50fe",
+      "title": "Flower Patterns Revisited: A Reproducible Study of Synthetic Spiral Spacing",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-07",
+      "license": "CC BY 4.0 for the author's original manuscript; MIT for reference code"
     },
     {
       "path": "papers/formatted/Cymatics-Zero-Platform-Evaluation-1.0-Shafaet-Brady-Hussain.docx",
