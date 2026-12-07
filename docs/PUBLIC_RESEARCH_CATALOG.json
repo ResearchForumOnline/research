@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 35,
+    "manuscript": 36,
     "manuscript-companion": 2,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 128,
     "source-ledger": 2
   },
-  "file_count": 204,
+  "file_count": 205,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1328,6 +1328,16 @@
       "bytes": 9328,
       "sha256": "e8a8711b0ba9f32eb7d2b5a174560a6e628be36df8651cca91e3a175421bf09b",
       "title": "Information Gravity Revisited: A Controlled Test of Training-Data Diversity",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-07",
+      "license": "CC BY 4.0 for the author's original manuscript"
+    },
+    {
+      "path": "papers/led-wifi-frequency-measurement-2026.md",
+      "category": "manuscript",
+      "bytes": 8794,
+      "sha256": "1d0cd5cf485b29c9e9b7398e08a859b5fb1db62a6924f79a4da3eaaf73bd24f9",
+      "title": "LED Light and Wi-Fi Signals: A Quantitative Comparison of Frequency, Photon Energy and Measurement",
       "author": "Shafaet Brady Hussain",
       "date": "2026-12-07",
       "license": "CC BY 4.0 for the author's original manuscript"

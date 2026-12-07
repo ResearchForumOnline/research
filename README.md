@@ -37,12 +37,13 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ### Recovered forum ideas: new research protocols (7 December 2026)
 
-Four independent working papers revisit ideas found in recovered ResearchForumOnline forum posts. Three propose studies without new experiments; one reports a reproducible synthetic calculation rather than observations of flowers. They disclose AI assistance, prior work, limitations and the unverified provenance of the original posts. None republishes the forum text, database or private messages.
+Five independent working papers revisit ideas found in recovered ResearchForumOnline forum posts. Three propose studies without new experiments; one reports a reproducible synthetic calculation rather than observations of flowers, and one provides theoretical electromagnetic calculations without device measurements. They disclose AI assistance, prior work, limitations and the unverified provenance of the original posts. None republishes the forum text, database or private messages.
 
 - [Information Gravity Revisited](papers/information-gravity-controlled-data-diversity-2026.md) turns a historical data-mixture idea into a proposed controlled language-model training comparison.
 - [When Should an AI Assistant Answer?](papers/selective-answering-domain-shift-2026.md) proposes how to evaluate answer-or-abstain decisions and their trade-offs under distribution shift.
 - [AI-Assisted Rewriting for Fine-Tuning](papers/ai-assisted-rewriting-finetuning-protocol-2026.md) proposes a controlled comparison with original examples; no model training has been run.
 - [Flower Patterns Revisited](papers/flower-patterns-synthetic-spacing-2026.md) presents a reproducible synthetic geometry calculation, not biological observations.
+- [LED Light and Wi-Fi Signals](papers/led-wifi-frequency-measurement-2026.md) explains photon energy and proposes a measurement approach; it reports no device measurements or health conclusions.
 
 
 ### Offline Circuit Research Protocol 1.0 (23 October 2026)
