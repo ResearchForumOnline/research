@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 31,
+    "manuscript": 33,
     "manuscript-companion": 2,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 125,
     "source-ledger": 2
   },
-  "file_count": 197,
+  "file_count": 199,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1285,6 +1285,16 @@
       "archive_rights_evidence": "papers/research-forum-corpus-synthesis-2026.md"
     },
     {
+      "path": "papers/information-gravity-controlled-data-diversity-2026.md",
+      "category": "manuscript",
+      "bytes": 9328,
+      "sha256": "e8a8711b0ba9f32eb7d2b5a174560a6e628be36df8651cca91e3a175421bf09b",
+      "title": "Information Gravity Revisited: A Controlled Test of Training-Data Diversity",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-07",
+      "license": "CC BY 4.0 for the author's original manuscript"
+    },
+    {
       "path": "papers/local-llm-serving-path-benchmark-2026-07-26.md",
       "category": "manuscript",
       "bytes": 8103,
@@ -1367,6 +1377,16 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-09-27",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/selective-answering-domain-shift-2026.md",
+      "category": "manuscript",
+      "bytes": 11976,
+      "sha256": "8228a4e252e987091f300becb63638450ee08e4ad027ffaea55f36479cc3fbc6",
+      "title": "When Should an AI Assistant Answer? A Protocol for Selective Responses Under Domain Shift",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-07",
+      "license": "CC BY 4.0 for the author’s original manuscript"
     },
     {
       "path": "papers/shafire-openzero-local-benchmark-2026-07-08.md",
