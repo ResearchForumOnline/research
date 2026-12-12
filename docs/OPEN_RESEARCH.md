@@ -13,6 +13,7 @@ implementation and a complete application are different research outputs.
 | Research output | Public location | Scope |
 | --- | --- | --- |
 | Zero Boundary Algebra 1.1 | [Manuscript](../papers/zero-boundary-algebra-formal-specification-1.1.md) and [reference artifacts](../artifacts/zba-1.1/) | Typed state calculus, executable reference and published evaluation |
+| Zero Boundary Algebra and repeated resets | [Working draft](../papers/zba-phase-reset-0.1.md) and [offline verifier](../artifacts/zba-phase-reset-0.1/README.md) | Algebraic extension with a total phase permutation, proofs, reduced exhaustive checks and a formula-derived 36-state census |
 | Boundary completion and cycle memory | [Original paper index](../papers/zba-boundary-completion-cycle-memory-0.1.md) | Preserved supplied PDF, working draft and its disclosures |
 | Reset compatibility | [Paper and proofs](../papers/zba-reset-compatibility-0.1.md) and [reproducibility package](../artifacts/zba-reset-compatibility-0.1/) | Transformation monoids, exhaustive small cases and validator synthesis |
 | Historical ZeroThink architecture | [Original architecture paper](../papers/zerothink-reproducible-architecture-1.0.md), [reference artifacts](../artifacts/zerothink-architecture-1.0/) and [formatted originals](../papers/formatted/) | Dated service architecture and evaluation evidence; these documents do not contain the full original hosted application |

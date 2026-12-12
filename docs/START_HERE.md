@@ -4,6 +4,7 @@ This archive brings together working papers, code, fixtures and evaluations by S
 
 | If you want to… | Start here | What you can check |
 | --- | --- | --- |
+| Test a Zero Boundary Algebra validator | [Repeated resets](../papers/zba-phase-reset-0.1.md) and [Python verifier](../artifacts/zba-phase-reset-0.1/README.md) | Enter a 36-bit rule and find the shortest sequence that sends all states to one destination, if one exists. |
 | Reproduce a result with standard Python | [Flower Patterns Revisited](../papers/flower-patterns-synthetic-spacing-2026.md) and [source](../artifacts/phyllotaxis-spacing-2026/README.md) | Recompute the nearest-neighbour distances for three synthetic arrangements of 200 points. Change the angle or point count and compare how the results move. |
 | Check an offline quantum-circuit benchmark | [Offline Circuit Research Protocol](../artifacts/offline-circuit-protocol-1.0/README.md) | Verify file hashes, reproduce the expected distributions for ten circuits, and run checks for bit ordering and fixture integrity. The results come from an exact local simulator. |
 | Inspect duplicate sources and missing citations | [Evidence Ledger Audit](../artifacts/evidence-ledger-audit-2026/README.md) | Use synthetic records to see how note counts, distinct source counts and locator coverage respond to changes in the bibliography. |

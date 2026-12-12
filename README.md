@@ -37,6 +37,10 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### Zero Boundary Algebra and repeated resets (12 December 2026)
+
+[**When a Second Reset Changes the Verdict**](papers/zba-phase-reset-0.1.md) asks whether a validator still distinguishes checked and rejected records after a phase shift. A six-entry table gives the shortest sequence that merges the two verdicts, when one exists. [Run the verifier](artifacts/zba-phase-reset-0.1/README.md) to check your own table or reproduce all 65,536 reduced cases. The 36-state census is formula-derived. This AI-assisted draft studies a total phase rotation, with explicit limits for guarded workflows.
+
 ### Reproducible teaching examples (7 December 2026)
 
 - [Evidence Ledger Audit](papers/evidence-ledger-duplicate-audit-2026.md) uses synthetic records to illustrate why repeated rows and locator coverage answer different questions.

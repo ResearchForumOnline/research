@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 37,
+    "manuscript": 38,
     "manuscript-companion": 2,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 136,
+    "reproducibility-artifact": 140,
     "source-ledger": 2
   },
-  "file_count": 214,
+  "file_count": 219,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -837,6 +837,30 @@
       "sha256": "fc717e1c60c3a42fab83f80370f4dbc31b33d6ff95fcdc643b94bba3bc5328d6"
     },
     {
+      "path": "artifacts/zba-phase-reset-0.1/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 3605,
+      "sha256": "67cb41fb60d6af54971293ef8781ad965f198bd8a3c30fb5db8add98fee26e0e"
+    },
+    {
+      "path": "artifacts/zba-phase-reset-0.1/results.json",
+      "category": "reproducibility-artifact",
+      "bytes": 11679,
+      "sha256": "fe2f59adca0754abd170f789b0b8ce65e45810a71faea630fe9a2535f321a8e0"
+    },
+    {
+      "path": "artifacts/zba-phase-reset-0.1/test_verify.py",
+      "category": "reproducibility-artifact",
+      "bytes": 2829,
+      "sha256": "5c0d0a3ec33d0e189d852f7132b889daa2560f906c7403726fac5742443f0f38"
+    },
+    {
+      "path": "artifacts/zba-phase-reset-0.1/verify.py",
+      "category": "reproducibility-artifact",
+      "bytes": 8415,
+      "sha256": "7fac7f8943f1e6c390873bc91926b6fd3f1e14de867b8cada2d9184ac66febff"
+    },
+    {
       "path": "artifacts/zba-reset-compatibility-0.1/README.md",
       "category": "reproducibility-artifact",
       "bytes": 1255,
@@ -1520,6 +1544,16 @@
       "category": "manuscript",
       "bytes": 1425,
       "sha256": "e86301f310294b4c0e32d5ecdf889a75defc36917cb70ec1858dc8bbdd91ff5c"
+    },
+    {
+      "path": "papers/zba-phase-reset-0.1.md",
+      "category": "manuscript",
+      "bytes": 12940,
+      "sha256": "0fc5269733bbbe78e643fc72dbbb5a101304a18817419d55f6690860eb2b31cf",
+      "title": "When a Second Reset Changes the Verdict",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-12",
+      "license": "CC BY 4.0"
     },
     {
       "path": "papers/zba-reset-compatibility-0.1.md",
