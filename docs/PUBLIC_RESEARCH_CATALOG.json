@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 38,
-    "manuscript-companion": 2,
+    "manuscript": 39,
+    "manuscript-companion": 3,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 140,
-    "source-ledger": 2
+    "reproducibility-artifact": 159,
+    "source-ledger": 3
   },
-  "file_count": 219,
+  "file_count": 241,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -769,6 +769,120 @@
       "nearby_notices": [
         "artifacts/research-corpus-claim-risk-1.0/LICENSE"
       ]
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/.gitattributes",
+      "category": "reproducibility-artifact",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 4088,
+      "sha256": "9016f2ce0924283e220c0f61db334f953cbe825028e7bbe5a539f5861682704f"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/SHA256SUMS.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1363,
+      "sha256": "9f651eb03f825dc21a15926a723fd58e0160f4dd22d3cf96745f9a8a72a576f2"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/audit.py",
+      "category": "reproducibility-artifact",
+      "bytes": 7131,
+      "sha256": "e787c0970a603dcc6a8f869d96709e8c51660796644d6148ce97eb553881bc12"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/evaluation-inputs.json",
+      "category": "reproducibility-artifact",
+      "bytes": 626,
+      "sha256": "479447e2527558366d45a6e72a1220ba432f7d62ea689f1acb39c98a6a30d246"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/fresh-evaluation.json",
+      "category": "reproducibility-artifact",
+      "bytes": 56228,
+      "sha256": "494f9fa7f0477b1aa80334e33562d9a4553792fed177e146342d4b35eae29993"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/kaggle-base.json",
+      "category": "reproducibility-artifact",
+      "bytes": 29198,
+      "sha256": "d313af24f0159cd91d1c889c821fb44dff84831b1eafc1ee9d12cc625472a0cd"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/kaggle-candidate.json",
+      "category": "reproducibility-artifact",
+      "bytes": 24492,
+      "sha256": "de392eee507a6b3d3566935a032f9f1f72f106cc57acaf8b0a67965e40705002"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/kaggle-research.json",
+      "category": "reproducibility-artifact",
+      "bytes": 24833,
+      "sha256": "4853502772912fb51baed388a49fb20d964744a7201cf42e9c5ea56939b1b598"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/model-hashes.json",
+      "category": "reproducibility-artifact",
+      "bytes": 246,
+      "sha256": "ed96020ec85dd831dcb47760dc26bed10fe32376378197b20b74e9302fbb71d7"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/paired_runtime.py",
+      "category": "reproducibility-artifact",
+      "bytes": 7225,
+      "sha256": "d1170d92c0e6fe6373e23f68abddc156feaaa4cc8a55e273fd1c7c4585b72e10"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/question-hashes.json",
+      "category": "reproducibility-artifact",
+      "bytes": 27971,
+      "sha256": "3e85213d6d2796bb2634792ab10f81b8e8031e06b1d560e984e978a8266f19ee"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/repeat.py",
+      "category": "reproducibility-artifact",
+      "bytes": 3599,
+      "sha256": "a2ca82f3b9d0d6e283057d3f3096dae825c6a30a93653d03b6ad6250001f771f"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/score_cases.py",
+      "category": "reproducibility-artifact",
+      "bytes": 5333,
+      "sha256": "ddbb5a28fe9cc9a2c66213ee08c078151464e90a4a72cb579bcc25cb7d91ee58"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/training-summary.json",
+      "category": "reproducibility-artifact",
+      "bytes": 1543,
+      "sha256": "4fadfae00d8adc4d40a86fe4fe5783804fadd34c4da48b125166ba965cc2d426"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/windows-base.json",
+      "category": "reproducibility-artifact",
+      "bytes": 30664,
+      "sha256": "1184fb8b472abcc7a77d11c73223b9caca19cf24e9dbbd9ebfc9482f375934d9"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/windows-candidate.json",
+      "category": "reproducibility-artifact",
+      "bytes": 24480,
+      "sha256": "244743e050509e145b8d28b3ca751de906c03d5b9660ca7473b56dd277c486ea"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/windows-read-receipt.json",
+      "category": "reproducibility-artifact",
+      "bytes": 898,
+      "sha256": "eff13cce1648a85e544d000accbc971cb3f8497edc5ca840339e174bf50a81ab"
+    },
+    {
+      "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/windows-research.json",
+      "category": "reproducibility-artifact",
+      "bytes": 25404,
+      "sha256": "c98e8b34bdc50eab93d693508da4aa805f12aee4fd3d85d97b395a95fbd28407"
     },
     {
       "path": "artifacts/zba-1.0/CITATION.cff",
@@ -1530,6 +1644,22 @@
       "sha256": "195d784a3d8c9e1bc622b26b765050fc3d79ba511f45977649ecc41801362061"
     },
     {
+      "path": "papers/talktoai-qwen4-paired-evaluation-1.0.md",
+      "category": "manuscript",
+      "bytes": 9969,
+      "sha256": "22bf2442366463dd5aa7af069fc075bdbd7dc12c38f852beed36d4a11cd2793e",
+      "title": "When should a local model stop calling tools?",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-12",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/talktoai-qwen4-paired-evaluation-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 105422,
+      "sha256": "ae18dcdbf98abb6b4c8938137c9a5b242e489bca02dc7fb6ff7ff26be6a45392"
+    },
+    {
       "path": "papers/tool-protocol-reliability-local-models-2026.md",
       "category": "manuscript",
       "bytes": 6504,
@@ -1679,6 +1809,15 @@
       "category": "source-ledger",
       "bytes": 5360,
       "sha256": "9782e58e8db24b76f1cd9b0ffbc665f1564c2f9e6126b6eaccb1de4c7adc4d5f"
+    },
+    {
+      "path": "sources/talktoai-qwen4-evaluation-ledger.md",
+      "category": "source-ledger",
+      "bytes": 4106,
+      "sha256": "03af8aca4a5738c0cb56950e7e7140fc553128549f9b965cbe1d9b17c19f8be4",
+      "title": "Evidence ledger for the TalkToAi Qwen4 paired evaluation",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-12"
     }
   ]
 }

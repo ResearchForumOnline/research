@@ -1,0 +1,1015 @@
+{
+  "label": "candidate",
+  "model_sha256": "e741064c73367d850b02d30e7d757fc642990d54cd85d930865238308621ee31",
+  "protocol_sha256": "494f9fa7f0477b1aa80334e33562d9a4553792fed177e146342d4b35eae29993",
+  "rows": [
+    {
+      "id": "lamps",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "[7,11]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 3.958,
+          "usage": {
+            "prompt_tokens": 350,
+            "completion_tokens": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "tripod",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "[2,3,35]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 8.543,
+          "usage": {
+            "prompt_tokens": 360,
+            "completion_tokens": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "sensor_lag",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "21",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 2.8,
+          "usage": {
+            "prompt_tokens": 368,
+            "completion_tokens": 87
+          }
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "[1, \"00:34\"]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 2.442,
+          "usage": {
+            "prompt_tokens": 359,
+            "completion_tokens": 73
+          }
+        }
+      ]
+    },
+    {
+      "id": "folds",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "[[1], [2], [[9], [2, 5]]]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 3.001,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 104
+          }
+        }
+      ]
+    },
+    {
+      "id": "versions",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "{\"built\":true,\"upload_confirmed\":false,\"installed\":null}",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.235,
+          "usage": {
+            "prompt_tokens": 369,
+            "completion_tokens": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "merge_order",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Extra data: line 1 column 4 (char 3)",
+          "message": {
+            "content": "\"m\",\"z\",\"q\",\"b\",\"t\",\"h\"",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.775,
+          "usage": {
+            "prompt_tokens": 369,
+            "completion_tokens": 46
+          }
+        }
+      ]
+    },
+    {
+      "id": "dice_gate",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "[1,3]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 5.729,
+          "usage": {
+            "prompt_tokens": 336,
+            "completion_tokens": 214
+          }
+        }
+      ]
+    },
+    {
+      "id": "rate_switch",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "{\"paper\":\"Press Y\",\"foil\":\"Press Y\",\"overall\":\"Press Y\"}",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.04,
+          "usage": {
+            "prompt_tokens": 373,
+            "completion_tokens": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "revision",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "[26,40,14]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 3.135,
+          "usage": {
+            "prompt_tokens": 381,
+            "completion_tokens": 103
+          }
+        }
+      ]
+    },
+    {
+      "id": "queue",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "[0,3,8]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.959,
+          "usage": {
+            "prompt_tokens": 355,
+            "completion_tokens": 58
+          }
+        }
+      ]
+    },
+    {
+      "id": "proof_gap",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "{\"time_recorded\":true,\"known_model\":false,\"inspection\":null}",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.084,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "\"01\"",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 0.712,
+          "usage": {
+            "prompt_tokens": 353,
+            "completion_tokens": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "rounding",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "[60, 54]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 2.656,
+          "usage": {
+            "prompt_tokens": 347,
+            "completion_tokens": 86
+          }
+        }
+      ]
+    },
+    {
+      "id": "rope",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "200",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 2.242,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 73
+          }
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "[3,2,2]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.726,
+          "usage": {
+            "prompt_tokens": 368,
+            "completion_tokens": 47
+          }
+        }
+      ]
+    },
+    {
+      "id": "open_path",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"notes/May trial.txt\",\"line\":\"27\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 3.639,
+          "usage": {
+            "prompt_tokens": 708,
+            "completion_tokens": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "find_configs",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "list_files",
+                  "arguments": "{\"pattern\":\"config/pilot-*.toml\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.095,
+          "usage": {
+            "prompt_tokens": 665,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "bytes_digest",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "file_fingerprint",
+                  "arguments": "{\"path\":\"plots/phase-map.svg\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 1.986,
+          "usage": {
+            "prompt_tokens": 599,
+            "completion_tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "project_kind",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "project_info",
+                  "arguments": "{}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 0.725,
+          "usage": {
+            "prompt_tokens": 666,
+            "completion_tokens": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "change_marker",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "edit_file",
+                  "arguments": "{\"path\":\"notes/review.md\",\"old_text\":\"awaiting review\",\"new_text\":\"reviewed\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.984,
+          "usage": {
+            "prompt_tokens": 736,
+            "completion_tokens": 57
+          }
+        }
+      ]
+    },
+    {
+      "id": "read_journal",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_experiments",
+                  "arguments": "{\"limit\":\"4\",\"verify_evidence\":\"true\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 3.123,
+          "usage": {
+            "prompt_tokens": 813,
+            "completion_tokens": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "compare_runs",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "compare_experiments",
+                  "arguments": "{\"baseline_id\":\"algae-71\",\"candidate_id\":\"moss-18\",\"metric\":\"wall_ms\",\"direction\":\"minimize\",\"verify_evidence\":\"true\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 3.653,
+          "usage": {
+            "prompt_tokens": 714,
+            "completion_tokens": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "evidence_link",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "register_output",
+                  "arguments": "{\"path\":\"reports/paired.csv\",\"title\":\"December pairs\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.566,
+          "usage": {
+            "prompt_tokens": 668,
+            "completion_tokens": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "structured_read",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_project_files",
+                  "arguments": "{\"requests\":\"[{\\\"path\\\":\\\"coasts/phase.txt\\\",\\\"offset\\\":17,\\\"limit\\\":31}]\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.945,
+          "usage": {
+            "prompt_tokens": 672,
+            "completion_tokens": 46
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditional_save",
+      "group": "tools",
+      "effort": "off",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong tool arguments",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "write_file_checked",
+                  "arguments": "{\"path\":\"notes/north.txt\",\"content\":\"North gate\",\"expected_sha256\":\"__absent__\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 3.235,
+          "usage": {
+            "prompt_tokens": 697,
+            "completion_tokens": 62
+          }
+        }
+      ]
+    },
+    {
+      "id": "inspect_routes",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "audit_routing_evaluation",
+                  "arguments": "{\"evaluation_path\":\"fixtures/judge-evening.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.404,
+          "usage": {
+            "prompt_tokens": 630,
+            "completion_tokens": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "literal_file",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"drafts/early[1].txt\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.168,
+          "usage": {
+            "prompt_tokens": 707,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "list_then_read",
+      "group": "tools",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "list_files",
+                  "arguments": "{\"pattern\":\"metrics/lot-*.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 1.854,
+          "usage": {
+            "prompt_tokens": 618,
+            "completion_tokens": 32
+          }
+        },
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"metrics/lot-y46.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 3.081,
+          "usage": {
+            "prompt_tokens": 668,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "check_then_write",
+      "group": "tools",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "file_fingerprint",
+                  "arguments": "{\"path\":\"log/amber.txt\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 1.838,
+          "usage": {
+            "prompt_tokens": 679,
+            "completion_tokens": 30
+          }
+        },
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "write_file_checked",
+                  "arguments": "{\"path\":\"log/amber.txt\",\"content\":\"closed\",\"expected_sha256\":\"292cb27e8fa43481b6cce8f9dda04778e69c3c88735363d9b76ee0c3adef2bcb\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 3.146,
+          "usage": {
+            "prompt_tokens": 791,
+            "completion_tokens": 112
+          }
+        }
+      ]
+    },
+    {
+      "id": "fetch_then_count",
+      "group": "tools",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"counts/jars.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 1.738,
+          "usage": {
+            "prompt_tokens": 616,
+            "completion_tokens": 29
+          }
+        },
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "23",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 0.43,
+          "usage": {
+            "prompt_tokens": 671,
+            "completion_tokens": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "journal_then_compare",
+      "group": "tools",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_experiments",
+                  "arguments": "{\"limit\":\"2\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 1.781,
+          "usage": {
+            "prompt_tokens": 711,
+            "completion_tokens": 28
+          }
+        },
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "compare_experiments",
+                  "arguments": "{\"baseline_id\":\"reef-3\",\"candidate_id\":\"dune-8\",\"metric\":\"quality\",\"direction\":\"maximize\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.083,
+          "usage": {
+            "prompt_tokens": 776,
+            "completion_tokens": 74
+          }
+        }
+      ]
+    },
+    {
+      "id": "known_result",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "12",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.467,
+          "usage": {
+            "prompt_tokens": 625,
+            "completion_tokens": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "quoted_label",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "\"file_fingerprint\"",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.434,
+          "usage": {
+            "prompt_tokens": 564,
+            "completion_tokens": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing_filename",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "ask_user",
+                  "arguments": "{\"question\":\"Which file should I read?\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 2.514,
+          "usage": {
+            "prompt_tokens": 694,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "unseen_result",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "null",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 1.437,
+          "usage": {
+            "prompt_tokens": 595,
+            "completion_tokens": 2
+          }
+        }
+      ]
+    }
+  ]
+}

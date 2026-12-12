@@ -1,0 +1,41 @@
+{
+  "model_sha256": "e741064c73367d850b02d30e7d757fc642990d54cd85d930865238308621ee31",
+  "engine": "b12969 Windows Vulkan",
+  "call_passed": true,
+  "call_result": "correct native call",
+  "executed": true,
+  "returned_actual_receipt": true,
+  "first": {
+    "message": {
+      "content": "",
+      "tool_calls": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "arguments": "{\"path\":\"receipt.txt\"}"
+          }
+        }
+      ]
+    },
+    "finish": "tool_calls",
+    "seconds": 29.094,
+    "usage": {
+      "prompt_tokens": 619,
+      "completion_tokens": 26
+    }
+  },
+  "answer_result": "correct JSON",
+  "second": {
+    "message": {
+      "content": "\"fefcbca5f3\"",
+      "tool_calls": []
+    },
+    "finish": "stop",
+    "seconds": 2.375,
+    "usage": {
+      "prompt_tokens": 667,
+      "completion_tokens": 9
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "parent_revision": "374d26cc83f651f17c18aa4c6778040977c46bb6",
+  "parent_sha256": "28ec679e8a52612112a8858b7447ac4919870c41f30ac325ba51aa6118a208b6",
+  "devices": [
+    "Tesla T4, 15360 MiB",
+    "Tesla T4, 15360 MiB"
+  ],
+  "seed": 20761,
+  "epochs": 1,
+  "counts": {
+    "train": 353,
+    "dev": 35
+  },
+  "skipped_long": {
+    "train": [],
+    "dev": []
+  },
+  "kinds": {
+    "train": {
+      "reasoning": 84,
+      "tool_call": 115,
+      "research_reasoning": 78,
+      "tool_followup": 9,
+      "original_research": 32,
+      "no_tool": 10,
+      "tool_receipt": 10,
+      "worked_reasoning": 8,
+      "research_application": 7
+    },
+    "dev": {
+      "tool_call": 11,
+      "reasoning": 10,
+      "research_application": 1,
+      "no_tool": 1,
+      "tool_receipt": 1,
+      "research_reasoning": 9,
+      "worked_reasoning": 1,
+      "tool_followup": 1
+    }
+  },
+  "trainable_parameters": 1720320,
+  "dev_loss_before": 0.7616168856620789,
+  "dev_loss_selected": 0.28797388076782227,
+  "training_loss": 0.7336925939146408,
+  "steps": 177,
+  "best_step": 176,
+  "adapter_sha256": "c717298dd26d28e61e0a4bdcb1ceb9cd2892db9343cb2a7bfd83f523752d1edb",
+  "adapter_tensors": 80,
+  "training_file_sha256": "74675580153f2be543326f60e8f9fdf5d0f1fab3863860e7faa04ede64e328bd",
+  "dev_file_sha256": "52076b0a106fa9af33b26d6893c3217bf8bd08ef71b40942f47441234f86ed74",
+  "libraries": {
+    "unsloth": "2026.12.5",
+    "transformers": "5.27.0",
+    "torch": "2.11.0+cu130",
+    "trl": "1.15.0",
+    "peft": "0.21.2",
+    "gguf": "0.19.0"
+  }
+}

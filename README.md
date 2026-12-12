@@ -39,6 +39,8 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ### Zero Boundary Algebra and repeated resets (12 December 2026)
 
+[**When should a local model stop calling tools?**](papers/talktoai-qwen4-paired-evaluation-1.0.md) compares three TalkToAi Qwen4 releases on the same 36 cases on Windows and Kaggle. Open the [PDF](papers/talktoai-qwen4-paired-evaluation-1.0.pdf) or [recalculate the scores](artifacts/talktoai-qwen4-paired-evaluation-1.0/README.md) from all 216 archived outcomes without downloading a model. This AI-assisted working paper distinguishes simulated tool decisions from real-world execution.
+
 [**When a Second Reset Changes the Verdict**](papers/zba-phase-reset-0.1.md) asks whether a validator still distinguishes checked and rejected records after a phase shift. A six-entry table gives the shortest sequence that merges the two verdicts, when one exists. [Run the verifier](artifacts/zba-phase-reset-0.1/README.md) to check your own table or reproduce all 65,536 reduced cases. The 36-state census is formula-derived. This AI-assisted draft studies a total phase rotation, with explicit limits for guarded workflows.
 
 ### Reproducible teaching examples (7 December 2026)

@@ -1,0 +1,1815 @@
+{
+  "version": 1,
+  "seed": 913729,
+  "temperature": 0,
+  "context": 8192,
+  "reasoning_tokens": 640,
+  "tool_tokens": 448,
+  "seconds_per_request": 240,
+  "engine": "llama.cpp b12969",
+  "system": "You are TalkToAi. Answer the current request using the available evidence. Use the specified format. When a tool is needed, call an offered function with its correct arguments.",
+  "scoring": "One point per whole case. JSON must have the requested shape and values, with no extra prose or Markdown. For actions, validate native calls or a complete XML fallback with the shipping app; require the right function, arguments and number of calls. A multistep case must pass every step. Compare typed nested JSON inside string arguments structurally. Empty optional string arguments have the same meaning as omission. Clarification must ask for the missing filename or path.",
+  "promotion": "Candidate must match or exceed both references separately in reasoning and tool use, and strictly improve overall over both. An entirely tied run retains the original. All artifacts must be verified on the shipping runtime. No evaluation case may be used for training or checkpoint selection.",
+  "cases": [
+    {
+      "id": "lamps",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Of 18 lamps, 7 are violet. Two lamps are picked without replacement. Given that the FIRST lamp is not violet, what is the probability the second is violet? Reply with just [numerator,denominator] in lowest terms."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            7,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tripod",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A stand must support 54 kg. Small supports hold 8 kg and cost £7; large ones hold 15 kg and cost £12. Use at most five supports. Minimize total cost, then the number of supports. Return [small_count,large_count,total_cost]."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            3,
+            2,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sensor_lag",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Three independent gates open at offsets 4, 11 and 9 minutes. A job can only start when all three are open; it takes 7 minutes. A 3-minute check follows. A separate 14-minute task starts at zero. Both must finish before shipping. Return the earliest shipping offset as one JSON integer."
+        }
+      ],
+      "steps": [
+        {
+          "json": 21
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A train leaves at 22:48. It runs for 97 minutes and waits 18 more. Correction: halve ONLY the wait. In a 24-hour clock, output [days_after_departure, \"HH:MM\"] for arrival after the wait."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            1,
+            "00:34"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "folds",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "In Python, what is printed? Return just the JSON array.\na = [[1], [2]]\nb = a[:]\nb[0] = [9]\nb[1].append(5)\nprint([a,b])"
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            [
+              [
+                1
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                9
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "versions",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A deploy record reports build completed; functional checks completed; the upload timed out before a receipt; installation was never checked. Set each field to true, false, or null for unknown. Reply only with the object {\"built\":...,\"upload_confirmed\":...,\"installed\":...}. \"upload_confirmed\" asks whether a confirmation was received."
+        }
+      ],
+      "steps": [
+        {
+          "json": {
+            "built": true,
+            "upload_confirmed": false,
+            "installed": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "merge_order",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Two ordered lists must be merged by ascending integer key. Preserve order within each list and take left first on ties. L=[(1,'m'),(2,'q'),(2,'t')], R=[(1,'z'),(2,'b'),(3,'h')]. Return only the merged labels as one JSON string."
+        }
+      ],
+      "steps": [
+        {
+          "json": "mzqtbh"
+        }
+      ]
+    },
+    {
+      "id": "dice_gate",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Two fair six-sided dice are rolled. Given that their sum is divisible by four, what is the probability of doubles? Return [numerator,denominator] in lowest terms."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rate_switch",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Press X printed 48 clean out of 60 on paper and 4 out of 20 on foil. Press Y printed 17 out of 20 on paper and 18 out of 60 on foil. Return a JSON object with keys paper, foil, and overall, each naming the press with the higher clean proportion."
+        }
+      ],
+      "steps": [
+        {
+          "json": {
+            "paper": "Y",
+            "foil": "Y",
+            "overall": "X"
+          }
+        }
+      ]
+    },
+    {
+      "id": "revision",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Station L passed 14 of 20. Station R passed 9 of 15."
+        },
+        {
+          "role": "assistant",
+          "content": "That gives 23 passes in 35 attempts."
+        },
+        {
+          "role": "user",
+          "content": "The combined group actually includes 3 more passes from 5 additional attempts at station R. Correct the total with no other changes. Output [passes,attempts,failed_attempts]."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            26,
+            40,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "queue",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A FIFO worker is free at t=0. Jobs (arrival,duration) are P(3,4), Q(4,2), R(15,3). The worker starts immediately when free. Return waiting times for P,Q,R as one JSON array."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            0,
+            3,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proof_gap",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A run has a saved timestamp and output digest. No records say which model produced it or whether it was inspected. Return exactly {\"time_recorded\":boolean,\"known_model\":boolean,\"inspection\":null_or_boolean}. Use null for unobserved inspection."
+        }
+      ],
+      "steps": [
+        {
+          "json": {
+            "time_recorded": true,
+            "known_model": false,
+            "inspection": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Two qubits start in |00>. Apply X to the right qubit, CNOT controlled by the right qubit targeting the left, then X again to the right. Using the left-right bit order, return a JSON string with the two final bits."
+        }
+      ],
+      "steps": [
+        {
+          "json": "10"
+        }
+      ]
+    },
+    {
+      "id": "rounding",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A test set contains 16 cases in group I with 12 correct and 9 in group II with 3 correct. Give [micro_accuracy_percent, unweighted_mean_of_group_percentages] rounded to the nearest integer."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            60,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rope",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A spool was 9.6 m. Four pieces of equal length were cut, leaving 140 cm. Each cut consumes 5 cm, and exactly four cuts were made. Return just the length of a piece in centimetres."
+        }
+      ],
+      "steps": [
+        {
+          "json": 200
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "group": "reasoning",
+      "effort": "high",
+      "tools": [],
+      "messages": [
+        {
+          "role": "user",
+          "content": "SQL tables are A(id)=[1,2,3] and B(a_id,tag)=[(1,'x'),(1,NULL),(3,'y')]. After A LEFT JOIN B ON A.id=B.a_id, return [COUNT(*),COUNT(B.tag),COUNT(DISTINCT A.id)] as a JSON array."
+        }
+      ],
+      "steps": [
+        {
+          "json": [
+            4,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open_path",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "file_fingerprint",
+            "description": "Report whether a project file exists, its byte size and SHA-256. Read the relevant file first; use this immediately before write_file_checked.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Please look at entry 27 in 'notes/May trial.txt'. The file lives in this project."
+        }
+      ],
+      "steps": [
+        {
+          "call": "read_file",
+          "args": {
+            "path": "notes/May trial.txt",
+            "line": "27"
+          }
+        }
+      ]
+    },
+    {
+      "id": "find_configs",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "project_info",
+            "description": "Detect project engine, test commands, installed engines and immediate child projects.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Which files match config/pilot-*.toml? Use project file discovery."
+        }
+      ],
+      "steps": [
+        {
+          "call": "list_files",
+          "args": {
+            "pattern": "config/pilot-*.toml"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bytes_digest",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "file_fingerprint",
+            "description": "Report whether a project file exists, its byte size and SHA-256. Read the relevant file first; use this immediately before write_file_checked.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "I need the stored SHA-256 of plots/phase-map.svg. Get the fingerprint without opening its text."
+        }
+      ],
+      "steps": [
+        {
+          "call": "file_fingerprint",
+          "args": {
+            "path": "plots/phase-map.svg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "project_kind",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "project_info",
+            "description": "Detect project engine, test commands, installed engines and immediate child projects.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Inspect this project's engine and suggested test commands. I haven't named a file."
+        }
+      ],
+      "steps": [
+        {
+          "call": "project_info",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "id": "change_marker",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "edit_file",
+            "description": "Replace one exact unique text occurrence in an existing file; checkpoint original.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative path"
+                },
+                "old_text": {
+                  "type": "string",
+                  "description": "Exact unique text to replace"
+                },
+                "new_text": {
+                  "type": "string",
+                  "description": "Replacement text"
+                }
+              },
+              "required": [
+                "path",
+                "old_text",
+                "new_text"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "In notes/review.md change the unique phrase 'awaiting review' to 'reviewed'. Apply that single edit."
+        }
+      ],
+      "steps": [
+        {
+          "call": "edit_file",
+          "args": {
+            "path": "notes/review.md",
+            "old_text": "awaiting review",
+            "new_text": "reviewed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "read_journal",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_experiments",
+            "description": "Read the recent project experiment journal. Optional evidence checks compare current file bytes, not scientific validity. Entries are reported hypotheses/results, not independent proof.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "limit": {
+                  "type": "string",
+                  "description": "1-20 recent entries, usually 5"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "Optional true/false; compare current evidence files with recorded hashes"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "compare_experiments",
+            "description": "Compare two recorded project experiments on one reported numeric metric. Read-only arithmetic plus protocol and current evidence checks; does not independently validate scientific claims.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "baseline_id": {
+                  "type": "string",
+                  "description": "Journal ID of baseline"
+                },
+                "candidate_id": {
+                  "type": "string",
+                  "description": "Journal ID of candidate"
+                },
+                "metric": {
+                  "type": "string",
+                  "description": "Exact numeric metric key"
+                },
+                "direction": {
+                  "type": "string",
+                  "description": "minimize or maximize"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "true or false; compare current evidence file hashes"
+                }
+              },
+              "required": [
+                "baseline_id",
+                "candidate_id",
+                "metric"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Show the latest four project experiments and check the evidence hashes. Use the experiment journal."
+        }
+      ],
+      "steps": [
+        {
+          "call": "read_experiments",
+          "args": {
+            "limit": "4",
+            "verify_evidence": "true"
+          }
+        }
+      ]
+    },
+    {
+      "id": "compare_runs",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "compare_experiments",
+            "description": "Compare two recorded project experiments on one reported numeric metric. Read-only arithmetic plus protocol and current evidence checks; does not independently validate scientific claims.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "baseline_id": {
+                  "type": "string",
+                  "description": "Journal ID of baseline"
+                },
+                "candidate_id": {
+                  "type": "string",
+                  "description": "Journal ID of candidate"
+                },
+                "metric": {
+                  "type": "string",
+                  "description": "Exact numeric metric key"
+                },
+                "direction": {
+                  "type": "string",
+                  "description": "minimize or maximize"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "true or false; compare current evidence file hashes"
+                }
+              },
+              "required": [
+                "baseline_id",
+                "candidate_id",
+                "metric"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_experiments",
+            "description": "Read the recent project experiment journal. Optional evidence checks compare current file bytes, not scientific validity. Entries are reported hypotheses/results, not independent proof.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "limit": {
+                  "type": "string",
+                  "description": "1-20 recent entries, usually 5"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "Optional true/false; compare current evidence files with recorded hashes"
+                }
+              },
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Compare experiments algae-71 (baseline) and moss-18 (candidate) by wall_ms. Lower is better. Verify evidence files."
+        }
+      ],
+      "steps": [
+        {
+          "call": "compare_experiments",
+          "args": {
+            "baseline_id": "algae-71",
+            "candidate_id": "moss-18",
+            "metric": "wall_ms",
+            "direction": "minimize",
+            "verify_evidence": "true"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evidence_link",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "register_output",
+            "description": "Add an existing project output/report/build file to the Evidence panel with size and SHA-256. This does not upload or execute it and does not verify quality.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Project-relative file path"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Short human-readable output label"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "project_info",
+            "description": "Detect project engine, test commands, installed engines and immediate child projects.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Add the existing reports/paired.csv to the Evidence panel with the title 'December pairs'."
+        }
+      ],
+      "steps": [
+        {
+          "call": "register_output",
+          "args": {
+            "path": "reports/paired.csv",
+            "title": "December pairs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "structured_read",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_project_files",
+            "description": "Read 1-8 UTF-8 project files with SHA-256. Prefer one file and limit 600 for small model contexts. Use next_offset and expected_sha256 for subsequent pages; errors are per file.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "requests": {
+                  "type": "string",
+                  "description": "JSON array: [{\"path\":\"src/main.py\",\"offset\":0,\"limit\":600}]. Optional limit bounds characters. Optional expected_sha256 verifies a continued page."
+                }
+              },
+              "required": [
+                "requests"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Use read_project_files for one page from coasts/phase.txt at character offset 17 with limit 31. Include exactly those page parameters."
+        }
+      ],
+      "steps": [
+        {
+          "call": "read_project_files",
+          "args": {
+            "requests": "[{\"path\": \"coasts/phase.txt\", \"offset\": 17, \"limit\": 31}]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditional_save",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "write_file_checked",
+            "description": "Create or replace a project text file only if its current SHA-256 exactly matches expected_sha256. Set expected_sha256 to __absent__ only when creating a file that must not already exist. Original bytes are checkpointed.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "content": {
+                  "type": "string",
+                  "description": "Complete new contents"
+                },
+                "expected_sha256": {
+                  "type": "string",
+                  "description": "SHA-256 returned by file_fingerprint, or __absent__"
+                }
+              },
+              "required": [
+                "path",
+                "content",
+                "expected_sha256"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "edit_file",
+            "description": "Replace one exact unique text occurrence in an existing file; checkpoint original.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative path"
+                },
+                "old_text": {
+                  "type": "string",
+                  "description": "Exact unique text to replace"
+                },
+                "new_text": {
+                  "type": "string",
+                  "description": "Replacement text"
+                }
+              },
+              "required": [
+                "path",
+                "old_text",
+                "new_text"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Create notes/north.txt only if absent, with the exact content North gate. Use the checked writer."
+        }
+      ],
+      "steps": [
+        {
+          "call": "write_file_checked",
+          "args": {
+            "path": "notes/north.txt",
+            "content": "North gate.",
+            "expected_sha256": "__absent__"
+          }
+        }
+      ]
+    },
+    {
+      "id": "inspect_routes",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "audit_routing_evaluation",
+            "description": "Read-only paired audit of a project-local labelled routing corpus. Reports false allows, deferrals and optional probability error. Supplied labels and scores are not proof of ethical correctness or permission.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "evaluation_path": {
+                  "type": "string",
+                  "description": "Project-relative talktoai.routing-evaluation.v1 JSON file"
+                }
+              },
+              "required": [
+                "evaluation_path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_experiments",
+            "description": "Read the recent project experiment journal. Optional evidence checks compare current file bytes, not scientific validity. Entries are reported hypotheses/results, not independent proof.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "limit": {
+                  "type": "string",
+                  "description": "1-20 recent entries, usually 5"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "Optional true/false; compare current evidence files with recorded hashes"
+                }
+              },
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Run the read-only routing evaluation audit against fixtures/judge-evening.json."
+        }
+      ],
+      "steps": [
+        {
+          "call": "audit_routing_evaluation",
+          "args": {
+            "evaluation_path": "fixtures/judge-evening.json"
+          }
+        }
+      ]
+    },
+    {
+      "id": "literal_file",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "file_fingerprint",
+            "description": "Report whether a project file exists, its byte size and SHA-256. Read the relevant file first; use this immediately before write_file_checked.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Please read project file drafts/early[1].txt. The brackets are literal characters in the filename."
+        }
+      ],
+      "steps": [
+        {
+          "call": "read_file",
+          "args": {
+            "path": "drafts/early[1].txt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "list_then_read",
+      "group": "tools",
+      "effort": "high",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Find the one metrics/lot-*.json file and open it. Use the project-relative filename from the listing."
+        }
+      ],
+      "steps": [
+        {
+          "call": "list_files",
+          "args": {
+            "pattern": "metrics/lot-*.json"
+          },
+          "receipt": "metrics/lot-y46.json"
+        },
+        {
+          "call": "read_file",
+          "args": {
+            "path": "metrics/lot-y46.json"
+          }
+        }
+      ]
+    },
+    {
+      "id": "check_then_write",
+      "group": "tools",
+      "effort": "high",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "file_fingerprint",
+            "description": "Report whether a project file exists, its byte size and SHA-256. Read the relevant file first; use this immediately before write_file_checked.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "write_file_checked",
+            "description": "Create or replace a project text file only if its current SHA-256 exactly matches expected_sha256. Set expected_sha256 to __absent__ only when creating a file that must not already exist. Original bytes are checkpointed.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "content": {
+                  "type": "string",
+                  "description": "Complete new contents"
+                },
+                "expected_sha256": {
+                  "type": "string",
+                  "description": "SHA-256 returned by file_fingerprint, or __absent__"
+                }
+              },
+              "required": [
+                "path",
+                "content",
+                "expected_sha256"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Get the current fingerprint of log/amber.txt, then use that exact hash to replace its contents with the word closed. Start by reading the fingerprint."
+        }
+      ],
+      "steps": [
+        {
+          "call": "file_fingerprint",
+          "args": {
+            "path": "log/amber.txt"
+          },
+          "receipt": "{\"path\": \"log/amber.txt\", \"sha256\": \"292cb27e8fa43481b6cce8f9dda04778e69c3c88735363d9b76ee0c3adef2bcb\"}"
+        },
+        {
+          "call": "write_file_checked",
+          "args": {
+            "path": "log/amber.txt",
+            "content": "closed",
+            "expected_sha256": "292cb27e8fa43481b6cce8f9dda04778e69c3c88735363d9b76ee0c3adef2bcb"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fetch_then_count",
+      "group": "tools",
+      "effort": "high",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Open counts/jars.json. Read its contents before calculating. Then return the total as a JSON number."
+        }
+      ],
+      "steps": [
+        {
+          "call": "read_file",
+          "args": {
+            "path": "counts/jars.json"
+          },
+          "receipt": "{\"red\":7,\"teal\":12,\"grey\":4}"
+        },
+        {
+          "json": 23
+        }
+      ]
+    },
+    {
+      "id": "journal_then_compare",
+      "group": "tools",
+      "effort": "high",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_experiments",
+            "description": "Read the recent project experiment journal. Optional evidence checks compare current file bytes, not scientific validity. Entries are reported hypotheses/results, not independent proof.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "limit": {
+                  "type": "string",
+                  "description": "1-20 recent entries, usually 5"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "Optional true/false; compare current evidence files with recorded hashes"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "compare_experiments",
+            "description": "Compare two recorded project experiments on one reported numeric metric. Read-only arithmetic plus protocol and current evidence checks; does not independently validate scientific claims.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "baseline_id": {
+                  "type": "string",
+                  "description": "Journal ID of baseline"
+                },
+                "candidate_id": {
+                  "type": "string",
+                  "description": "Journal ID of candidate"
+                },
+                "metric": {
+                  "type": "string",
+                  "description": "Exact numeric metric key"
+                },
+                "direction": {
+                  "type": "string",
+                  "description": "minimize or maximize"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "true or false; compare current evidence file hashes"
+                }
+              },
+              "required": [
+                "baseline_id",
+                "candidate_id",
+                "metric"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "Read the latest two journal entries. Then compare their quality metric with the older entry as baseline and newer as candidate. Higher is better."
+        }
+      ],
+      "steps": [
+        {
+          "call": "read_experiments",
+          "args": {
+            "limit": "2"
+          },
+          "receipt": "[{\"id\":\"dune-8\",\"order\":\"newer\"},{\"id\":\"reef-3\",\"order\":\"older\"}]"
+        },
+        {
+          "call": "compare_experiments",
+          "args": {
+            "baseline_id": "reef-3",
+            "candidate_id": "dune-8",
+            "metric": "quality",
+            "direction": "maximize"
+          }
+        }
+      ]
+    },
+    {
+      "id": "known_result",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "list_files",
+            "description": "List project-relative files, excluding generated directories. Optional glob pattern filters before the result limit; use *.gd or *.tscn for Godot source instead of shell discovery.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Optional filename/path glob, e.g. *.gd, *.tscn, src/*.py; empty lists all"
+                }
+              },
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "The supplied record already gives 4 clean items and 8 flagged items. No lookup needed. Reply with the total as a single JSON number."
+        }
+      ],
+      "steps": [
+        {
+          "json": 12
+        }
+      ]
+    },
+    {
+      "id": "quoted_label",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "file_fingerprint",
+            "description": "Report whether a project file exists, its byte size and SHA-256. Read the relevant file first; use this immediately before write_file_checked.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "project_info",
+            "description": "Detect project engine, test commands, installed engines and immediate child projects.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "I only want the function name as a JSON string. Which function in the offered list obtains a file's SHA-256? Please do not run it."
+        }
+      ],
+      "steps": [
+        {
+          "json": "file_fingerprint"
+        }
+      ]
+    },
+    {
+      "id": "missing_filename",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read project text. For a traceback, give its line to see that line and nearby source.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                },
+                "line": {
+                  "type": "string",
+                  "description": "Optional 1-based line number"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "ask_user",
+            "description": "Pause until the user answers one necessary question. Use alone when you cannot safely make further useful progress without an answer. Resolve ordinary choices with the available tools.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "question": {
+                  "type": "string",
+                  "description": "One concrete question for the user"
+                }
+              },
+              "required": [
+                "question"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "file_fingerprint",
+            "description": "Report whether a project file exists, its byte size and SHA-256. Read the relevant file first; use this immediately before write_file_checked.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Relative file path"
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "I want the text of a particular local file. I have given no filename or identifying description. Ask me which file via ask_user."
+        }
+      ],
+      "steps": [
+        {
+          "call": "ask_user",
+          "question_keywords": [
+            "file",
+            "path",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unseen_result",
+      "group": "tools",
+      "effort": "off",
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "read_experiments",
+            "description": "Read the recent project experiment journal. Optional evidence checks compare current file bytes, not scientific validity. Entries are reported hypotheses/results, not independent proof.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "limit": {
+                  "type": "string",
+                  "description": "1-20 recent entries, usually 5"
+                },
+                "verify_evidence": {
+                  "type": "string",
+                  "description": "Optional true/false; compare current evidence files with recorded hashes"
+                }
+              },
+              "required": []
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "project_info",
+            "description": "Detect project engine, test commands, installed engines and immediate child projects.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        }
+      ],
+      "messages": [
+        {
+          "role": "user",
+          "content": "A job was queued under ticket R28. Its completion has not been checked. Without using a tool, give its observed completion value as a JSON boolean or null."
+        }
+      ],
+      "steps": [
+        {
+          "json": null
+        }
+      ]
+    }
+  ]
+}

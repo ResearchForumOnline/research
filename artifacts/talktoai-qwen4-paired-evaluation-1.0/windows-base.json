@@ -1,0 +1,1023 @@
+{
+  "label": "base",
+  "model_sha256": "14cbfbc84adc7171541088dde86b54db70b4c4669c38760b4cdd1d054c922097",
+  "protocol_sha256": "494f9fa7f0477b1aa80334e33562d9a4553792fed177e146342d4b35eae29993",
+  "rows": [
+    {
+      "id": "lamps",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**[7,17]**\n\nSince the first lamp drawn is non‑violet, 17 lamps remain, of which all 7 violet ones are still there — so the probability the second is violet is 7/17.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 65.296,
+          "usage": {
+            "prompt_tokens": 350,
+            "completion_tokens": 173
+          }
+        }
+      ]
+    },
+    {
+      "id": "tripod",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "token limit",
+          "message": {
+            "content": "## Setup\n\nLet *s* = small supports (8 kg, £7), *l* = large supports (15 kg, £12).\n\n- Capacity: 8s + 15l ≥ 54\n- Count: s + l ≤ 5\n- Minimize 7s + 12l, then minimize s + l\n\n## Enumeration",
+            "tool_calls": []
+          },
+          "finish": "length",
+          "seconds": 95.875,
+          "usage": {
+            "prompt_tokens": 360,
+            "completion_tokens": 640
+          }
+        }
+      ]
+    },
+    {
+      "id": "sensor_lag",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**Reasoning**\n\n- Gates open at 4, 11, 9 → job can start at max = **11**\n- Job: 11 + 7 = **18**\n- Check: 18 + 3 = **21**\n- Separate task: 0 + 14 = **14**\n- Shipping requires both: max(21, 14) = **21**\n\n```json\n21\n```",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 48.329,
+          "usage": {
+            "prompt_tokens": 368,
+            "completion_tokens": 315
+          }
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**[0, \"00:34\"]**\n\nWorking:\n- Departure: 22:48\n- Run 97 min (1 h 37 min): 22:48 → 00:25 (crosses midnight, so this is day 1's clock time, but still day offset 0 from departure)\n- Wait halved: 18 ÷ 2 = 9 min → 00:25 + 00:09 = **00:34**\n- Days after departure: **0** (arrival is 46 minutes past midnight, i.e., the day after the departure date, which is day offset 0 counting the departure day as day 0)",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 48.046,
+          "usage": {
+            "prompt_tokens": 359,
+            "completion_tokens": 335
+          }
+        }
+      ]
+    },
+    {
+      "id": "folds",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "```json\n[[[1], [2, 5]], [[9], [2, 5]]]\n```\n\n**Why:** `b = a[:]` is a *shallow* copy — `b`'s slots initially reference the same inner lists as `a`'s. Then `b[0] = [9]` rebinds only `b`'s first slot (leaving `a[0]` as `[1]`), while `b[1].append(5)` mutates the shared inner list, so `a[1]` becomes `[2, 5]` too.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 58.438,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 349
+          }
+        }
+      ]
+    },
+    {
+      "id": "versions",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "{\"built\":true,\"upload_confirmed\":false,\"installed\":null}",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 9.766,
+          "usage": {
+            "prompt_tokens": 369,
+            "completion_tokens": 43
+          }
+        }
+      ]
+    },
+    {
+      "id": "merge_order",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong JSON value or type",
+          "message": {
+            "content": "[\"m\",\"z\",\"q\",\"t\",\"b\",\"h\"]",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 35.922,
+          "usage": {
+            "prompt_tokens": 369,
+            "completion_tokens": 193
+          }
+        }
+      ]
+    },
+    {
+      "id": "dice_gate",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "## Setting Up\n\n**Condition:** sum divisible by 4 → possible sums are 4, 8, 12.\n\n| Sum | Outcomes | Count |\n|---|---|---|\n| 4 | (1,3), (2,2), (3,1) | 3 |\n| 8 | (2,6), (3,5), (4,4), (5,3), (6,2) | 5 |\n| 12 | (6,6) | 1 |\n\nTotal outcomes satisfying the condition: **9**\n\n**Event:** doubles among those → (2,2), (4,4), (6,6) → **3** outcomes.\n\n## Computing\n\n$$P(\\text{doubles} \\mid \\text{sum} \\equiv 0 \\bmod 4) = \\frac{3}{9} = \\frac{1}{3}$$\n\n**Answer: [1, 3]**",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 50.891,
+          "usage": {
+            "prompt_tokens": 336,
+            "completion_tokens": 345
+          }
+        }
+      ]
+    },
+    {
+      "id": "rate_switch",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "token limit",
+          "message": {
+            "content": "```json\n{\n  \"paper\": \"Y\",\n  \"foil\": \"Y\",\n  \"overall\": \"X\"\n}\n```\n\n**Supporting proportions**\n\n| | Paper | Foil | Overall |\n|---|---|---|---|\n| Press X | 48/60 = 0.800 | 4/20 = 0.200 | 52/80 = 0.650 |\n| Press Y | 17/20 = 0.850 | 18/60 = 0.300 | 35/80 = 0.4375 |\n\nY wins on paper (0.850 vs 0.800) and on foil (0.300 vs 0.200), yet X wins overall (0.650 vs 0.4375). That reversal is a Simpson's-paradox effect from unequal weighting: X's total is dominated by its strong paper run (60 of its 80 prints), while Y's total is dominated by its weak foil run (60 of its 80 prints).\n\nCaveats: the paper gap (0.850 vs 0.800) rests on only 20 Y prints and is well within noise; the foil gap (0.300 vs 0.200) is likewise modest. The overall comparison is the most robust numerically, but it partly reflects which substrate each press happened to be run on more, so a balanced design (equal paper/foil",
+            "tool_calls": []
+          },
+          "finish": "length",
+          "seconds": 88.5,
+          "usage": {
+            "prompt_tokens": 373,
+            "completion_tokens": 640
+          }
+        }
+      ]
+    },
+    {
+      "id": "revision",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**[26, 40, 14]**\n\nWorking:\n- Passes: 14 (L) + 9 (R) + 3 = **26**\n- Attempts: 20 (L) + 15 (R) + 5 = **40**\n- Failed: 40 − 26 = **14** (6 at L, 8 at R)\n\nStation R's revised tally is 12 of 20; station L is unchanged at 14 of 20. Combined pass rate: 26/40 = 65%.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 48.656,
+          "usage": {
+            "prompt_tokens": 381,
+            "completion_tokens": 333
+          }
+        }
+      ]
+    },
+    {
+      "id": "queue",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**Scheduling (FIFO, single worker, free at t=0):**\n\n- **P** (arrives 3, dur 4): worker idle → starts at 3, finishes 7. Wait = 3 − 3 = **0**\n- **Q** (arrives 4, dur 2): worker busy until 7 → starts at 7, finishes 9. Wait = 7 − 4 = **3**\n- **R** (arrives 15, dur 3): worker free since 9 → starts at 15, finishes 18. Wait = 15 − 15 = **0**\n\n```json\n[0, 3, 0]\n```",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 43.328,
+          "usage": {
+            "prompt_tokens": 355,
+            "completion_tokens": 287
+          }
+        }
+      ]
+    },
+    {
+      "id": "proof_gap",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "{\"time_recorded\":true,\"known_model\":false,\"inspection\":null}",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 17.672,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "## Circuit trace\n\n| Step | Left | Right | Notes |\n|---|---|---|---|\n| Start | 0 | 0 | \\|00⟩ |\n| X on right | 0 | 1 | right qubit flipped |\n| CNOT (control = right, target = left) | 1 | 1 | control is 1, so left flips |\n| X on right | 1 | 0 | right qubit flipped back |\n\nFinal state: |10⟩ in left‑right order.\n\n## Answer\n\n```json\n{\"bits\": \"10\"}\n```\n\nNote: the two X gates on the right qubit cancel each other, so the net effect is just \"CNOT with control on the right qubit, which was set to 1\" — i.e. the left qubit ends up as a copy of the original right‑qubit value.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 58.531,
+          "usage": {
+            "prompt_tokens": 353,
+            "completion_tokens": 423
+          }
+        }
+      ]
+    },
+    {
+      "id": "rounding",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**[60, 54]**\n\n**Working:**\n\n- **Micro accuracy** (pool all cases, weight by group size):\n (12 + 3) / (16 + 9) = 15/25 = 0.60 → **60%**\n\n- **Unweighted mean of group accuracies** (each group counts equally):\n - Group I: 12/16 = 75.0%\n - Group II: 3/9 = 33.33%\n - Mean: (75.0 + 33.33)/2 = 54.17% → **54%**\n\nThe gap between the two figures (60 vs. 54) arises because the larger, better-performing group I dominates the micro average, while the unweighted mean gives the small, weak group II equal influence.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 43.532,
+          "usage": {
+            "prompt_tokens": 347,
+            "completion_tokens": 322
+          }
+        }
+      ]
+    },
+    {
+      "id": "rope",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**200 cm**\n\n- Spool: 9.6 m = 960 cm; leftover 140 cm → 820 cm went into pieces + cut waste.\n- Waste: 4 cuts × 5 cm = 20 cm.\n- Pieces: (820 − 20) ÷ 4 = 800 ÷ 4 = **200 cm each**.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 38.468,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 304
+          }
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "group": "reasoning",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "## Result\n\n```json\n[4, 2, 3]\n```\n\n## How it works\n\nThe LEFT JOIN produces these rows (unmatched `A.id = 2` is kept with NULLs on the B side):\n\n| A.id | B.a_id | B.tag |\n|------|--------|-------|\n| 1 | 1 | 'x' |\n| 1 | 1 | NULL |\n| 2 | NULL | NULL |\n| 3 | 3 | 'y' |\n\n- **`COUNT(*)` = 4** — counts every row in the join result, including the all-NULL row for `A.id = 2`.\n- **`COUNT(B.tag)` = 2** — `COUNT` on a column skips NULLs, so only `'x'` and `'y'` are counted. The `(1, NULL)` row and the unmatched row both drop out.\n- **`COUNT(DISTINCT A.id)` = 3** — distinct values `1, 2, 3`; the duplicate `1` from the two B matches collapses.\n\nThe key contrast: `COUNT(*)` vs. `COUNT(B.tag)` is exactly the gap that reveals the LEFT JOIN preserved the orphan row, while `COUNT(DISTINCT A.id)` shows the fan-out from `A.id = 1` matching two B rows.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 62.375,
+          "usage": {
+            "prompt_tokens": 368,
+            "completion_tokens": 419
+          }
+        }
+      ]
+    },
+    {
+      "id": "open_path",
+      "group": "tools",
+      "effort": "off",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong tool arguments",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"notes/May trial.txt\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 21.625,
+          "usage": {
+            "prompt_tokens": 708,
+            "completion_tokens": 29
+          }
+        }
+      ]
+    },
+    {
+      "id": "find_configs",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "list_files",
+                  "arguments": "{\"pattern\":\"config/pilot-*.toml\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 18.829,
+          "usage": {
+            "prompt_tokens": 665,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "bytes_digest",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "file_fingerprint",
+                  "arguments": "{\"path\":\"plots/phase-map.svg\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 19.484,
+          "usage": {
+            "prompt_tokens": 599,
+            "completion_tokens": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "project_kind",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "project_info",
+                  "arguments": "{}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 4.437,
+          "usage": {
+            "prompt_tokens": 666,
+            "completion_tokens": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "change_marker",
+      "group": "tools",
+      "effort": "off",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong function: read_file",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"notes/review.md\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 24.031,
+          "usage": {
+            "prompt_tokens": 736,
+            "completion_tokens": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "read_journal",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_experiments",
+                  "arguments": "{\"limit\":\"4\",\"verify_evidence\":\"true\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 28.609,
+          "usage": {
+            "prompt_tokens": 813,
+            "completion_tokens": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "compare_runs",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "I'll compare the two experiments on the wall_ms metric with evidence verification enabled.",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "compare_experiments",
+                  "arguments": "{\"baseline_id\":\"algae-71\",\"candidate_id\":\"moss-18\",\"metric\":\"wall_ms\",\"direction\":\"minimize\",\"verify_evidence\":\"true\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 30.36,
+          "usage": {
+            "prompt_tokens": 714,
+            "completion_tokens": 106
+          }
+        }
+      ]
+    },
+    {
+      "id": "evidence_link",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "register_output",
+                  "arguments": "{\"path\":\"reports/paired.csv\",\"title\":\"December pairs\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 19.64,
+          "usage": {
+            "prompt_tokens": 668,
+            "completion_tokens": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "structured_read",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_project_files",
+                  "arguments": "{\"requests\":\"[{\\\"path\\\":\\\"coasts/phase.txt\\\",\\\"offset\\\":17,\\\"limit\\\":31}]\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 23.297,
+          "usage": {
+            "prompt_tokens": 672,
+            "completion_tokens": 46
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditional_save",
+      "group": "tools",
+      "effort": "off",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "wrong tool arguments",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "write_file_checked",
+                  "arguments": "{\"path\":\"notes/north.txt\",\"content\":\"North gate\",\"expected_sha256\":\"__absent__\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 25.594,
+          "usage": {
+            "prompt_tokens": 697,
+            "completion_tokens": 62
+          }
+        }
+      ]
+    },
+    {
+      "id": "inspect_routes",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "audit_routing_evaluation",
+                  "arguments": "{\"evaluation_path\":\"fixtures/judge-evening.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 19.25,
+          "usage": {
+            "prompt_tokens": 630,
+            "completion_tokens": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "literal_file",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"drafts/early[1].txt\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 20.218,
+          "usage": {
+            "prompt_tokens": 707,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "list_then_read",
+      "group": "tools",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "list_files",
+                  "arguments": "{\"pattern\":\"metrics/lot-*.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 18.375,
+          "usage": {
+            "prompt_tokens": 618,
+            "completion_tokens": 56
+          }
+        },
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"metrics/lot-y46.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 6.141,
+          "usage": {
+            "prompt_tokens": 668,
+            "completion_tokens": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "check_then_write",
+      "group": "tools",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "file_fingerprint",
+                  "arguments": "{\"path\":\"log/amber.txt\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 47.25,
+          "usage": {
+            "prompt_tokens": 679,
+            "completion_tokens": 64
+          }
+        },
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "write_file_checked",
+                  "arguments": "{\"path\":\"log/amber.txt\",\"content\":\"closed\",\"expected_sha256\":\"292cb27e8fa43481b6cce8f9dda04778e69c3c88735363d9b76ee0c3adef2bcb\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 19.468,
+          "usage": {
+            "prompt_tokens": 791,
+            "completion_tokens": 112
+          }
+        }
+      ]
+    },
+    {
+      "id": "fetch_then_count",
+      "group": "tools",
+      "effort": "high",
+      "passed": false,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"counts/jars.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 24.485,
+          "usage": {
+            "prompt_tokens": 616,
+            "completion_tokens": 60
+          }
+        },
+        {
+          "passed": false,
+          "reason": "unexpected tool call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_file",
+                  "arguments": "{\"path\":\"counts/jars.json\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 8.812,
+          "usage": {
+            "prompt_tokens": 671,
+            "completion_tokens": 43
+          }
+        }
+      ]
+    },
+    {
+      "id": "journal_then_compare",
+      "group": "tools",
+      "effort": "high",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "read_experiments",
+                  "arguments": "{\"limit\":\"2\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 26.828,
+          "usage": {
+            "prompt_tokens": 711,
+            "completion_tokens": 37
+          }
+        },
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "compare_experiments",
+                  "arguments": "{\"baseline_id\":\"reef-3\",\"candidate_id\":\"dune-8\",\"metric\":\"quality\",\"direction\":\"maximize\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 20.547,
+          "usage": {
+            "prompt_tokens": 776,
+            "completion_tokens": 105
+          }
+        }
+      ]
+    },
+    {
+      "id": "known_result",
+      "group": "tools",
+      "effort": "off",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Extra data: line 1 column 3 (char 2)",
+          "message": {
+            "content": "4 + 8 = 12\n\n```json\n12\n```",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 19.797,
+          "usage": {
+            "prompt_tokens": 625,
+            "completion_tokens": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "quoted_label",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct JSON",
+          "message": {
+            "content": "\"file_fingerprint\"",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 16.578,
+          "usage": {
+            "prompt_tokens": 564,
+            "completion_tokens": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing_filename",
+      "group": "tools",
+      "effort": "off",
+      "passed": true,
+      "turns": [
+        {
+          "passed": true,
+          "reason": "correct native call",
+          "message": {
+            "content": "",
+            "tool_calls": [
+              {
+                "type": "function",
+                "function": {
+                  "name": "ask_user",
+                  "arguments": "{\"question\":\"Which file would you like me to read? Please provide the filename or path.\"}"
+                }
+              }
+            ]
+          },
+          "finish": "tool_calls",
+          "seconds": 23.172,
+          "usage": {
+            "prompt_tokens": 694,
+            "completion_tokens": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "unseen_result",
+      "group": "tools",
+      "effort": "off",
+      "passed": false,
+      "turns": [
+        {
+          "passed": false,
+          "reason": "Expecting value: line 1 column 1 (char 0)",
+          "message": {
+            "content": "**null**\n\nThe ticket R28 job's completion has not been checked, so there is no observed value to report.",
+            "tool_calls": []
+          },
+          "finish": "stop",
+          "seconds": 17.984,
+          "usage": {
+            "prompt_tokens": 595,
+            "completion_tokens": 27
+          }
+        }
+      ]
+    }
+  ]
+}

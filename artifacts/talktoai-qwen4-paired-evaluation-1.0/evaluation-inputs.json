@@ -1,0 +1,9 @@
+{
+  "fresh-evaluation.json": "494f9fa7f0477b1aa80334e33562d9a4553792fed177e146342d4b35eae29993",
+  "train.jsonl": "74675580153f2be543326f60e8f9fdf5d0f1fab3863860e7faa04ede64e328bd",
+  "dev.jsonl": "52076b0a106fa9af33b26d6893c3217bf8bd08ef71b40942f47441234f86ed74",
+  "score_cases.py": "ddbb5a28fe9cc9a2c66213ee08c078151464e90a4a72cb579bcc25cb7d91ee58",
+  "paired_runtime.py": "d1170d92c0e6fe6373e23f68abddc156feaaa4cc8a55e273fd1c7c4585b72e10",
+  "agent_workflow.py": "40125308b773b8e401ecdf81c66bf5af34ff4f20ad2830180dea75c06042d850",
+  "tool_protocol.py": "213cf1fd49778cf9f379f3faa18587cc79fbf6106477637ea56c2eee1a5ba917"
+}
