@@ -41,6 +41,8 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 [**Read the ten working papers**](papers/evidence-and-computation-2026/README.md) · [Collected PDF](papers/evidence-and-computation-2026/Evidence-and-Computation.pdf) · [Sources and reproducibility](papers/evidence-and-computation-2026/SOURCES.md)
 
+[Zenodo DOI 10.5281/zenodo.25147338](https://doi.org/10.5281/zenodo.25147338) · [Hugging Face tables](https://huggingface.co/datasets/shafire/evidence-and-computation)
+
 The collection tests classical phase features on two datasets, derives a tail correction for recursive Gaussian functions and examines how two-key systems divide authority. It also covers ZeroThink voting, Zero Boundary Algebra, quantum measurement, local model evaluation and action receipts. The [data](papers/evidence-and-computation-2026/data) include 800 fold results and 36 paired cases. The manuscripts and code were prepared with AI assistance.
 
 ### Zero Boundary Algebra and repeated resets (12 December 2026)
