@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 39,
-    "manuscript-companion": 3,
+    "manuscript": 52,
+    "manuscript-companion": 21,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 159,
     "source-ledger": 3
   },
-  "file_count": 241,
+  "file_count": 272,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1309,6 +1309,285 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-08-18",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/Evidence-and-Computation.pdf",
+      "category": "manuscript-companion",
+      "bytes": 203943,
+      "sha256": "36db5cde525786ef8984acbc62caa70e663a5fe44547e4ec00cb3c038f3e8457",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1453,
+      "sha256": "587678467b8a891e6931fc8133c2a914c0cb8f97b74eb50b3fc482c44e59d319",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/README.md",
+      "category": "manuscript",
+      "bytes": 3274,
+      "sha256": "2d5dd68fffb4fa3a13b9317f3a6b3196a5dcde2e1e5ced9de17ceee9709ce917",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 2607,
+      "sha256": "04f7cc1fc3f7c637001e482a6c92d6ad24edebed56384953e5621bbc755b7140",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/SOURCES.md",
+      "category": "manuscript",
+      "bytes": 4735,
+      "sha256": "18f23d7f188aa49e1690771ea78862be44a3bc34c491ba64b1a54d222f2a139d",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/checks.py",
+      "category": "manuscript-companion",
+      "bytes": 6016,
+      "sha256": "1af99c7bc0e98a73475f47f134142436be55db3328e79baf9ce5be64a9c27912",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/data/folds.csv",
+      "category": "manuscript-companion",
+      "bytes": 30712,
+      "sha256": "7a1a1168176f818f293468b021f3fd343f1f570c221101430b2fa66b4f2a6731",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/data/paired.csv",
+      "category": "manuscript-companion",
+      "bytes": 1237,
+      "sha256": "ba25947ca4727d1b49b84173b4875a6b9d204435a654d54e390bf966326ffd91",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/data/results.json",
+      "category": "manuscript-companion",
+      "bytes": 4618,
+      "sha256": "fb00f9983e52636571234ba8ebbb9ff7ab4ec14ed896771c2ea231b6b8ce97f4",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/data/studies.csv",
+      "category": "manuscript-companion",
+      "bytes": 8025,
+      "sha256": "ca113acb353c6fb1df968f178ec29767d355110e82004a55f7aee1bf9e7a3735",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/01-phase-features.md",
+      "category": "manuscript",
+      "bytes": 6698,
+      "sha256": "6b434e114dbf9330593628d2108256d7eb2b750fbbf45e1ef442a592f6ad2d02",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/02-recursive-gaussians.md",
+      "category": "manuscript",
+      "bytes": 5760,
+      "sha256": "5b876ce5c748fad9a5336e9a0cdc87b92bcbad4451c035bd1ba6bcb270de84aa",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/03-five-votes.md",
+      "category": "manuscript",
+      "bytes": 6169,
+      "sha256": "6a7f5c86fecaba7fd9698539e71f95418495b5194673f5c67e08afb7322d8866",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/04-verdict-transformations.md",
+      "category": "manuscript",
+      "bytes": 6631,
+      "sha256": "7f7ca7a08ebb831bd4487fff4356d9a081e086f7d1036b0d849fc73956454340",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/05-guarded-resets.md",
+      "category": "manuscript",
+      "bytes": 6304,
+      "sha256": "ceba3a88c71bba2f9fa0a49f5c87b43f90192de6bbb112d839dafb4eaee39286",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/06-vault-factors.md",
+      "category": "manuscript",
+      "bytes": 6169,
+      "sha256": "7728fd9cffe22a61e6faa67b7930f5263167984301ee03d87962c85ff9811dad",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/07-device-custody.md",
+      "category": "manuscript",
+      "bytes": 6028,
+      "sha256": "56ce93dc6f2ea99afb1621012bce773ac4f74041a220bbbb2d53d07dfc40feaa",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/08-measurement-secrecy.md",
+      "category": "manuscript",
+      "bytes": 6171,
+      "sha256": "6216f7e6f21ede80285125ef93259686312e154b984c294486ec69a782b7fa65",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/09-portable-coverage.md",
+      "category": "manuscript",
+      "bytes": 6639,
+      "sha256": "ff58ae926be45dce1ca04bdbe96a346521f2fa1c71fdf7efeadb3112722dcc11",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/papers/10-receipt-lineage.md",
+      "category": "manuscript",
+      "bytes": 6444,
+      "sha256": "bd6953002c59502d891d492196c09f10170e3f9cea745218c7ef5aee05e8353c",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/01-phase-features.pdf",
+      "category": "manuscript-companion",
+      "bytes": 118428,
+      "sha256": "112fb2ba86a71f66856a59bafc563876f7be60557945f5051c94fe09552177ff",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/02-recursive-gaussians.pdf",
+      "category": "manuscript-companion",
+      "bytes": 117853,
+      "sha256": "aad2f587cf79266d2fc9ec7f8070c1c8df9ce61b3d984142c134800e2620e5ca",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/03-five-votes.pdf",
+      "category": "manuscript-companion",
+      "bytes": 118713,
+      "sha256": "fc4fc89284b5928d8437c9e67cd5e43f6a1c0c6a59fe74b5419b60b5dad90165",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/04-verdict-transformations.pdf",
+      "category": "manuscript-companion",
+      "bytes": 118082,
+      "sha256": "fb44469e3656965f80832d0393396a2c769979098c873b1e46ff4a0d58c492d7",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/05-guarded-resets.pdf",
+      "category": "manuscript-companion",
+      "bytes": 118019,
+      "sha256": "81af346b206f99f50e06fce0fd533d7e519878557019c7b0384a61d877e16dc7",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/06-vault-factors.pdf",
+      "category": "manuscript-companion",
+      "bytes": 118130,
+      "sha256": "bb4f7cdd78836f481f55c7187614f6d4dd5ac36d4ae37ac0d33c5f462db9958f",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/07-device-custody.pdf",
+      "category": "manuscript-companion",
+      "bytes": 117578,
+      "sha256": "7989348c79ac548a306d466744d67b78461957df61dcf95346a74d3235e97968",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/08-measurement-secrecy.pdf",
+      "category": "manuscript-companion",
+      "bytes": 118788,
+      "sha256": "0e802ec6a0e2783fba3dd686a9d1954779536d2a0d524eaff93843414e32f531",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/09-portable-coverage.pdf",
+      "category": "manuscript-companion",
+      "bytes": 117978,
+      "sha256": "d2846c2a9ce83d658c894228037365aad2dbb5fd0300a72fab4ccb8d4ea8174e",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/pdf/10-receipt-lineage.pdf",
+      "category": "manuscript-companion",
+      "bytes": 117862,
+      "sha256": "bca776c703ff259cfb771169cd88a14bfa71eaee7a9f38c3d9819465c298a931",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/evidence-and-computation-2026/phase.py",
+      "category": "manuscript-companion",
+      "bytes": 3825,
+      "sha256": "91c9a7f71aee752432bb13878db8f820e71fd0abde498f2f8df02bf80c4e31f9",
+      "nearby_notices": [
+        "papers/evidence-and-computation-2026/LICENSE.md"
+      ]
     },
     {
       "path": "papers/evidence-ledger-duplicate-audit-2026.md",
