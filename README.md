@@ -41,6 +41,8 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 [**Three studies of local language models**](papers/local-language-models-2026/README.md) · [Collected PDF](papers/local-language-models-2026/Local-Language-Models.pdf) · [Data and reproduction](papers/local-language-models-2026/SOURCES.md)
 
+[Zenodo DOI 10.5281/zenodo.25148335](https://doi.org/10.5281/zenodo.25148335) · [Hugging Face tables](https://huggingface.co/datasets/shafire/local-language-model-studies)
+
 A fresh OpenZero Qwen3 1.7B experiment compares 96 prompts with and without an output grammar. Exact matches rose from 52 to 81 with the same initial choices. Two companion studies examine completion budgets in 216 archived TalkToAi Qwen4 cases and response deadlines in the July Spectra8 and TalkToAiZERO records. Includes the matched responses, Python scripts and checksums. AI assisted design, evaluation and writing.
 
 ### Evidence and Computation (13 December 2026)
