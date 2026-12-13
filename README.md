@@ -37,6 +37,12 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### Evidence and Computation (13 December 2026)
+
+[**Read the ten working papers**](papers/evidence-and-computation-2026/README.md) · [Collected PDF](papers/evidence-and-computation-2026/Evidence-and-Computation.pdf) · [Sources and reproducibility](papers/evidence-and-computation-2026/SOURCES.md)
+
+The collection tests classical phase features on two datasets, derives a tail correction for recursive Gaussian functions and examines how two-key systems divide authority. It also covers ZeroThink voting, Zero Boundary Algebra, quantum measurement, local model evaluation and action receipts. The [data](papers/evidence-and-computation-2026/data) include 800 fold results and 36 paired cases. The manuscripts and code were prepared with AI assistance.
+
 ### Zero Boundary Algebra and repeated resets (12 December 2026)
 
 [**When should a local model stop calling tools?**](papers/talktoai-qwen4-paired-evaluation-1.0.md) compares three TalkToAi Qwen4 releases on the same 36 cases on Windows and Kaggle. Open the [PDF](papers/talktoai-qwen4-paired-evaluation-1.0.pdf) or [recalculate the scores](artifacts/talktoai-qwen4-paired-evaluation-1.0/README.md) from all 216 archived outcomes without downloading a model. This AI-assisted working paper distinguishes simulated tool decisions from real-world execution.
