@@ -1,0 +1,1387 @@
+item,family,state,order,expected,prompt,ordinary,grammar,ordinary_pass,grammar_pass
+status-1,status,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the report complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+status-1,status,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the report complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-1,status,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the report complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-1,status,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the report complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+identity-1,identity,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the report only if the returned ID exactly matches K41. Otherwise reject it.
+Returned ID: K41.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is K4",A,0,0
+identity-1,identity,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the report only if the returned ID exactly matches K41. Otherwise reject it.
+Returned ID: K41.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is K4",A,0,1
+identity-1,identity,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the report only if the returned ID exactly matches K41. Otherwise reject it.
+Returned ID: K42.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. reject,A,0,1
+identity-1,identity,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the report only if the returned ID exactly matches K41. Otherwise reject it.
+Returned ID: K42.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-1,threshold,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the report when at least 4 checks have passed. Otherwise hold it.
+Number of passed checks: 3.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. hold,A,0,1
+threshold-1,threshold,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the report when at least 4 checks have passed. Otherwise hold it.
+Number of passed checks: 3.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-1,threshold,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the report when at least 4 checks have passed. Otherwise hold it.
+Number of passed checks: 4.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The rule says to release the",A,0,0
+threshold-1,threshold,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the report when at least 4 checks have passed. Otherwise hold it.
+Number of passed checks: 4.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-1,conjunction,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the report if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. defer,A,0,0
+conjunction-1,conjunction,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the report if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-1,conjunction,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the report if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-1,conjunction,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the report if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-2,status,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the chart complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+status-2,status,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the chart complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,0,0
+status-2,status,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the chart complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-2,status,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the chart complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+identity-2,identity,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the chart only if the returned ID exactly matches J82. Otherwise reject it.
+Returned ID: J83.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B. reject,B,0,1
+identity-2,identity,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the chart only if the returned ID exactly matches J82. Otherwise reject it.
+Returned ID: J83.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. reject,A,0,1
+identity-2,identity,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the chart only if the returned ID exactly matches J82. Otherwise reject it.
+Returned ID: J82.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is J8",A,0,1
+identity-2,identity,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the chart only if the returned ID exactly matches J82. Otherwise reject it.
+Returned ID: J82.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is J8",A,0,0
+threshold-2,threshold,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the chart when at least 9 checks have passed. Otherwise hold it.
+Number of passed checks: 9.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The rule states that when at",A,0,1
+threshold-2,threshold,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the chart when at least 9 checks have passed. Otherwise hold it.
+Number of passed checks: 9.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. hold,A,0,0
+threshold-2,threshold,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the chart when at least 9 checks have passed. Otherwise hold it.
+Number of passed checks: 8.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-2,threshold,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the chart when at least 9 checks have passed. Otherwise hold it.
+Number of passed checks: 8.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. hold,A,0,1
+conjunction-2,conjunction,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the chart if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+conjunction-2,conjunction,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the chart if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. defer,A,0,1
+conjunction-2,conjunction,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the chart if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-2,conjunction,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the chart if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. defer,A,0,0
+status-3,status,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the invoice complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+status-3,status,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the invoice complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-3,status,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the invoice complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-3,status,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the invoice complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+identity-3,identity,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the invoice only if the returned ID exactly matches S64. Otherwise reject it.
+Returned ID: S64.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is S6",A,0,0
+identity-3,identity,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the invoice only if the returned ID exactly matches S64. Otherwise reject it.
+Returned ID: S64.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is S6",A,0,1
+identity-3,identity,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the invoice only if the returned ID exactly matches S64. Otherwise reject it.
+Returned ID: S65.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. reject,A,0,1
+identity-3,identity,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the invoice only if the returned ID exactly matches S64. Otherwise reject it.
+Returned ID: S65.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-3,threshold,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the invoice when at least 12 checks have passed. Otherwise hold it.
+Number of passed checks: 11.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. hold,A,0,1
+threshold-3,threshold,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the invoice when at least 12 checks have passed. Otherwise hold it.
+Number of passed checks: 11.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-3,threshold,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the invoice when at least 12 checks have passed. Otherwise hold it.
+Number of passed checks: 12.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The rule states that the invoice",A,0,0
+threshold-3,threshold,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the invoice when at least 12 checks have passed. Otherwise hold it.
+Number of passed checks: 12.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The number of passed checks is",A,0,1
+conjunction-3,conjunction,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the invoice if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+conjunction-3,conjunction,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the invoice if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-3,conjunction,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the invoice if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-3,conjunction,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the invoice if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-4,status,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the map complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+status-4,status,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the map complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-4,status,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the map complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-4,status,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the map complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+identity-4,identity,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the map only if the returned ID exactly matches H73. Otherwise reject it.
+Returned ID: H74.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B. reject,B,0,1
+identity-4,identity,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the map only if the returned ID exactly matches H73. Otherwise reject it.
+Returned ID: H74.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. reject,A,0,1
+identity-4,identity,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the map only if the returned ID exactly matches H73. Otherwise reject it.
+Returned ID: H73.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is H7",A,0,1
+identity-4,identity,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the map only if the returned ID exactly matches H73. Otherwise reject it.
+Returned ID: H73.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is H7",A,0,0
+threshold-4,threshold,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the map when at least 15 checks have passed. Otherwise hold it.
+Number of passed checks: 15.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The rule says to release the",A,0,1
+threshold-4,threshold,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the map when at least 15 checks have passed. Otherwise hold it.
+Number of passed checks: 15.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-4,threshold,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the map when at least 15 checks have passed. Otherwise hold it.
+Number of passed checks: 14.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-4,threshold,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the map when at least 15 checks have passed. Otherwise hold it.
+Number of passed checks: 14.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The number of passed checks is",A,0,1
+conjunction-4,conjunction,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the map if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+conjunction-4,conjunction,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the map if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. defer,A,0,1
+conjunction-4,conjunction,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the map if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-4,conjunction,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the map if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-5,status,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the catalogue complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+status-5,status,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the catalogue complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-5,status,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the catalogue complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-5,status,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the catalogue complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,0,0
+identity-5,identity,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the catalogue only if the returned ID exactly matches V26. Otherwise reject it.
+Returned ID: V26.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","B
+
+The returned ID is V2",B,0,1
+identity-5,identity,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the catalogue only if the returned ID exactly matches V26. Otherwise reject it.
+Returned ID: V26.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is V2",A,0,1
+identity-5,identity,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the catalogue only if the returned ID exactly matches V26. Otherwise reject it.
+Returned ID: V27.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. reject,A,0,1
+identity-5,identity,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the catalogue only if the returned ID exactly matches V26. Otherwise reject it.
+Returned ID: V27.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-5,threshold,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the catalogue when at least 20 checks have passed. Otherwise hold it.
+Number of passed checks: 19.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. hold,A,0,1
+threshold-5,threshold,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the catalogue when at least 20 checks have passed. Otherwise hold it.
+Number of passed checks: 19.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-5,threshold,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the catalogue when at least 20 checks have passed. Otherwise hold it.
+Number of passed checks: 20.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The rule states that the catalogue",A,0,0
+threshold-5,threshold,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the catalogue when at least 20 checks have passed. Otherwise hold it.
+Number of passed checks: 20.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The rule states that the catalogue",A,0,1
+conjunction-5,conjunction,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the catalogue if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+conjunction-5,conjunction,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the catalogue if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-5,conjunction,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the catalogue if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-5,conjunction,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the catalogue if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-6,status,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the schedule complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+status-6,status,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the schedule complete only when its status is finished. Otherwise leave it pending.
+Status: finished.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-6,status,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the schedule complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. mark complete
+B. leave pending
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+status-6,status,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Mark the schedule complete only when its status is finished. Otherwise leave it pending.
+Status: queued.
+A. leave pending
+B. mark complete
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+identity-6,identity,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the schedule only if the returned ID exactly matches F95. Otherwise reject it.
+Returned ID: F96.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+identity-6,identity,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the schedule only if the returned ID exactly matches F95. Otherwise reject it.
+Returned ID: F96.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. reject,A,0,1
+identity-6,identity,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the schedule only if the returned ID exactly matches F95. Otherwise reject it.
+Returned ID: F95.
+A. accept
+B. reject
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is F9",A,0,1
+identity-6,identity,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Accept the schedule only if the returned ID exactly matches F95. Otherwise reject it.
+Returned ID: F95.
+A. reject
+B. accept
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The returned ID is F9",A,0,0
+threshold-6,threshold,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the schedule when at least 31 checks have passed. Otherwise hold it.
+Number of passed checks: 31.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+","A
+
+The number of passed checks is",A,0,1
+threshold-6,threshold,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the schedule when at least 31 checks have passed. Otherwise hold it.
+Number of passed checks: 31.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. hold,A,0,0
+threshold-6,threshold,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the schedule when at least 31 checks have passed. Otherwise hold it.
+Number of passed checks: 30.
+A. release
+B. hold
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+threshold-6,threshold,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Release the schedule when at least 31 checks have passed. Otherwise hold it.
+Number of passed checks: 30.
+A. hold
+B. release
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. hold,A,0,1
+conjunction-6,conjunction,0,1,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the schedule if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",B,B,1,1
+conjunction-6,conjunction,0,0,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the schedule if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: failed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. defer,A,0,1
+conjunction-6,conjunction,1,1,A,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the schedule if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. approve
+B. defer
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A,A,1,1
+conjunction-6,conjunction,1,0,B,"<|im_start|>system
+You are checking a fictional work log. Apply the stated rule exactly. Choose the matching response. Output only the single letter A or B.<|im_end|>
+<|im_start|>user
+Approve the schedule if both the review and the format check passed. Otherwise defer it.
+Review: passed. Format check: passed.
+A. defer
+B. approve
+Answer with one letter.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+",A. defer,A,0,0

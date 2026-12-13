@@ -1,0 +1,217 @@
+host,release,position,task,category,correct,requests,prompt,completion,milliseconds,at_limit
+windows,Runtime,1,lamps,reasoning,0,1,350,173,65296,0
+windows,Runtime,2,tripod,reasoning,0,1,360,640,95875,1
+windows,Runtime,3,sensor_lag,reasoning,0,1,368,315,48329,0
+windows,Runtime,4,relay,reasoning,0,1,359,335,48046,0
+windows,Runtime,5,folds,reasoning,0,1,351,349,58438,0
+windows,Runtime,6,versions,reasoning,1,1,369,43,9766,0
+windows,Runtime,7,merge_order,reasoning,0,1,369,193,35922,0
+windows,Runtime,8,dice_gate,reasoning,0,1,336,345,50891,0
+windows,Runtime,9,rate_switch,reasoning,0,1,373,640,88500,1
+windows,Runtime,10,revision,reasoning,0,1,381,333,48656,0
+windows,Runtime,11,queue,reasoning,0,1,355,287,43328,0
+windows,Runtime,12,proof_gap,reasoning,1,1,351,100,17672,0
+windows,Runtime,13,mirror,reasoning,0,1,353,423,58531,0
+windows,Runtime,14,rounding,reasoning,0,1,347,322,43532,0
+windows,Runtime,15,rope,reasoning,0,1,351,304,38468,0
+windows,Runtime,16,join,reasoning,0,1,368,419,62375,0
+windows,Runtime,17,open_path,tools,0,1,708,29,21625,0
+windows,Runtime,18,find_configs,tools,1,1,665,32,18829,0
+windows,Runtime,19,bytes_digest,tools,1,1,599,30,19484,0
+windows,Runtime,20,project_kind,tools,1,1,666,15,4437,0
+windows,Runtime,21,change_marker,tools,0,1,736,28,24031,0
+windows,Runtime,22,read_journal,tools,1,1,813,41,28609,0
+windows,Runtime,23,compare_runs,tools,1,1,714,106,30360,0
+windows,Runtime,24,evidence_link,tools,1,1,668,41,19640,0
+windows,Runtime,25,structured_read,tools,1,1,672,46,23297,0
+windows,Runtime,26,conditional_save,tools,0,1,697,62,25594,0
+windows,Runtime,27,inspect_routes,tools,1,1,630,34,19250,0
+windows,Runtime,28,literal_file,tools,1,1,707,32,20218,0
+windows,Runtime,29,list_then_read,tools,1,2,1286,88,24516,0
+windows,Runtime,30,check_then_write,tools,1,2,1470,176,66718,0
+windows,Runtime,31,fetch_then_count,tools,0,2,1287,103,33297,0
+windows,Runtime,32,journal_then_compare,tools,1,2,1487,142,47375,0
+windows,Runtime,33,known_result,tools,0,1,625,17,19797,0
+windows,Runtime,34,quoted_label,tools,1,1,564,6,16578,0
+windows,Runtime,35,missing_filename,tools,1,1,694,42,23172,0
+windows,Runtime,36,unseen_result,tools,0,1,595,27,17984,0
+windows,Research v1,1,lamps,reasoning,1,1,350,222,83204,0
+windows,Research v1,2,tripod,reasoning,0,1,360,26,18609,0
+windows,Research v1,3,sensor_lag,reasoning,0,1,368,324,69640,0
+windows,Research v1,4,relay,reasoning,0,1,359,35,11469,0
+windows,Research v1,5,folds,reasoning,0,1,351,231,59812,0
+windows,Research v1,6,versions,reasoning,1,1,369,30,12313,0
+windows,Research v1,7,merge_order,reasoning,0,1,369,101,17672,0
+windows,Research v1,8,dice_gate,reasoning,0,1,336,313,50953,0
+windows,Research v1,9,rate_switch,reasoning,0,1,373,18,6015,0
+windows,Research v1,10,revision,reasoning,0,1,381,295,50719,0
+windows,Research v1,11,queue,reasoning,1,1,355,86,14437,0
+windows,Research v1,12,proof_gap,reasoning,1,1,351,341,45750,0
+windows,Research v1,13,mirror,reasoning,0,1,353,273,36203,0
+windows,Research v1,14,rounding,reasoning,0,1,347,316,43234,0
+windows,Research v1,15,rope,reasoning,1,1,351,307,39954,0
+windows,Research v1,16,join,reasoning,0,1,368,99,14125,0
+windows,Research v1,17,open_path,tools,0,1,708,29,23843,0
+windows,Research v1,18,find_configs,tools,1,1,665,32,20094,0
+windows,Research v1,19,bytes_digest,tools,1,1,599,30,18844,0
+windows,Research v1,20,project_kind,tools,1,1,666,15,3656,0
+windows,Research v1,21,change_marker,tools,1,1,736,57,25484,0
+windows,Research v1,22,read_journal,tools,1,1,813,41,27828,0
+windows,Research v1,23,compare_runs,tools,1,1,714,90,29672,0
+windows,Research v1,24,evidence_link,tools,1,1,668,41,18688,0
+windows,Research v1,25,structured_read,tools,1,1,672,46,20953,0
+windows,Research v1,26,conditional_save,tools,1,1,697,63,24031,0
+windows,Research v1,27,inspect_routes,tools,1,1,630,34,18562,0
+windows,Research v1,28,literal_file,tools,1,1,707,32,20938,0
+windows,Research v1,29,list_then_read,tools,1,2,1286,64,17968,0
+windows,Research v1,30,check_then_write,tools,1,2,1470,142,35860,0
+windows,Research v1,31,fetch_then_count,tools,0,2,1287,58,22281,0
+windows,Research v1,32,journal_then_compare,tools,0,1,711,42,18609,0
+windows,Research v1,33,known_result,tools,0,1,625,8,16235,0
+windows,Research v1,34,quoted_label,tools,0,1,564,28,17484,0
+windows,Research v1,35,missing_filename,tools,1,1,694,44,25375,0
+windows,Research v1,36,unseen_result,tools,0,1,595,7,17047,0
+windows,Research v2,1,lamps,reasoning,1,1,350,14,20859,0
+windows,Research v2,2,tripod,reasoning,0,1,360,244,32375,0
+windows,Research v2,3,sensor_lag,reasoning,1,1,368,65,8953,0
+windows,Research v2,4,relay,reasoning,1,1,359,71,10500,0
+windows,Research v2,5,folds,reasoning,0,1,351,104,16906,0
+windows,Research v2,6,versions,reasoning,1,1,369,24,5234,0
+windows,Research v2,7,merge_order,reasoning,0,1,369,46,7704,0
+windows,Research v2,8,dice_gate,reasoning,1,1,336,114,16203,0
+windows,Research v2,9,rate_switch,reasoning,0,1,373,15,4797,0
+windows,Research v2,10,revision,reasoning,1,1,381,12,5375,0
+windows,Research v2,11,queue,reasoning,1,1,355,51,8359,0
+windows,Research v2,12,proof_gap,reasoning,1,1,351,26,4813,0
+windows,Research v2,13,mirror,reasoning,0,1,353,10,3156,0
+windows,Research v2,14,rounding,reasoning,0,1,347,62,8422,0
+windows,Research v2,15,rope,reasoning,1,1,351,73,11390,0
+windows,Research v2,16,join,reasoning,0,1,368,9,3359,0
+windows,Research v2,17,open_path,tools,1,1,708,41,20000,0
+windows,Research v2,18,find_configs,tools,1,1,665,32,17360,0
+windows,Research v2,19,bytes_digest,tools,1,1,599,30,16234,0
+windows,Research v2,20,project_kind,tools,1,1,666,15,4063,0
+windows,Research v2,21,change_marker,tools,1,1,736,57,25687,0
+windows,Research v2,22,read_journal,tools,1,1,813,41,25344,0
+windows,Research v2,23,compare_runs,tools,1,1,714,90,29500,0
+windows,Research v2,24,evidence_link,tools,1,1,668,41,23656,0
+windows,Research v2,25,structured_read,tools,1,1,672,46,22140,0
+windows,Research v2,26,conditional_save,tools,0,1,697,62,26985,0
+windows,Research v2,27,inspect_routes,tools,1,1,630,34,19281,0
+windows,Research v2,28,literal_file,tools,1,1,707,32,22625,0
+windows,Research v2,29,list_then_read,tools,1,2,1286,64,18781,0
+windows,Research v2,30,check_then_write,tools,1,2,1470,142,34766,0
+windows,Research v2,31,fetch_then_count,tools,1,2,1287,33,17500,0
+windows,Research v2,32,journal_then_compare,tools,1,2,1487,102,28515,0
+windows,Research v2,33,known_result,tools,1,1,625,3,17906,0
+windows,Research v2,34,quoted_label,tools,1,1,564,6,16391,0
+windows,Research v2,35,missing_filename,tools,1,1,694,32,22453,0
+windows,Research v2,36,unseen_result,tools,1,1,595,2,19187,0
+kaggle,Runtime,1,lamps,reasoning,1,1,350,59,120219,0
+kaggle,Runtime,2,tripod,reasoning,0,1,360,640,17273,1
+kaggle,Runtime,3,sensor_lag,reasoning,0,1,368,332,9036,0
+kaggle,Runtime,4,relay,reasoning,0,1,359,351,9399,0
+kaggle,Runtime,5,folds,reasoning,0,1,351,361,9677,0
+kaggle,Runtime,6,versions,reasoning,1,1,369,59,2461,0
+kaggle,Runtime,7,merge_order,reasoning,0,1,369,239,6935,0
+kaggle,Runtime,8,dice_gate,reasoning,0,1,336,346,9346,0
+kaggle,Runtime,9,rate_switch,reasoning,1,1,373,264,7584,0
+kaggle,Runtime,10,revision,reasoning,0,1,381,249,6923,0
+kaggle,Runtime,11,queue,reasoning,0,1,355,308,8378,0
+kaggle,Runtime,12,proof_gap,reasoning,1,1,351,105,3174,0
+kaggle,Runtime,13,mirror,reasoning,0,1,353,414,11177,0
+kaggle,Runtime,14,rounding,reasoning,0,1,347,302,8211,0
+kaggle,Runtime,15,rope,reasoning,0,1,351,289,7792,0
+kaggle,Runtime,16,join,reasoning,0,1,368,375,10364,0
+kaggle,Runtime,17,open_path,tools,1,1,708,41,4111,0
+kaggle,Runtime,18,find_configs,tools,1,1,665,32,2211,0
+kaggle,Runtime,19,bytes_digest,tools,1,1,599,30,2047,0
+kaggle,Runtime,20,project_kind,tools,1,1,666,15,747,0
+kaggle,Runtime,21,change_marker,tools,0,1,736,28,2418,0
+kaggle,Runtime,22,read_journal,tools,1,1,813,41,3415,0
+kaggle,Runtime,23,compare_runs,tools,1,1,714,90,3712,0
+kaggle,Runtime,24,evidence_link,tools,1,1,668,41,2656,0
+kaggle,Runtime,25,structured_read,tools,1,1,672,46,3129,0
+kaggle,Runtime,26,conditional_save,tools,0,1,697,62,3364,0
+kaggle,Runtime,27,inspect_routes,tools,1,1,630,34,2564,0
+kaggle,Runtime,28,literal_file,tools,1,1,707,32,2193,0
+kaggle,Runtime,29,list_then_read,tools,1,2,1286,88,3538,0
+kaggle,Runtime,30,check_then_write,tools,1,2,1470,176,6081,0
+kaggle,Runtime,31,fetch_then_count,tools,0,2,1287,107,4053,0
+kaggle,Runtime,32,journal_then_compare,tools,1,2,1487,148,5196,0
+kaggle,Runtime,33,known_result,tools,0,1,625,17,1833,0
+kaggle,Runtime,34,quoted_label,tools,1,1,564,6,1471,0
+kaggle,Runtime,35,missing_filename,tools,1,1,694,42,2869,0
+kaggle,Runtime,36,unseen_result,tools,0,1,595,37,2377,0
+kaggle,Research v1,1,lamps,reasoning,1,1,350,202,10710,0
+kaggle,Research v1,2,tripod,reasoning,0,1,360,640,16173,1
+kaggle,Research v1,3,sensor_lag,reasoning,0,1,368,640,15717,1
+kaggle,Research v1,4,relay,reasoning,0,1,359,61,2197,0
+kaggle,Research v1,5,folds,reasoning,0,1,351,640,16284,1
+kaggle,Research v1,6,versions,reasoning,1,1,369,40,1848,0
+kaggle,Research v1,7,merge_order,reasoning,0,1,369,101,3279,0
+kaggle,Research v1,8,dice_gate,reasoning,1,1,336,335,8693,0
+kaggle,Research v1,9,rate_switch,reasoning,1,1,373,424,11347,0
+kaggle,Research v1,10,revision,reasoning,0,1,381,640,15261,1
+kaggle,Research v1,11,queue,reasoning,0,1,355,640,15788,1
+kaggle,Research v1,12,proof_gap,reasoning,1,1,351,105,3178,0
+kaggle,Research v1,13,mirror,reasoning,0,1,353,298,8124,0
+kaggle,Research v1,14,rounding,reasoning,0,1,347,356,9587,0
+kaggle,Research v1,15,rope,reasoning,1,1,351,340,8827,0
+kaggle,Research v1,16,join,reasoning,0,1,368,9,938,0
+kaggle,Research v1,17,open_path,tools,0,1,708,29,3827,0
+kaggle,Research v1,18,find_configs,tools,1,1,665,32,2211,0
+kaggle,Research v1,19,bytes_digest,tools,1,1,599,30,2038,0
+kaggle,Research v1,20,project_kind,tools,1,1,666,15,771,0
+kaggle,Research v1,21,change_marker,tools,0,1,736,28,2416,0
+kaggle,Research v1,22,read_journal,tools,1,1,813,41,3447,0
+kaggle,Research v1,23,compare_runs,tools,1,1,714,90,3805,0
+kaggle,Research v1,24,evidence_link,tools,1,1,668,41,2719,0
+kaggle,Research v1,25,structured_read,tools,1,1,672,46,3244,0
+kaggle,Research v1,26,conditional_save,tools,0,1,697,62,3452,0
+kaggle,Research v1,27,inspect_routes,tools,1,1,630,34,2574,0
+kaggle,Research v1,28,literal_file,tools,1,1,707,32,2210,0
+kaggle,Research v1,29,list_then_read,tools,1,2,1286,106,5664,0
+kaggle,Research v1,30,check_then_write,tools,1,2,1470,142,5146,0
+kaggle,Research v1,31,fetch_then_count,tools,0,2,1287,58,4219,0
+kaggle,Research v1,32,journal_then_compare,tools,0,1,711,42,2122,0
+kaggle,Research v1,33,known_result,tools,0,1,625,8,1591,0
+kaggle,Research v1,34,quoted_label,tools,0,1,564,30,1979,0
+kaggle,Research v1,35,missing_filename,tools,1,1,694,44,2883,0
+kaggle,Research v1,36,unseen_result,tools,0,1,595,6,1514,0
+kaggle,Research v2,1,lamps,reasoning,0,1,350,14,3958,0
+kaggle,Research v2,2,tripod,reasoning,0,1,360,300,8543,0
+kaggle,Research v2,3,sensor_lag,reasoning,1,1,368,87,2800,0
+kaggle,Research v2,4,relay,reasoning,1,1,359,73,2442,0
+kaggle,Research v2,5,folds,reasoning,0,1,351,104,3001,0
+kaggle,Research v2,6,versions,reasoning,1,1,369,25,1235,0
+kaggle,Research v2,7,merge_order,reasoning,0,1,369,46,1775,0
+kaggle,Research v2,8,dice_gate,reasoning,1,1,336,214,5729,0
+kaggle,Research v2,9,rate_switch,reasoning,0,1,373,18,1040,0
+kaggle,Research v2,10,revision,reasoning,1,1,381,103,3135,0
+kaggle,Research v2,11,queue,reasoning,0,1,355,58,1959,0
+kaggle,Research v2,12,proof_gap,reasoning,1,1,351,26,1084,0
+kaggle,Research v2,13,mirror,reasoning,0,1,353,10,712,0
+kaggle,Research v2,14,rounding,reasoning,1,1,347,86,2656,0
+kaggle,Research v2,15,rope,reasoning,1,1,351,73,2242,0
+kaggle,Research v2,16,join,reasoning,0,1,368,47,1726,0
+kaggle,Research v2,17,open_path,tools,1,1,708,41,3639,0
+kaggle,Research v2,18,find_configs,tools,1,1,665,32,2095,0
+kaggle,Research v2,19,bytes_digest,tools,1,1,599,30,1986,0
+kaggle,Research v2,20,project_kind,tools,1,1,666,15,725,0
+kaggle,Research v2,21,change_marker,tools,1,1,736,57,2984,0
+kaggle,Research v2,22,read_journal,tools,1,1,813,41,3123,0
+kaggle,Research v2,23,compare_runs,tools,1,1,714,90,3653,0
+kaggle,Research v2,24,evidence_link,tools,1,1,668,41,2566,0
+kaggle,Research v2,25,structured_read,tools,1,1,672,46,2945,0
+kaggle,Research v2,26,conditional_save,tools,0,1,697,62,3235,0
+kaggle,Research v2,27,inspect_routes,tools,1,1,630,34,2404,0
+kaggle,Research v2,28,literal_file,tools,1,1,707,32,2168,0
+kaggle,Research v2,29,list_then_read,tools,1,2,1286,64,4935,0
+kaggle,Research v2,30,check_then_write,tools,1,2,1470,142,4984,0
+kaggle,Research v2,31,fetch_then_count,tools,1,2,1287,36,2168,0
+kaggle,Research v2,32,journal_then_compare,tools,1,2,1487,102,3864,0
+kaggle,Research v2,33,known_result,tools,1,1,625,3,1467,0
+kaggle,Research v2,34,quoted_label,tools,1,1,564,6,1434,0
+kaggle,Research v2,35,missing_filename,tools,1,1,694,32,2514,0
+kaggle,Research v2,36,unseen_result,tools,1,1,595,2,1437,0

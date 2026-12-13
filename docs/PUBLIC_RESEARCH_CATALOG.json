@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 52,
-    "manuscript-companion": 21,
+    "manuscript": 60,
+    "manuscript-companion": 38,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 159,
     "source-ledger": 3
   },
-  "file_count": 272,
+  "file_count": 297,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1815,6 +1815,231 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-12-07",
       "license": "CC BY 4.0 for the author's original manuscript"
+    },
+    {
+      "path": "papers/local-language-models-2026/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1488,
+      "sha256": "8f416bb7af8c4105a6adc89ec77bf52e79838c288d5a28ecbdb8deffed01914a",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/Local-Language-Models.pdf",
+      "category": "manuscript-companion",
+      "bytes": 151882,
+      "sha256": "ca1329f8e5ea2d5bc5376cb2076518b607856435de227a0102f9bf96a246e231",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/README.md",
+      "category": "manuscript",
+      "bytes": 3164,
+      "sha256": "4b18981afdeb50bfd87c34847ff288b342879eb11da08c95653164342e2fdf65",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 1895,
+      "sha256": "d53c38d56c8d79fbaf07dfbab5630d9321c14c733fc2749e7e94ca8fb9da0595",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/SOURCES.md",
+      "category": "manuscript",
+      "bytes": 6210,
+      "sha256": "472677282eee622bffd97e72842d723e9d3398329477bd45461b1e51dfe75017",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/analyse.py",
+      "category": "manuscript-companion",
+      "bytes": 7588,
+      "sha256": "acd8b281b854a36cbfd251f410bc434cebb71a21fd3185d02db0d0d7cfc7c1e2",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/choices.csv",
+      "category": "manuscript-companion",
+      "bytes": 42042,
+      "sha256": "02ee513e464d27828af008e944555dcdc7204c9913897954da20761ed8f130c4",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/constrained.py",
+      "category": "manuscript-companion",
+      "bytes": 5744,
+      "sha256": "74dd8bbbe300467d76a3bc361d516c90f5f099df162693c5ec262a22db84ef13",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/followup.md",
+      "category": "manuscript",
+      "bytes": 1066,
+      "sha256": "eed51362c4938bf349bee8351a40f3437b78b607dc2d6f91f7def969cd1d0957",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/limited.csv",
+      "category": "manuscript-companion",
+      "bytes": 3221,
+      "sha256": "f91c04bef7c670750760ae2f3f4f4683ae5153d599a74e4a84ab0d647b3a2427",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/papers/01-qwen4-efficiency.md",
+      "category": "manuscript",
+      "bytes": 8440,
+      "sha256": "ac6c0a72912662c6cee8d269107ccc4592ea7b9d4731d9388b289c4c7758a539",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/papers/02-openzero-choice-order.md",
+      "category": "manuscript",
+      "bytes": 8170,
+      "sha256": "40b3e4492b4b5df71acd078cf8603f711d45735159258530d1978121bf10e858",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/papers/03-spectra-deadlines.md",
+      "category": "manuscript",
+      "bytes": 8424,
+      "sha256": "3d826ecda43cbb604bbae44b50df5de523f76563de3919394ae83b0f9c1b7631",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/pdf/01-qwen4-efficiency.pdf",
+      "category": "manuscript-companion",
+      "bytes": 123450,
+      "sha256": "929c573cc2bbc37617724888c3325365d0fad7c4f456f6c6da3e9b1ac2a17ab9",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/pdf/02-openzero-choice-order.pdf",
+      "category": "manuscript-companion",
+      "bytes": 121186,
+      "sha256": "25765755c59506cbd1ff85890a243b95689ea83f6c8d2d48fe99079b63f8bf6b",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/pdf/03-spectra-deadlines.pdf",
+      "category": "manuscript-companion",
+      "bytes": 121981,
+      "sha256": "e6a8c240d154968cc6e7d98511c0836e1b32f012cbd40c5b548d1d9b41239142",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/plan.md",
+      "category": "manuscript",
+      "bytes": 1788,
+      "sha256": "e6e1d5bd2f261006ce043505d2655a45e073c278353d46340aee67a47f1117e8",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/probe.csv",
+      "category": "manuscript-companion",
+      "bytes": 40472,
+      "sha256": "afebe769a6bff9cec201e738ab9fc90e0b0aa40a0ebe06d5e9e1fd8a3512641c",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/probe.py",
+      "category": "manuscript-companion",
+      "bytes": 5713,
+      "sha256": "b9d0878ceb505869ee37c0c0b3563f93cf67c825684ced92e2af3bda232e71bd",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/qwen4.csv",
+      "category": "manuscript-companion",
+      "bytes": 12886,
+      "sha256": "cf2e9b43cfc32e9e3d170a165a66e7673d749cb44b6011741519eabb3a70c066",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/rebuild.py",
+      "category": "manuscript-companion",
+      "bytes": 3354,
+      "sha256": "9b81e07b6a0d36185b997d1842b57cd86dae45d301a3514c6693195ecd309291",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/responses.csv",
+      "category": "manuscript-companion",
+      "bytes": 3979,
+      "sha256": "26a771b1b2d5ffa9e197b3d20a63c0dde6da8b8be77a280f5400abe9cf448450",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/results.json",
+      "category": "manuscript-companion",
+      "bytes": 22247,
+      "sha256": "1eebdae85121160694e82cb4af68923553a302d902d28ea162069fa8a4d9455a",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/spectra.csv",
+      "category": "manuscript-companion",
+      "bytes": 10579,
+      "sha256": "80b8c7e47b8d0549c96e6d616deffe31d506b58ca3b5763d2df47221926bbf19",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/local-language-models-2026/verify.py",
+      "category": "manuscript-companion",
+      "bytes": 2375,
+      "sha256": "135b9522da5db2e9ba7602865277ec1d745a9c2f19a70cb64e2739708ff59261",
+      "nearby_notices": [
+        "papers/local-language-models-2026/LICENSE.md"
+      ]
     },
     {
       "path": "papers/local-llm-serving-path-benchmark-2026-07-26.md",

@@ -1,0 +1,5 @@
+# Exploratory grammar control
+
+The unconstrained study completed first. Inspecting the outputs revealed that some responses began with a letter and then repeated an action or added an explanation. Before starting the second run, the following analysis was chosen. Preserve the original exact-letter score. Also report the first non-space A or B when followed by a word boundary. Repeat the identical 96 prompts with the grammar root ::= "A" | "B". Compare exact matches under the two conditions, validity, changed leading choices, the count of complete four-presentation items, success by state and order, and paired success within each family. This is a post hoc formatting intervention. The same items were reused deliberately. No new training took place. No content-based reruns or question changes.
+
+The first run used probe.py, SHA-256 b9d0878ceb505869ee37c0c0b3563f93cf67c825684ced92e2af3bda232e71bd. The second used the same source with the grammar field added to the request. The release includes both executable copies. Both use the same prompt CSV digest.
