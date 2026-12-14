@@ -5,5 +5,6 @@ type: dataset
 authors:
   - family-names: Hussain
     given-names: Shafaet Brady
+    orcid: "https://orcid.org/0009-0003-3420-7544"
 url: "https://github.com/ResearchForumOnline/research"
 abstract: "A public collection of working papers, benchmark notes, and reproducibility artifacts. Individual works retain their own authorship and reuse terms."
