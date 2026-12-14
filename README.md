@@ -1,6 +1,6 @@
 # ResearchForumOnline Research
 
-Preserved public research papers, mathematical specifications and reproducibility artifacts by Shafaet Brady Hussain and identified contributors. GitHub is the durable publication location; former hosted services are not required to read this repository.
+Preserved public research papers, mathematical specifications and reproducibility artifacts by [Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) and identified contributors. GitHub is the durable publication location; former hosted services are not required to read this repository.
 
 [Start with runnable examples](docs/START_HERE.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
