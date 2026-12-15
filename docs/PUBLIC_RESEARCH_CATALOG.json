@@ -1343,8 +1343,8 @@
     {
       "path": "papers/delegated-action-receipts-1.0.md",
       "category": "manuscript",
-      "bytes": 11557,
-      "sha256": "487f3110beb73df80917466e6b03b3615afcd25e560c471113e16d66146a9327",
+      "bytes": 11631,
+      "sha256": "d629aab41ed504f6b1f8079a9e89720d04e90f0134a6b504e5e08083ebe996b4",
       "title": "When the right attempt gets two answers",
       "author": "Shafaet Brady Hussain",
       "date": "2026-12-15",
@@ -2222,8 +2222,8 @@
     {
       "path": "papers/two-wrapping-keys-and-srtp-1.0.md",
       "category": "manuscript",
-      "bytes": 6028,
-      "sha256": "77ac0bbc3b524923f3a9675920226076633a5654b12cd8a23bfd7df1167e9aaa",
+      "bytes": 6102,
+      "sha256": "effbb240cd32b8a595ce8404431ff63e4c25ff58d3013d98f9c8b7bd4cf3d646",
       "title": "Two wrapping keys, one media hop",
       "author": "Shafaet Brady Hussain",
       "date": "2026-12-15",

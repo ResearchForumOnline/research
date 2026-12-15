@@ -13,7 +13,7 @@ license: "CC BY 4.0"
 
 **Shafaet Brady Hussain** · TalkToAI · Nottingham, UK · [ORCID 0009-0003-3420-7544](https://orcid.org/0009-0003-3420-7544)
 
-15 December 2026 · Working paper 1.0 · CC BY 4.0
+15 December 2026 · Working paper 1.0 · CC BY 4.0 · [DOI 10.5281/zenodo.25241972](https://doi.org/10.5281/zenodo.25241972)
 
 [PDF](delegated-action-receipts-1.0.pdf) · [Data and code](../artifacts/delegated-action-receipts-1.0/) · [Evidence ledger](../sources/delegated-action-receipts-1.0.md) · [RagLeap PR #2003](https://github.com/ragleap/ragleap-core/pull/2003)
 

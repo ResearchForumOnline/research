@@ -1,0 +1,31 @@
+# Research papers, models and software
+
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all nine works](zenodo-works.bib)
+
+Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
+
+## Two studies of RagLeap Core
+
+| Research question | Read and reproduce | Cite the archived version |
+| --- | --- | --- |
+| What does wrapping a key twice cost compared with protecting 200 synthetic audio packets? | [Two wrapping keys, one media hop](../papers/two-wrapping-keys-and-srtp-1.0.md) · [Offline experiment](../sources/two-wrapping-keys-and-srtp-1.0.md) | Technical note · 15 Dec 2026 · [10.5281/zenodo.25241986](https://doi.org/10.5281/zenodo.25241986) |
+| What can an approval establish when the same attempt returns conflicting results? | [When the right attempt gets two answers](../papers/delegated-action-receipts-1.0.md) · [Reproduce 139 delivery histories](../artifacts/delegated-action-receipts-1.0/) | Working paper · 15 Dec 2026 · [10.5281/zenodo.25241972](https://doi.org/10.5281/zenodo.25241972) |
+
+## Study collections and data
+
+| Collection | Data and methods | Cite the collection |
+| --- | --- | --- |
+| [Local Language Models](../papers/local-language-models-2026/) covers output budgets, decision consistency and response deadlines in three studies. | [Hugging Face tables](https://huggingface.co/datasets/shafire/local-language-model-studies) · [Sources and scripts](../papers/local-language-models-2026/SOURCES.md) | 13 Dec 2026 · [10.5281/zenodo.25148335](https://doi.org/10.5281/zenodo.25148335) |
+| [Evidence and Computation](../papers/evidence-and-computation-2026/) collects ten studies in mathematical modelling, local AI and encryption. | [Hugging Face tables](https://huggingface.co/datasets/shafire/evidence-and-computation) · [Sources and scripts](../papers/evidence-and-computation-2026/SOURCES.md) | 13 Dec 2026 · [10.5281/zenodo.25147338](https://doi.org/10.5281/zenodo.25147338) |
+
+## Earlier work
+
+| Work | Type and date | Cite the archived version |
+| --- | --- | --- |
+| [TalkToAi Code Qwen4 35B A3B Research v2 GGUF](https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF) | Model · 11 Dec 2026 | [10.5281/zenodo.25095191](https://doi.org/10.5281/zenodo.25095191) |
+| [Zero Boundary Algebra 1.1](../papers/zero-boundary-algebra-formal-specification-1.1.md) | Preprint · 18 Aug 2026 | [10.5281/zenodo.21987913](https://doi.org/10.5281/zenodo.21987913) |
+| [Boundary-Oriented Evaluation of a Deployed AI Agent Service](../papers/zerothink-public-boundary-evaluation-2026-07-26.md) | Case study · 26 Jul 2026 | [10.5281/zenodo.21581974](https://doi.org/10.5281/zenodo.21581974) |
+| ZeroMint AIOS AI OPERATING SYSTEM | Software · 22 Feb 2026 | [10.5281/zenodo.18735759](https://doi.org/10.5281/zenodo.18735759) |
+| ZeroThink Architecture | Technical note · 19 Jan 2026 | [10.5281/zenodo.18305187](https://doi.org/10.5281/zenodo.18305187) |
+
+The July case study has two deposits. If you used the [first version](https://doi.org/10.5281/zenodo.21581540), cite that version. The table and BibTeX file use the second.

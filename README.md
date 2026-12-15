@@ -2,7 +2,7 @@
 
 Preserved public research papers, mathematical specifications and reproducibility artifacts by [Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) and identified contributors. GitHub is the durable publication location; former hosted services are not required to read this repository.
 
-[Start with runnable examples](docs/START_HERE.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
+[Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
 [Reuse rights](LICENSE.md): the author's original manuscripts are CC BY 4.0 and original reproducibility code and maintenance tools are MIT. Third-party material, separately licensed applications and existing notices keep their own terms. The [research catalog](docs/OPEN_RESEARCH.md) distinguishes papers, reference implementations and full applications.
 
@@ -41,9 +41,13 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 This offline study separates the cost of two key wraps from the cost of SRTP on 200 synthetic audio packets. [Read the note](papers/two-wrapping-keys-and-srtp-1.0.md) · [PDF](papers/two-wrapping-keys-and-srtp-1.0.pdf) · [Evidence and reproduction](sources/two-wrapping-keys-and-srtp-1.0.md) · [Contributor experiment](https://github.com/ResearchForumOnline/ragleap-core/blob/f4965e44872a5b316d38266af03bc6abf319f6f9/benchmarks/phone/srtp_custody.py)
 
+[Zenodo DOI 10.5281/zenodo.25241986](https://doi.org/10.5281/zenodo.25241986)
+
 ### When the right attempt gets two answers (15 December 2026)
 
 An approval can identify the right child and still leave the result unresolved. This study examines 139 possible delivery histories and reports 14 focused tests for a proposed RagLeap Core change. [Read the paper](papers/delegated-action-receipts-1.0.md) · [PDF](papers/delegated-action-receipts-1.0.pdf) · [Reproduce the results](artifacts/delegated-action-receipts-1.0/) · [Evidence ledger](sources/delegated-action-receipts-1.0.md) · [Upstream pull request](https://github.com/ragleap/ragleap-core/pull/2003)
+
+[Zenodo DOI 10.5281/zenodo.25241972](https://doi.org/10.5281/zenodo.25241972)
 
 ### Local Language Models (13 December 2026)
 

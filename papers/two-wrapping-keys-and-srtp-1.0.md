@@ -13,7 +13,7 @@ license: "CC BY 4.0"
 
 **Shafaet Brady Hussain** · TalkToAI · Nottingham, UK · [ORCID 0009-0003-3420-7544](https://orcid.org/0009-0003-3420-7544)
 
-15 December 2026 · Technical note 1.0 · CC BY 4.0
+15 December 2026 · Technical note 1.0 · CC BY 4.0 · [DOI 10.5281/zenodo.25241986](https://doi.org/10.5281/zenodo.25241986)
 
 [PDF](two-wrapping-keys-and-srtp-1.0.pdf) · [Experiment](https://github.com/ResearchForumOnline/ragleap-core/blob/f4965e44872a5b316d38266af03bc6abf319f6f9/benchmarks/phone/srtp_custody.py) · [Evidence and reproduction](../sources/two-wrapping-keys-and-srtp-1.0.md) · [Test notes](https://github.com/ResearchForumOnline/ragleap-core/blob/f4965e44872a5b316d38266af03bc6abf319f6f9/benchmarks/phone/srtp-custody.md)
 
