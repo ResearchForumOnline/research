@@ -1157,8 +1157,8 @@
     {
       "path": "artifacts/spectramind-v2-paired-evaluation-1.0/README.md",
       "category": "reproducibility-artifact",
-      "bytes": 4857,
-      "sha256": "e79a484d55c7dcadc127fb9559d8a51f6503cc7508d0040eb179fb7d3727316c",
+      "bytes": 5334,
+      "sha256": "cc8c0cb6c8783d8983278e09f33d2787ae8115af93facd40b7d4eddfe8fd9a45",
       "nearby_notices": [
         "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
       ]
@@ -1167,7 +1167,7 @@
       "path": "artifacts/spectramind-v2-paired-evaluation-1.0/SHA256SUMS",
       "category": "reproducibility-artifact",
       "bytes": 1433,
-      "sha256": "d6091d48793fda663e2d1951bde67aa30480b691b8bbb2f80513cb7c7368f5a7",
+      "sha256": "d28830c1766e8f0fb5a8861131e75e5c369c2a55de9a644cae9b94a6090dd1fd",
       "nearby_notices": [
         "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
       ]
@@ -1256,8 +1256,8 @@
     {
       "path": "artifacts/spectramind-v2-paired-evaluation-1.0/retry.py",
       "category": "reproducibility-artifact",
-      "bytes": 2747,
-      "sha256": "5f6061295e1b0b06d0a9e9eb3585b30a53483de47f29e4f2ed840d7d8d365486",
+      "bytes": 8320,
+      "sha256": "34b5690303fd4ff236d859af4f9e6d214b4aedf9be25b851b0c3c829195895d5",
       "nearby_notices": [
         "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
       ]
@@ -2910,8 +2910,8 @@
     {
       "path": "papers/spectramind-v2-paired-evaluation-1.0/README.md",
       "category": "manuscript",
-      "bytes": 3313,
-      "sha256": "a8a02c5f4c49064ae76e88d33d85ef12f5f6365a6370982d91e29ed524e0292c"
+      "bytes": 3711,
+      "sha256": "696326bfa8a01c12ff9531b9b366ec6f3ffe5736ed6708f30125ec0ad720268d"
     },
     {
       "path": "papers/spectramind-v2-paired-evaluation-1.0/spectramind-v2-paired-evaluation.pdf",

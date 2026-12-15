@@ -1,6 +1,6 @@
 # Reproducing the SpectraMind v2 paired evaluation
 
-Shafaet Brady Hussain · 15 December 2026 · [Preprint and files](https://doi.org/10.5281/zenodo.25254443) · [Pinned release](https://huggingface.co/shafire/SpectraMind-v2/tree/f741d0b5a27d64d743bb8a8aa00ce589b07a33f0)
+Shafaet Brady Hussain · 15 December 2026 · [Preprint and files](https://doi.org/10.5281/zenodo.25254443) · [Pinned release](https://huggingface.co/shafire/SpectraMind-v2/tree/6f45e3670a4259e67f65b5d9377e7a936cc044ee)
 
 ## Check the measured results offline
 
@@ -22,13 +22,23 @@ The script checks SHA-256 values, re-applies the released scoring functions and 
 
 ## Run the additional 30 generations
 
-The optional GPU or CPU run uses a local llama.cpp server with Qwen4 support. The reference environment used Windows Vulkan b12969 and an 8 GB RTX 3050 with 32 GB of RAM. Download the [original reproduction kit](https://huggingface.co/shafire/SpectraMind-v2/resolve/f741d0b5a27d64d743bb8a8aa00ce589b07a33f0/reproduction.zip) and verify SHA-256 `5884dc9b5cfa81b1d1218ae202f6d139a5eb552dc1cbd223574f42da80ac8a27`. Download both [Unsloth UD-IQ3_S parent shards](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ3_S) and compare their SHA-256 values with `basefiles.json` inside that kit. Keep them together in a folder named parent. Supply the path to a trusted local engine.
+The optional rerun uses the two original Qwen4 parent shards and the evaluation files in this directory. The earlier rerun command in the Zenodo 1.0 archive relied on a retired model kit. The archived paper, answers, model weights and scoring rules are unchanged. Use this GitHub directory for new generations. The archived offline table checker still works on its own.
+
+First verify the five public inputs and the order of all 30 requests. This check runs locally without a model.
 
 ```shell
-python retry.py /path/to/llama-server parent reproduction.zip --out repeat-local.json
+python retry.py --check-plan
 ```
 
-Use a new output path for every independent run. An interrupted run resumes at the next item when the same output is used. The script only reads the pinned code files and template it needs from the verified kit. It runs on loopback with a temporary credential. There is no external tool execution. The replay can produce different text even with greedy decoding. Keep your own generated results separate from this archive.
+The script selects the 15 items that reached the token limit in the Context run in `responses.json`. It reads the questions from `release-suite.json` and checks their order against `repeat.json`. The template and scorer are the same files used for the paper. The old archive digest in `repeat.json` records the original experiment. A new run records each input digest separately.
+
+Download both [Unsloth UD-IQ3_S parent shards](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ3_S) into a folder called `parent`. Supply a trusted local llama.cpp server with Qwen4 support. The reference system used Windows Vulkan b12969, an 8 GB RTX 3050 and 32 GB of RAM. The script reads both shards to verify their SHA-256 digests before starting the server. This can take several minutes.
+
+```shell
+python retry.py /path/to/llama-server parent --out repeat-local.json
+```
+
+Use a new output path for each independent run. An interrupted run resumes after the saved prefix of requests. The server listens on loopback with a temporary credential. Greedy decoding can still yield different text across runs. Keep your generated results separate from this archive.
 
 ## Rights and attribution
 

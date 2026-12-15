@@ -2,3 +2,5 @@
 *.docx binary
 *.zip binary
 artifacts/offline-circuit-protocol-1.0/** text eol=lf
+artifacts/spectramind-v2-paired-evaluation-1.0/** text eol=lf
+artifacts/spectramind-q-template-swap-1.0/** text eol=lf
