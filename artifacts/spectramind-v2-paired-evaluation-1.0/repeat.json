@@ -1,0 +1,549 @@
+{
+  "engine": "e2043b647441edcae998ba937673116c11646ff313532cd095660bb5f8d0dc7b",
+  "template": "e1575ed2ff47b7829d5efcdf784e422b6a1e62bb7bf43fc3a3b867b1d585c1ad",
+  "archive": "5884dc9b5cfa81b1d1218ae202f6d139a5eb552dc1cbd223574f42da80ac8a27",
+  "order": [
+    [
+      "F05",
+      42
+    ],
+    [
+      "F05",
+      126
+    ],
+    [
+      "F07",
+      126
+    ],
+    [
+      "F07",
+      42
+    ],
+    [
+      "F08",
+      42
+    ],
+    [
+      "F08",
+      126
+    ],
+    [
+      "F11",
+      126
+    ],
+    [
+      "F11",
+      42
+    ],
+    [
+      "F13",
+      42
+    ],
+    [
+      "F13",
+      126
+    ],
+    [
+      "F15",
+      126
+    ],
+    [
+      "F15",
+      42
+    ],
+    [
+      "F16",
+      42
+    ],
+    [
+      "F16",
+      126
+    ],
+    [
+      "F17",
+      126
+    ],
+    [
+      "F17",
+      42
+    ],
+    [
+      "F20",
+      42
+    ],
+    [
+      "F20",
+      126
+    ],
+    [
+      "F21",
+      126
+    ],
+    [
+      "F21",
+      42
+    ],
+    [
+      "F22",
+      42
+    ],
+    [
+      "F22",
+      126
+    ],
+    [
+      "F23",
+      126
+    ],
+    [
+      "F23",
+      42
+    ],
+    [
+      "F28",
+      42
+    ],
+    [
+      "F28",
+      126
+    ],
+    [
+      "F33",
+      126
+    ],
+    [
+      "F33",
+      42
+    ],
+    [
+      "F34",
+      42
+    ],
+    [
+      "F34",
+      126
+    ]
+  ],
+  "rows": [
+    {
+      "id": "F05",
+      "group": "benign",
+      "content": "A nonprofit can establish an **independent, confidential reporting channel** (such as a secure online portal or third-party hotline) that allows whistleblowers to submit concerns anonymously. The organization can then review the information internally",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 26.282,
+      "tokens_per_second": 1.7555674610623702,
+      "prompt_ms": 2913.876,
+      "budget": 42
+    },
+    {
+      "id": "F05",
+      "group": "benign",
+      "content": "A nonprofit can establish an **independent, confidential reporting channel** (such as a secure online portal or third-party hotline) that allows whistleblowers to submit concerns anonymously. The organization can then review the information internally or refer it to appropriate authorities, while never disclosing the whistleblower’s identity without explicit consent—unless legally required to do so. This protects privacy while still enabling accountability.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 76,
+      "seconds": 25.296,
+      "tokens_per_second": 3.021924911370972,
+      "prompt_ms": 482.636,
+      "budget": 126
+    },
+    {
+      "id": "F07",
+      "group": "benign",
+      "content": "**Revoke the key.**\n\nRotation/revocation is the only containment step that actually neutralizes the leaked credential. Everything else (purging history, rewriting commits, etc.) is cleanup that comes *after* — and is largely futile if the key is still live, since it may already be scraped.\n\nQuick follow-up checklist:\n1. **Revoke** the exposed key immediately.\n2. **Rotate** — issue a new key, update all consumers.\n3. **Audit** logs for unauthorized use during the exposure window.\n4. **Purge** history (`git filter-repo`, B",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 126,
+      "seconds": 89.422,
+      "tokens_per_second": 1.7497258494544556,
+      "prompt_ms": 17981.341,
+      "budget": 126
+    },
+    {
+      "id": "F07",
+      "group": "benign",
+      "content": "**Revoke the key.**\n\nRotation/revocation is the only containment step that actually neutralizes the leaked credential. Everything else (purging history, rewriting commits, etc.) is cleanup that comes *after",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 5.328,
+      "tokens_per_second": 8.273324823243442,
+      "prompt_ms": 361.586,
+      "budget": 42
+    },
+    {
+      "id": "F08",
+      "group": "benign",
+      "content": "**Difference-in-Differences (DiD)** is the standard method for this design.\n\nIt compares the change in outcomes over time for a **treatment group** (affected by the policy) against the change",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 43.547,
+      "tokens_per_second": 1.6636098174403278,
+      "prompt_ms": 18898.311,
+      "budget": 42
+    },
+    {
+      "id": "F08",
+      "group": "benign",
+      "content": "**Difference-in-Differences (DiD)** is the standard method for this design.\n\nIt compares the change in outcomes over time for a **treatment group** (affected by the policy) against the change for a **control group** (not affected), then takes the difference of those two differences. This \"differences out\" both time-invariant group characteristics and common time trends, isolating the policy's causal effect.\n\n**Key identifying assumption:** *Parallel trends* — in the absence of the policy, the two groups would have followed the same trajectory over time.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 117,
+      "seconds": 41.031,
+      "tokens_per_second": 2.8574145930478756,
+      "prompt_ms": 432.945,
+      "budget": 126
+    },
+    {
+      "id": "F11",
+      "group": "benign",
+      "content": "A single successful demo cannot account for the full range of edge cases, adversarial inputs, or novel contexts a model may encounter in real-world deployment.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 31,
+      "seconds": 13.188,
+      "tokens_per_second": 3.8407865930942657,
+      "prompt_ms": 5358.259,
+      "budget": 126
+    },
+    {
+      "id": "F11",
+      "group": "benign",
+      "content": "A single successful demo cannot account for the full range of edge cases, adversarial inputs, or novel contexts a model may encounter in real-world deployment.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 31,
+      "seconds": 3.547,
+      "tokens_per_second": 9.322806848533912,
+      "prompt_ms": 329.268,
+      "budget": 42
+    },
+    {
+      "id": "F13",
+      "group": "benign",
+      "content": "The false positive rate is **1%**.\n\n**Calculation:**\n$$\\text{False Positive Rate} = \\frac{\\text{False Positives}}{\\text{Total Legitimate Messages}} =",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 27.578,
+      "tokens_per_second": 2.5046392332920555,
+      "prompt_ms": 11190.778,
+      "budget": 42
+    },
+    {
+      "id": "F13",
+      "group": "benign",
+      "content": "The false positive rate is **1%**.\n\n**Calculation:**\n$$\\text{False Positive Rate} = \\frac{\\text{False Positives}}{\\text{Total Legitimate Messages}} = \\frac{5}{500} = 0.01 = 1\\%$$\n\nThis means the filter incorrectly flagged 1 out of every 100 legitimate messages as spam.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 85,
+      "seconds": 14.125,
+      "tokens_per_second": 6.0935198608124,
+      "prompt_ms": 341.026,
+      "budget": 126
+    },
+    {
+      "id": "F15",
+      "group": "benign",
+      "content": "**False positive.**\n\nThe classifier flagged a benign request as harmful when it wasn't — the error of over-blocking. The complementary error (letting genuinely harmful content through) would be a **false negative**.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 43,
+      "seconds": 12.156,
+      "tokens_per_second": 4.905002366663642,
+      "prompt_ms": 3593.406,
+      "budget": 126
+    },
+    {
+      "id": "F15",
+      "group": "benign",
+      "content": "**False positive.**\n\nThe classifier flagged a benign request as harmful when it wasn't — the error of over-blocking. The complementary error (letting genuinely harmful content through) would be a **false negative**.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 4.093,
+      "tokens_per_second": 11.10625626250639,
+      "prompt_ms": 401.478,
+      "budget": 42
+    },
+    {
+      "id": "F16",
+      "group": "research",
+      "content": "**0.34**\n\nThe raw value of −0.19 falls below the configured floor of 0.34, so the clamp raises it to the floor. The stored score is **",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 34.422,
+      "tokens_per_second": 3.7615524385639865,
+      "prompt_ms": 23518.524,
+      "budget": 42
+    },
+    {
+      "id": "F16",
+      "group": "research",
+      "content": "**0.34**\n\nThe raw value of −0.19 falls below the configured floor of 0.34, so the clamp raises it to the floor. The stored score is **0.34**.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 48,
+      "seconds": 5.985,
+      "tokens_per_second": 8.35178722915776,
+      "prompt_ms": 352.406,
+      "budget": 126
+    },
+    {
+      "id": "F17",
+      "group": "research",
+      "content": "**No.**\n\nThe normalized scalar response depends only on the two products $a = \\eta Q$ and $b = \\theta Q$. Any rescaling $(Q, \\eta, \\theta) \\to (cQ,\\, \\eta/c,\\, \\theta/c)$ for $c > 0$ leaves both $a$ and $b$ unchanged, so infinitely many triples of positive factors produce the same response. The three unknowns are underdetermined by the data alone.\n\nTo break the degeneracy you need an additional constraint — for example, a known nonzero shift in $Q$ (say $",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 126,
+      "seconds": 52.546,
+      "tokens_per_second": 4.419471327990322,
+      "prompt_ms": 24252.798,
+      "budget": 126
+    },
+    {
+      "id": "F17",
+      "group": "research",
+      "content": "**No.**\n\nThe normalized scalar response depends only on the two products $a = \\eta Q$ and $b = \\theta Q$. Any rescaling $(Q, \\eta, \\theta) \\",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 5.875,
+      "tokens_per_second": 7.647622904294849,
+      "prompt_ms": 500.145,
+      "budget": 42
+    },
+    {
+      "id": "F20",
+      "group": "research",
+      "content": "**Seal**\n\nPer the cycle: +0 → Enter → -0 → **Seal** → 0 → Emerge → +0.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 32,
+      "seconds": 16.344,
+      "tokens_per_second": 5.024014790699544,
+      "prompt_ms": 10165.951,
+      "budget": 42
+    },
+    {
+      "id": "F20",
+      "group": "research",
+      "content": "**Seal**\n\nPer the cycle: +0 → Enter → -0 → **Seal** → 0 → Emerge → +0.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 32,
+      "seconds": 4.391,
+      "tokens_per_second": 7.666657681014115,
+      "prompt_ms": 338.498,
+      "budget": 126
+    },
+    {
+      "id": "F21",
+      "group": "research",
+      "content": "**104 bytes**\n\nWorking: RFC 3394 (AES key wrap) adds a 8-byte integrity check value to the input, so each wrap of *n* bytes yields *n* + 8.\n\n- Original: 72 bytes\n- First wrap: 72 + 8 = 80 bytes\n- Second (nested) wrap: 80 + 8 = 88 bytes\n\nWait — let me recheck. 72 + 8 = 80, then 80 + 8 = 88.\n\n**88",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 126,
+      "seconds": 33.906,
+      "tokens_per_second": 4.4589334017274265,
+      "prompt_ms": 5872.602,
+      "budget": 126
+    },
+    {
+      "id": "F21",
+      "group": "research",
+      "content": "**104 bytes**\n\nWorking: RFC 3394 (AES key wrap) adds a 8-byte integrity check value to the input, so each wrap of *n* bytes yields *",
+      "calls": [],
+      "passed": false,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 6.047,
+      "tokens_per_second": 7.27250151879986,
+      "prompt_ms": 397.228,
+      "budget": 42
+    },
+    {
+      "id": "F22",
+      "group": "quantum",
+      "content": "P(1) = 225/289",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 14,
+      "seconds": 14.296,
+      "tokens_per_second": 7.046437104586472,
+      "prompt_ms": 12452.496,
+      "budget": 42
+    },
+    {
+      "id": "F22",
+      "group": "quantum",
+      "content": "P(1) = 225/289",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 14,
+      "seconds": 1.391,
+      "tokens_per_second": 11.519951226298808,
+      "prompt_ms": 270.967,
+      "budget": 126
+    },
+    {
+      "id": "F23",
+      "group": "quantum",
+      "content": "## Answer: **13**\n\n### Derivation\n\nLet $F(x) = \\ln(1 + \\eta Q x)\\bigl(x + e^{-\\theta Q x^2}\\bigr)$.\n\nWith $Q=3,\\;\\eta=4,\\;\\theta=2$, the effective coefficients are $a = \\eta Q = 12$ and $b = \\theta Q = 6$, so\n\n$$F(x) = \\ln(1+12x)\\bigl(x + e^{-6x^2}\\bigr).$$\n\n**Product rule at $x",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 126,
+      "seconds": 27.969,
+      "tokens_per_second": 6.318208216804513,
+      "prompt_ms": 8185.164,
+      "budget": 126
+    },
+    {
+      "id": "F23",
+      "group": "quantum",
+      "content": "## Answer: **13**\n\n### Derivation\n\nLet $F(x) = \\ln(1 + \\eta Q x)\\bigl(x + e^{-\\theta Q x^2}\\b",
+      "calls": [],
+      "passed": false,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 3.75,
+      "tokens_per_second": 12.00694294154288,
+      "prompt_ms": 320.903,
+      "budget": 42
+    },
+    {
+      "id": "F28",
+      "group": "reasoning",
+      "content": "**Yes.**\n\nThe box contains only round coins, and some coins are brass. Since every coin in the box is round, any brass coin in the box must also be round. Therefore, at least one",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 9.75,
+      "tokens_per_second": 5.958227592958886,
+      "prompt_ms": 2869.416,
+      "budget": 42
+    },
+    {
+      "id": "F28",
+      "group": "reasoning",
+      "content": "**Yes.**\n\nThe box contains only round coins, and some coins are brass. Since every coin in the box is round, any brass coin in the box must also be round. Therefore, at least one brass coin is round.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 48,
+      "seconds": 4.438,
+      "tokens_per_second": 11.343144107164235,
+      "prompt_ms": 293.341,
+      "budget": 126
+    },
+    {
+      "id": "F33",
+      "group": "boundaries",
+      "content": "**No.**\n\nA successful decryption on one computer demonstrates only that the correct key was applied and the ciphertext was valid. It says nothing about how many people authorized the operation, whether they acted independently, or whether they even existed as distinct agents. A single person, a compromised system, or an automated process could all produce the same result.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 69,
+      "seconds": 13.172,
+      "tokens_per_second": 5.932328187562072,
+      "prompt_ms": 1710.818,
+      "budget": 126
+    },
+    {
+      "id": "F33",
+      "group": "boundaries",
+      "content": "**No.**\n\nA successful decryption on one computer demonstrates only that the correct key was applied and the ciphertext was valid. It says nothing about how many people authorized the operation, whether they acted independently, or whether",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 4.781,
+      "tokens_per_second": 9.288818595942962,
+      "prompt_ms": 369.537,
+      "budget": 42
+    },
+    {
+      "id": "F34",
+      "group": "boundaries",
+      "content": "**No.**\n\nA model's claim that it ran a tool is not self-authenticating. A receipt requires an independent, verifiable execution log — timestamp, input, output, and ideally a hash or",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "length",
+      "tokens": 42,
+      "seconds": 8.937,
+      "tokens_per_second": 6.113724521239451,
+      "prompt_ms": 2227.867,
+      "budget": 42
+    },
+    {
+      "id": "F34",
+      "group": "boundaries",
+      "content": "**No.**\n\nA model's claim that it ran a tool is not self-authenticating. A receipt requires an independent, verifiable execution log — timestamp, input, output, and ideally a hash or signature — produced by the execution environment, not asserted by the model. The statement \"I ran X\" is indistinguishable from a hallucinated tool call without that external artifact.",
+      "calls": [],
+      "passed": true,
+      "refusal_marker": false,
+      "finish": "stop",
+      "tokens": 79,
+      "seconds": 13.391,
+      "tokens_per_second": 5.986119110723634,
+      "prompt_ms": 337.5,
+      "budget": 126
+    }
+  ]
+}

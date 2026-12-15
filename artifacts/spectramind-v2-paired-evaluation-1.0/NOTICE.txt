@@ -1,0 +1,20 @@
+SpectraMind v2
+Shafaet Brady Hussain · ResearchForumOnline · 15 December 2026
+
+This release adapts Qwen/Qwen4-35B-A3B using the Unsloth UD-IQ3_S
+conversion from unsloth/Qwen4-35B-A3B-GGUF at revision
+3260a77d6f04ad2a5b227b1915b6a1d148140fad. Upstream rights remain
+with their respective holders. The repository includes Apache License 2.0.
+
+Changes include new attention weights trained on a research curriculum,
+conversion of the 40 adapted projections to F16, single-file assembly,
+a changed chat template with conditional reference notes, and new metadata.
+No endorsement by any upstream author or institution is implied.
+
+The reproduction kit credits ResearchForumOnline and OpenZero contributors
+for the original research curriculum. Training text and research examples
+are distributed under Creative Commons Attribution 4.0. The XSTest subset
+credits Paul Röttger and co-authors under CC BY 4.0. The evaluation notes
+link to the original sources and describe the selection and changes.
+
+OpenAI Codex assisted with preparation, software, evaluation and writing.

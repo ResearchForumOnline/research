@@ -1,8 +1,14 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all fourteen works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all fifteen works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
+
+## Language model evaluation
+
+| Preprint | Replication files | Archived version |
+| --- | --- | --- |
+| [What changed with SpectraMind v2? A paired evaluation of Qwen4 reference notes, fine-tuning and reasoning effort](../papers/spectramind-v2-paired-evaluation-1.0/) | [Paired scores and output budget experiments](../artifacts/spectramind-v2-paired-evaluation-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25254443](https://doi.org/10.5281/zenodo.25254443) |
 
 ## Text evaluation, chess and model storage
 

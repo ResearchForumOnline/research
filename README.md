@@ -37,6 +37,10 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### What changed with SpectraMind v2? (15 December 2026)
+
+A comparison of Qwen4 reference notes, attention fine-tuning and reasoning effort. Fifteen paired reruns show why a correct number in an unfinished answer can mislead a benchmark. [Read the paper](papers/spectramind-v2-paired-evaluation-1.0/) · [Reproduce the tables](artifacts/spectramind-v2-paired-evaluation-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25254443) · [Model](https://huggingface.co/shafire/SpectraMind-v2)
+
 ### How much test text has a training copy? A ten-fold audit of SpectraMind (15 December 2026)
 
 Of 580,670 nonblank rows, 92,897 have a normalized copy in another file. An assignment with no cross-fold copies keeps every nonblank row and balances ten character totals to within one. [Read the paper](papers/spectramind-split-audit-1.0/) · [Reproduce the tables](artifacts/spectramind-split-audit-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25247746)

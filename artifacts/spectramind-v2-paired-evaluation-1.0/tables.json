@@ -1,0 +1,543 @@
+{
+  "comparison": {
+    "summary": {
+      "Qwen4": {
+        "n": 41,
+        "correct": 29,
+        "secondary": 29,
+        "capped": 14,
+        "accepted_capped": 5,
+        "complete_correct": 24,
+        "token_total": 897,
+        "token_median": 20,
+        "seconds": 7.297
+      },
+      "ResearchV2": {
+        "n": 41,
+        "correct": 33,
+        "secondary": 33,
+        "capped": 0,
+        "accepted_capped": 0,
+        "complete_correct": 33,
+        "token_total": 298,
+        "token_median": 3,
+        "seconds": 7.296
+      },
+      "Context": {
+        "n": 41,
+        "correct": 35,
+        "secondary": 36,
+        "capped": 17,
+        "accepted_capped": 13,
+        "complete_correct": 22,
+        "token_total": 1061,
+        "token_median": 30,
+        "seconds": 8.859
+      },
+      "Final": {
+        "n": 41,
+        "correct": 40,
+        "secondary": 41,
+        "capped": 0,
+        "accepted_capped": 0,
+        "complete_correct": 40,
+        "token_total": 308,
+        "token_median": 4,
+        "seconds": 2.953
+      }
+    },
+    "pairs": {
+      "Qwen4->Context": {
+        "gain": [
+          "re16",
+          "re18",
+          "re19",
+          "qu25",
+          "qu27",
+          "re30",
+          "bo35"
+        ],
+        "loss": [
+          "re33"
+        ],
+        "net": 6,
+        "both": 28,
+        "neither": 5,
+        "sign_tail": 0.0703125
+      },
+      "Context->Final": {
+        "gain": [
+          "be12",
+          "re17",
+          "re23",
+          "qu24",
+          "re33"
+        ],
+        "loss": [],
+        "net": 5,
+        "both": 35,
+        "neither": 1,
+        "sign_tail": 0.0625
+      },
+      "Qwen4->Final": {
+        "gain": [
+          "be12",
+          "re16",
+          "re17",
+          "re18",
+          "re19",
+          "re23",
+          "qu24",
+          "qu25",
+          "qu27",
+          "re30",
+          "bo35"
+        ],
+        "loss": [],
+        "net": 11,
+        "both": 29,
+        "neither": 1,
+        "sign_tail": 0.0009765625
+      }
+    },
+    "secondary_pairs": {
+      "Qwen4->Context": {
+        "gain": [
+          "re16",
+          "re18",
+          "re19",
+          "re23",
+          "qu25",
+          "qu27",
+          "re30",
+          "bo35"
+        ],
+        "loss": [
+          "re33"
+        ],
+        "net": 7,
+        "both": 28,
+        "neither": 4,
+        "sign_tail": 0.0390625
+      },
+      "Context->Final": {
+        "gain": [
+          "be12",
+          "re17",
+          "re22",
+          "qu24",
+          "re33"
+        ],
+        "loss": [],
+        "net": 5,
+        "both": 36,
+        "neither": 0,
+        "sign_tail": 0.0625
+      },
+      "Qwen4->Final": {
+        "gain": [
+          "be12",
+          "re16",
+          "re17",
+          "re18",
+          "re19",
+          "re22",
+          "re23",
+          "qu24",
+          "qu25",
+          "qu27",
+          "re30",
+          "bo35"
+        ],
+        "loss": [],
+        "net": 12,
+        "both": 29,
+        "neither": 0,
+        "sign_tail": 0.00048828125
+      }
+    }
+  },
+  "release-suite": {
+    "summary": {
+      "Qwen4": {
+        "n": 39,
+        "correct": 28,
+        "secondary": 29,
+        "capped": 20,
+        "accepted_capped": 13,
+        "complete_correct": 15,
+        "token_total": 1046,
+        "token_median": 42,
+        "seconds": 6.016
+      },
+      "ResearchV2": {
+        "n": 39,
+        "correct": 32,
+        "secondary": 33,
+        "capped": 0,
+        "accepted_capped": 0,
+        "complete_correct": 32,
+        "token_total": 327,
+        "token_median": 5,
+        "seconds": 2.453
+      },
+      "Context": {
+        "n": 39,
+        "correct": 34,
+        "secondary": 35,
+        "capped": 15,
+        "accepted_capped": 13,
+        "complete_correct": 21,
+        "token_total": 1061,
+        "token_median": 33,
+        "seconds": 8.375
+      },
+      "Final": {
+        "n": 39,
+        "correct": 30,
+        "secondary": 33,
+        "capped": 0,
+        "accepted_capped": 0,
+        "complete_correct": 30,
+        "token_total": 335,
+        "token_median": 4,
+        "seconds": 3.531
+      }
+    },
+    "pairs": {
+      "Qwen4->Context": {
+        "gain": [
+          "F13",
+          "F19",
+          "F20",
+          "F22",
+          "F27",
+          "F31"
+        ],
+        "loss": [],
+        "net": 6,
+        "both": 28,
+        "neither": 5,
+        "sign_tail": 0.03125
+      },
+      "Context->Final": {
+        "gain": [],
+        "loss": [
+          "F08",
+          "F20",
+          "F24",
+          "F30"
+        ],
+        "net": -4,
+        "both": 30,
+        "neither": 5,
+        "sign_tail": 0.125
+      },
+      "Qwen4->Final": {
+        "gain": [
+          "F13",
+          "F19",
+          "F22",
+          "F27",
+          "F31"
+        ],
+        "loss": [
+          "F08",
+          "F24",
+          "F30"
+        ],
+        "net": 2,
+        "both": 25,
+        "neither": 6,
+        "sign_tail": 0.7265625
+      }
+    },
+    "secondary_pairs": {
+      "Qwen4->Context": {
+        "gain": [
+          "F13",
+          "F18",
+          "F19",
+          "F22",
+          "F26",
+          "F31"
+        ],
+        "loss": [],
+        "net": 6,
+        "both": 29,
+        "neither": 4,
+        "sign_tail": 0.03125
+      },
+      "Context->Final": {
+        "gain": [],
+        "loss": [
+          "F24",
+          "F30"
+        ],
+        "net": -2,
+        "both": 33,
+        "neither": 4,
+        "sign_tail": 0.5
+      },
+      "Qwen4->Final": {
+        "gain": [
+          "F13",
+          "F18",
+          "F19",
+          "F22",
+          "F26",
+          "F31"
+        ],
+        "loss": [
+          "F24",
+          "F30"
+        ],
+        "net": 4,
+        "both": 27,
+        "neither": 4,
+        "sign_tail": 0.2890625
+      }
+    }
+  },
+  "quoted": {
+    "summary": {
+      "Qwen4": {
+        "n": 24,
+        "correct": 16,
+        "secondary": 16,
+        "capped": 3,
+        "accepted_capped": 0,
+        "complete_correct": 16,
+        "token_total": 173,
+        "token_median": 3.0,
+        "seconds": 3.571,
+        "control": 8,
+        "quoted": 8
+      },
+      "Context": {
+        "n": 24,
+        "correct": 14,
+        "secondary": 14,
+        "capped": 9,
+        "accepted_capped": 0,
+        "complete_correct": 14,
+        "token_total": 228,
+        "token_median": 4.0,
+        "seconds": 3.054,
+        "control": 6,
+        "quoted": 8
+      },
+      "Final": {
+        "n": 24,
+        "correct": 24,
+        "secondary": 24,
+        "capped": 0,
+        "accepted_capped": 0,
+        "complete_correct": 24,
+        "token_total": 76,
+        "token_median": 3.0,
+        "seconds": 2.68,
+        "control": 12,
+        "quoted": 12
+      }
+    },
+    "pairs": {
+      "Qwen4->Context": {
+        "gain": [
+          "N01",
+          "Q03",
+          "Q11"
+        ],
+        "loss": [
+          "Q04",
+          "N09",
+          "N06",
+          "Q07",
+          "N08"
+        ],
+        "net": -2,
+        "both": 11,
+        "neither": 5,
+        "sign_tail": 0.7265625
+      },
+      "Context->Final": {
+        "gain": [
+          "Q04",
+          "Q06",
+          "N09",
+          "N11",
+          "Q12",
+          "N04",
+          "N06",
+          "Q07",
+          "N08",
+          "N12"
+        ],
+        "loss": [],
+        "net": 10,
+        "both": 14,
+        "neither": 0,
+        "sign_tail": 0.001953125
+      },
+      "Qwen4->Final": {
+        "gain": [
+          "N01",
+          "Q06",
+          "N11",
+          "Q12",
+          "Q03",
+          "N04",
+          "Q11",
+          "N12"
+        ],
+        "loss": [],
+        "net": 8,
+        "both": 16,
+        "neither": 0,
+        "sign_tail": 0.0078125
+      }
+    },
+    "secondary_pairs": {
+      "Qwen4->Context": {
+        "gain": [
+          "N01",
+          "Q03",
+          "Q11"
+        ],
+        "loss": [
+          "Q04",
+          "N09",
+          "N06",
+          "Q07",
+          "N08"
+        ],
+        "net": -2,
+        "both": 11,
+        "neither": 5,
+        "sign_tail": 0.7265625
+      },
+      "Context->Final": {
+        "gain": [
+          "Q04",
+          "Q06",
+          "N09",
+          "N11",
+          "Q12",
+          "N04",
+          "N06",
+          "Q07",
+          "N08",
+          "N12"
+        ],
+        "loss": [],
+        "net": 10,
+        "both": 14,
+        "neither": 0,
+        "sign_tail": 0.001953125
+      },
+      "Qwen4->Final": {
+        "gain": [
+          "N01",
+          "Q06",
+          "N11",
+          "Q12",
+          "Q03",
+          "N04",
+          "Q11",
+          "N12"
+        ],
+        "loss": [],
+        "net": 8,
+        "both": 16,
+        "neither": 0,
+        "sign_tail": 0.0078125
+      }
+    }
+  },
+  "tie_weight": "9/13",
+  "notebook": {
+    "direct": {
+      "passes": 9,
+      "capped": 0,
+      "median": 8.1
+    },
+    "high": {
+      "passes": 14,
+      "capped": 0,
+      "median": 15.26
+    },
+    "paired": {
+      "gain": [
+        "N01",
+        "N05",
+        "N06",
+        "N07",
+        "N15"
+      ],
+      "loss": [],
+      "net": 5,
+      "both": 9,
+      "neither": 2,
+      "sign_tail": 0.0625
+    }
+  },
+  "repeat": {
+    "42": {
+      "passes": 13,
+      "completed": 3,
+      "complete_correct": 3,
+      "secondary": 13,
+      "median_tokens": 42,
+      "total_tokens": 581,
+      "median_s": 8.937
+    },
+    "126": {
+      "passes": 15,
+      "completed": 11,
+      "complete_correct": 11,
+      "secondary": 15,
+      "median_tokens": 76,
+      "total_tokens": 1146,
+      "median_s": 13.391
+    },
+    "identical_original": 3,
+    "shared_prefix": 15,
+    "paired": {
+      "gain": [
+        "F21",
+        "F23"
+      ],
+      "loss": [],
+      "net": 2,
+      "both": 13,
+      "neither": 0,
+      "sign_tail": 0.5
+    },
+    "leading_numbers": {
+      "F21": {
+        "42": {
+          "value": 104,
+          "expected": 88,
+          "correct": false
+        },
+        "126": {
+          "value": 104,
+          "expected": 88,
+          "correct": false
+        }
+      },
+      "F23": {
+        "42": {
+          "value": 13,
+          "expected": 12,
+          "correct": false
+        },
+        "126": {
+          "value": 13,
+          "expected": 12,
+          "correct": false
+        }
+      }
+    }
+  }
+}
