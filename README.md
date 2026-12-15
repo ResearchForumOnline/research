@@ -4,6 +4,14 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+## SpectraMind Q · flagship research model
+
+[**SpectraMind Q**](https://huggingface.co/shafire/SpectraMind-Q) is my recommendation for local research and quantum maths. It runs offline from a single Qwen4 35B-A3B GGUF. On two shared question sets, Q scored **40/41 and 33/39**. The earlier TalkToAi Code Research v2 scored **33/41 and 32/39**.
+
+[Download the GGUF · 30.13 GB](https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true) · [Compare the models](BENCHMARKS.md#spectramind-q) · [Read the preprint](papers/spectramind-q-template-swap-1.0/) · [Request an evaluation](https://huggingface.co/shafire/SpectraMind-Q/discussions/new)
+
+## Using the archive
+
 [Reuse rights](LICENSE.md): the author's original manuscripts are CC BY 4.0 and original reproducibility code and maintenance tools are MIT. Third-party material, separately licensed applications and existing notices keep their own terms. The [research catalog](docs/OPEN_RESEARCH.md) distinguishes papers, reference implementations and full applications.
 
 This repo is designed for clean, citeable public work:

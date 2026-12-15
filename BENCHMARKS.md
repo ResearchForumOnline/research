@@ -2,6 +2,26 @@
 
 This page indexes public benchmark snapshots for Shafire, TalkToAI, Spectra, and OpenZero model work.
 
+## SpectraMind Q
+
+**15 December 2026** · [Flagship model](https://huggingface.co/shafire/SpectraMind-Q) · [Single GGUF download · 30.13 GB](https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true) · [Preprint](https://doi.org/10.5281/zenodo.25257241)
+
+I rescored saved replies from three releases with the [same grading code](artifacts/spectramind-v2-paired-evaluation-1.0/grade.py). I checked that the initial and transfer tests used identical question files across runs. TalkToAi Code Research v2 and SpectraMind v2 are separate models.
+
+| Local test | TalkToAi Code Research v2 | SpectraMind v2 | SpectraMind Q |
+| --- | ---: | ---: | ---: |
+| Initial retest | 33/41 | 40/41 | **40/41** |
+| Transfer retest | 32/39 | 30/39 | **33/39** |
+| New research questions | Untested | 23/48 | **29/48** |
+
+On the initial retest, Q passed all 33 items that Research v2 passed and seven more. On the transfer retest, Q gained six passes and lost five relative to Research v2. The one-point lead masks how often the two models got different questions right.
+
+The 48 new questions compare Q with its immediate parent, SpectraMind v2. Changing only the parent’s chat template raised its score from 23 to 28. Changing only the weights raised it to 26. Q used both changes and reached 29. The [four-way comparison](papers/spectramind-q-template-swap-1.0/) examines where the two changes helped and where they interfered.
+
+The initial and transfer questions informed development. One underspecified initial question was excluded for every model. The 48 new questions use related task families. These are small local tests of the model and its embedded instructions. No calculator contributed to the scores. The results do not establish a general ranking or compare tool use in the desktop app.
+
+[Earlier scores and methods](artifacts/spectramind-v2-paired-evaluation-1.0/tables.json) · [Q score summary](https://huggingface.co/shafire/SpectraMind-Q/blob/3cd9a1ac25f6b090fba6a609f16503a8c545cc2a/scores.json) · [Check the four-way totals](artifacts/spectramind-q-template-swap-1.0/)
+
 ## 2026-07-09: ZeroThink Authenticated Intelligence Benchmark
 
 Latest authenticated ZeroThink intelligence benchmark:
