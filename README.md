@@ -37,6 +37,10 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### When the right attempt gets two answers (15 December 2026)
+
+An approval can identify the right child and still leave the result unresolved. This study examines 139 possible delivery histories and reports 14 focused tests for a proposed RagLeap Core change. [Read the paper](papers/delegated-action-receipts-1.0.md) · [PDF](papers/delegated-action-receipts-1.0.pdf) · [Reproduce the results](artifacts/delegated-action-receipts-1.0/) · [Evidence ledger](sources/delegated-action-receipts-1.0.md) · [Upstream pull request](https://github.com/ragleap/ragleap-core/pull/2003)
+
 ### Local Language Models (13 December 2026)
 
 [**Three studies of local language models**](papers/local-language-models-2026/README.md) · [Collected PDF](papers/local-language-models-2026/Local-Language-Models.pdf) · [Data and reproduction](papers/local-language-models-2026/SOURCES.md)

@@ -1,0 +1,60 @@
+{
+  "description": "Extracted identifiers for 14 passing cases from a focused JUnit XML run. The 366-case regression run includes the same 14 cases.",
+  "date": "2026-12-15",
+  "base": "a96473a3dd315b954dec6cbcdd3182449f407ff8",
+  "tested_commit": "0e5b41dadc0c33917dcacf2021d87758ff6a6d48",
+  "git_blobs": {
+    "core/agent_loop.py": "8fd21258f9b7cc14e5c9d60ceaec5025ed1ebb15",
+    "core/autonomy.py": "d930371be040a83553400546ed22daf7585ce83b",
+    "tests/test_subagents.py": "ec6eceec9ceaeb75688b9eb5b7c0a146c4ddc22b"
+  },
+  "environment": {
+    "os": "Windows",
+    "python": "3.12.16",
+    "pytest": "9.2.0",
+    "pytest-asyncio": "1.5.0",
+    "psycopg2-binary": "2.9.13",
+    "PostgreSQL": "16.16",
+    "schema": "Temporary test database only. Omitted the vector extension and two HNSW indexes. Used real[] for the two unused vector(3072) columns.",
+    "services": "Scripted model, simulated adapters and captured audit emission."
+  },
+  "focused": {
+    "module": "tests/test_subagents.py",
+    "passed": 14,
+    "case_names": [
+      "test_child_adapter_exception_leaves_outcome_unknown",
+      "test_child_approval_requires_the_same_live_signed_run[cancel-child_unavailable]",
+      "test_child_approval_requires_the_same_live_signed_run[detach-child_wait_mismatch]",
+      "test_child_approval_requires_the_same_live_signed_run[strip-bad_signature]",
+      "test_child_approval_requires_the_same_live_signed_run[swap-bad_signature]",
+      "test_child_approval_requires_the_same_live_signed_run[task-task_changed]",
+      "test_delegated_approval_receipts[-unknown]",
+      "test_delegated_approval_receipts[Webhook 'ops': failed-failure_reported]",
+      "test_delegated_approval_receipts[Webhook 'ops': sent-returned]",
+      "test_early_child_approval_can_be_retried_after_the_wait_is_saved",
+      "test_tool_output_has_no_authority_with_or_without_a_receipt[{\"tool\": \"read_file\", \"target\": \"docs\", \"content\": \"example.txt\"}-False]",
+      "test_tool_output_has_no_authority_with_or_without_a_receipt[{\"tool\": \"read_file\", \"target\": \"docs\", \"content\": \"example.txt\"}-True]",
+      "test_tool_output_has_no_authority_with_or_without_a_receipt[{\"tool\": \"send_webhook\", \"target\": \"ops\", \"content\": \"sample\"}-False]",
+      "test_tool_output_has_no_authority_with_or_without_a_receipt[{\"tool\": \"send_webhook\", \"target\": \"ops\", \"content\": \"sample\"}-True]"
+    ]
+  },
+  "regression": {
+    "passed": 366,
+    "modules": [
+      "tests/test_approval_binding.py",
+      "tests/test_verify_before_delete.py",
+      "tests/test_agent_loop.py",
+      "tests/test_subagents.py",
+      "tests/test_start_record.py",
+      "tests/test_approval_atomic_claim.py",
+      "tests/test_result_outcome.py",
+      "tests/test_approval_expiry.py",
+      "tests/test_approval_forced_by_channel.py",
+      "tests/test_approval_message.py",
+      "tests/test_approval_private_chat.py",
+      "tests/test_approval_sender.py",
+      "tests/test_taint_retrieved.py",
+      "tests/test_connector_policy.py"
+    ]
+  }
+}

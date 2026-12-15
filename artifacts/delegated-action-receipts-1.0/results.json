@@ -1,0 +1,35 @@
+{
+  "histories": 139,
+  "histories_by_length": {
+    "0": 1,
+    "1": 6,
+    "2": 24,
+    "3": 54,
+    "4": 54
+  },
+  "input_pairs": 36,
+  "labels": 278,
+  "methods": {
+    "last_for_action": {
+      "false_returns": 86,
+      "order_sensitive_pairs": 21,
+      "pairs_with_an_error": 29,
+      "wrong_histories": 120,
+      "wrong_labels": 170
+    },
+    "last_for_attempt": {
+      "false_returns": 56,
+      "order_sensitive_pairs": 11,
+      "pairs_with_an_error": 11,
+      "wrong_histories": 88,
+      "wrong_labels": 112
+    },
+    "set_for_attempt": {
+      "false_returns": 0,
+      "order_sensitive_pairs": 0,
+      "pairs_with_an_error": 0,
+      "wrong_histories": 0,
+      "wrong_labels": 0
+    }
+  }
+}

@@ -1,0 +1,140 @@
+input_A,input_B,delivery,target_A,target_B,last_for_action_A,last_for_action_B,last_for_attempt_A,last_for_attempt_B,set_for_attempt_A,set_for_attempt_B
+silent,silent,empty,missing,missing,missing,missing,missing,missing,missing,missing
+silent,reply,BR,missing,returned,returned,returned,missing,returned,missing,returned
+silent,error,BF,missing,failure_reported,failure_reported,failure_reported,missing,failure_reported,missing,failure_reported
+silent,uncertain,BU,missing,unknown,unknown,unknown,missing,unknown,missing,unknown
+silent,repeat,BR BR,missing,returned,returned,returned,missing,returned,missing,returned
+silent,disagree,BF BR,missing,conflict,returned,returned,missing,returned,missing,conflict
+silent,disagree,BR BF,missing,conflict,failure_reported,failure_reported,missing,failure_reported,missing,conflict
+reply,silent,AR,returned,missing,returned,returned,returned,missing,returned,missing
+reply,reply,AR BR,returned,returned,returned,returned,returned,returned,returned,returned
+reply,reply,BR AR,returned,returned,returned,returned,returned,returned,returned,returned
+reply,error,AR BF,returned,failure_reported,failure_reported,failure_reported,returned,failure_reported,returned,failure_reported
+reply,error,BF AR,returned,failure_reported,returned,returned,returned,failure_reported,returned,failure_reported
+reply,uncertain,AR BU,returned,unknown,unknown,unknown,returned,unknown,returned,unknown
+reply,uncertain,BU AR,returned,unknown,returned,returned,returned,unknown,returned,unknown
+reply,repeat,AR BR BR,returned,returned,returned,returned,returned,returned,returned,returned
+reply,repeat,BR AR BR,returned,returned,returned,returned,returned,returned,returned,returned
+reply,repeat,BR BR AR,returned,returned,returned,returned,returned,returned,returned,returned
+reply,disagree,AR BF BR,returned,conflict,returned,returned,returned,returned,returned,conflict
+reply,disagree,AR BR BF,returned,conflict,failure_reported,failure_reported,returned,failure_reported,returned,conflict
+reply,disagree,BF AR BR,returned,conflict,returned,returned,returned,returned,returned,conflict
+reply,disagree,BF BR AR,returned,conflict,returned,returned,returned,returned,returned,conflict
+reply,disagree,BR AR BF,returned,conflict,failure_reported,failure_reported,returned,failure_reported,returned,conflict
+reply,disagree,BR BF AR,returned,conflict,returned,returned,returned,failure_reported,returned,conflict
+error,silent,AF,failure_reported,missing,failure_reported,failure_reported,failure_reported,missing,failure_reported,missing
+error,reply,AF BR,failure_reported,returned,returned,returned,failure_reported,returned,failure_reported,returned
+error,reply,BR AF,failure_reported,returned,failure_reported,failure_reported,failure_reported,returned,failure_reported,returned
+error,error,AF BF,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported
+error,error,BF AF,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported
+error,uncertain,AF BU,failure_reported,unknown,unknown,unknown,failure_reported,unknown,failure_reported,unknown
+error,uncertain,BU AF,failure_reported,unknown,failure_reported,failure_reported,failure_reported,unknown,failure_reported,unknown
+error,repeat,AF BR BR,failure_reported,returned,returned,returned,failure_reported,returned,failure_reported,returned
+error,repeat,BR AF BR,failure_reported,returned,returned,returned,failure_reported,returned,failure_reported,returned
+error,repeat,BR BR AF,failure_reported,returned,failure_reported,failure_reported,failure_reported,returned,failure_reported,returned
+error,disagree,AF BF BR,failure_reported,conflict,returned,returned,failure_reported,returned,failure_reported,conflict
+error,disagree,AF BR BF,failure_reported,conflict,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,conflict
+error,disagree,BF AF BR,failure_reported,conflict,returned,returned,failure_reported,returned,failure_reported,conflict
+error,disagree,BF BR AF,failure_reported,conflict,failure_reported,failure_reported,failure_reported,returned,failure_reported,conflict
+error,disagree,BR AF BF,failure_reported,conflict,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,conflict
+error,disagree,BR BF AF,failure_reported,conflict,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,conflict
+uncertain,silent,AU,unknown,missing,unknown,unknown,unknown,missing,unknown,missing
+uncertain,reply,AU BR,unknown,returned,returned,returned,unknown,returned,unknown,returned
+uncertain,reply,BR AU,unknown,returned,unknown,unknown,unknown,returned,unknown,returned
+uncertain,error,AU BF,unknown,failure_reported,failure_reported,failure_reported,unknown,failure_reported,unknown,failure_reported
+uncertain,error,BF AU,unknown,failure_reported,unknown,unknown,unknown,failure_reported,unknown,failure_reported
+uncertain,uncertain,AU BU,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+uncertain,uncertain,BU AU,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown
+uncertain,repeat,AU BR BR,unknown,returned,returned,returned,unknown,returned,unknown,returned
+uncertain,repeat,BR AU BR,unknown,returned,returned,returned,unknown,returned,unknown,returned
+uncertain,repeat,BR BR AU,unknown,returned,unknown,unknown,unknown,returned,unknown,returned
+uncertain,disagree,AU BF BR,unknown,conflict,returned,returned,unknown,returned,unknown,conflict
+uncertain,disagree,AU BR BF,unknown,conflict,failure_reported,failure_reported,unknown,failure_reported,unknown,conflict
+uncertain,disagree,BF AU BR,unknown,conflict,returned,returned,unknown,returned,unknown,conflict
+uncertain,disagree,BF BR AU,unknown,conflict,unknown,unknown,unknown,returned,unknown,conflict
+uncertain,disagree,BR AU BF,unknown,conflict,failure_reported,failure_reported,unknown,failure_reported,unknown,conflict
+uncertain,disagree,BR BF AU,unknown,conflict,unknown,unknown,unknown,failure_reported,unknown,conflict
+repeat,silent,AR AR,returned,missing,returned,returned,returned,missing,returned,missing
+repeat,reply,AR AR BR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,reply,AR BR AR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,reply,BR AR AR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,error,AR AR BF,returned,failure_reported,failure_reported,failure_reported,returned,failure_reported,returned,failure_reported
+repeat,error,AR BF AR,returned,failure_reported,returned,returned,returned,failure_reported,returned,failure_reported
+repeat,error,BF AR AR,returned,failure_reported,returned,returned,returned,failure_reported,returned,failure_reported
+repeat,uncertain,AR AR BU,returned,unknown,unknown,unknown,returned,unknown,returned,unknown
+repeat,uncertain,AR BU AR,returned,unknown,returned,returned,returned,unknown,returned,unknown
+repeat,uncertain,BU AR AR,returned,unknown,returned,returned,returned,unknown,returned,unknown
+repeat,repeat,AR AR BR BR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,repeat,AR BR AR BR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,repeat,AR BR BR AR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,repeat,BR AR AR BR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,repeat,BR AR BR AR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,repeat,BR BR AR AR,returned,returned,returned,returned,returned,returned,returned,returned
+repeat,disagree,AR AR BF BR,returned,conflict,returned,returned,returned,returned,returned,conflict
+repeat,disagree,AR AR BR BF,returned,conflict,failure_reported,failure_reported,returned,failure_reported,returned,conflict
+repeat,disagree,AR BF AR BR,returned,conflict,returned,returned,returned,returned,returned,conflict
+repeat,disagree,AR BF BR AR,returned,conflict,returned,returned,returned,returned,returned,conflict
+repeat,disagree,AR BR AR BF,returned,conflict,failure_reported,failure_reported,returned,failure_reported,returned,conflict
+repeat,disagree,AR BR BF AR,returned,conflict,returned,returned,returned,failure_reported,returned,conflict
+repeat,disagree,BF AR AR BR,returned,conflict,returned,returned,returned,returned,returned,conflict
+repeat,disagree,BF AR BR AR,returned,conflict,returned,returned,returned,returned,returned,conflict
+repeat,disagree,BF BR AR AR,returned,conflict,returned,returned,returned,returned,returned,conflict
+repeat,disagree,BR AR AR BF,returned,conflict,failure_reported,failure_reported,returned,failure_reported,returned,conflict
+repeat,disagree,BR AR BF AR,returned,conflict,returned,returned,returned,failure_reported,returned,conflict
+repeat,disagree,BR BF AR AR,returned,conflict,returned,returned,returned,failure_reported,returned,conflict
+disagree,silent,AF AR,conflict,missing,returned,returned,returned,missing,conflict,missing
+disagree,silent,AR AF,conflict,missing,failure_reported,failure_reported,failure_reported,missing,conflict,missing
+disagree,reply,AF AR BR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,reply,AF BR AR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,reply,AR AF BR,conflict,returned,returned,returned,failure_reported,returned,conflict,returned
+disagree,reply,AR BR AF,conflict,returned,failure_reported,failure_reported,failure_reported,returned,conflict,returned
+disagree,reply,BR AF AR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,reply,BR AR AF,conflict,returned,failure_reported,failure_reported,failure_reported,returned,conflict,returned
+disagree,error,AF AR BF,conflict,failure_reported,failure_reported,failure_reported,returned,failure_reported,conflict,failure_reported
+disagree,error,AF BF AR,conflict,failure_reported,returned,returned,returned,failure_reported,conflict,failure_reported
+disagree,error,AR AF BF,conflict,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,conflict,failure_reported
+disagree,error,AR BF AF,conflict,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,conflict,failure_reported
+disagree,error,BF AF AR,conflict,failure_reported,returned,returned,returned,failure_reported,conflict,failure_reported
+disagree,error,BF AR AF,conflict,failure_reported,failure_reported,failure_reported,failure_reported,failure_reported,conflict,failure_reported
+disagree,uncertain,AF AR BU,conflict,unknown,unknown,unknown,returned,unknown,conflict,unknown
+disagree,uncertain,AF BU AR,conflict,unknown,returned,returned,returned,unknown,conflict,unknown
+disagree,uncertain,AR AF BU,conflict,unknown,unknown,unknown,failure_reported,unknown,conflict,unknown
+disagree,uncertain,AR BU AF,conflict,unknown,failure_reported,failure_reported,failure_reported,unknown,conflict,unknown
+disagree,uncertain,BU AF AR,conflict,unknown,returned,returned,returned,unknown,conflict,unknown
+disagree,uncertain,BU AR AF,conflict,unknown,failure_reported,failure_reported,failure_reported,unknown,conflict,unknown
+disagree,repeat,AF AR BR BR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,repeat,AF BR AR BR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,repeat,AF BR BR AR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,repeat,AR AF BR BR,conflict,returned,returned,returned,failure_reported,returned,conflict,returned
+disagree,repeat,AR BR AF BR,conflict,returned,returned,returned,failure_reported,returned,conflict,returned
+disagree,repeat,AR BR BR AF,conflict,returned,failure_reported,failure_reported,failure_reported,returned,conflict,returned
+disagree,repeat,BR AF AR BR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,repeat,BR AF BR AR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,repeat,BR AR AF BR,conflict,returned,returned,returned,failure_reported,returned,conflict,returned
+disagree,repeat,BR AR BR AF,conflict,returned,failure_reported,failure_reported,failure_reported,returned,conflict,returned
+disagree,repeat,BR BR AF AR,conflict,returned,returned,returned,returned,returned,conflict,returned
+disagree,repeat,BR BR AR AF,conflict,returned,failure_reported,failure_reported,failure_reported,returned,conflict,returned
+disagree,disagree,AF AR BF BR,conflict,conflict,returned,returned,returned,returned,conflict,conflict
+disagree,disagree,AF AR BR BF,conflict,conflict,failure_reported,failure_reported,returned,failure_reported,conflict,conflict
+disagree,disagree,AF BF AR BR,conflict,conflict,returned,returned,returned,returned,conflict,conflict
+disagree,disagree,AF BF BR AR,conflict,conflict,returned,returned,returned,returned,conflict,conflict
+disagree,disagree,AF BR AR BF,conflict,conflict,failure_reported,failure_reported,returned,failure_reported,conflict,conflict
+disagree,disagree,AF BR BF AR,conflict,conflict,returned,returned,returned,failure_reported,conflict,conflict
+disagree,disagree,AR AF BF BR,conflict,conflict,returned,returned,failure_reported,returned,conflict,conflict
+disagree,disagree,AR AF BR BF,conflict,conflict,failure_reported,failure_reported,failure_reported,failure_reported,conflict,conflict
+disagree,disagree,AR BF AF BR,conflict,conflict,returned,returned,failure_reported,returned,conflict,conflict
+disagree,disagree,AR BF BR AF,conflict,conflict,failure_reported,failure_reported,failure_reported,returned,conflict,conflict
+disagree,disagree,AR BR AF BF,conflict,conflict,failure_reported,failure_reported,failure_reported,failure_reported,conflict,conflict
+disagree,disagree,AR BR BF AF,conflict,conflict,failure_reported,failure_reported,failure_reported,failure_reported,conflict,conflict
+disagree,disagree,BF AF AR BR,conflict,conflict,returned,returned,returned,returned,conflict,conflict
+disagree,disagree,BF AF BR AR,conflict,conflict,returned,returned,returned,returned,conflict,conflict
+disagree,disagree,BF AR AF BR,conflict,conflict,returned,returned,failure_reported,returned,conflict,conflict
+disagree,disagree,BF AR BR AF,conflict,conflict,failure_reported,failure_reported,failure_reported,returned,conflict,conflict
+disagree,disagree,BF BR AF AR,conflict,conflict,returned,returned,returned,returned,conflict,conflict
+disagree,disagree,BF BR AR AF,conflict,conflict,failure_reported,failure_reported,failure_reported,returned,conflict,conflict
+disagree,disagree,BR AF AR BF,conflict,conflict,failure_reported,failure_reported,returned,failure_reported,conflict,conflict
+disagree,disagree,BR AF BF AR,conflict,conflict,returned,returned,returned,failure_reported,conflict,conflict
+disagree,disagree,BR AR AF BF,conflict,conflict,failure_reported,failure_reported,failure_reported,failure_reported,conflict,conflict
+disagree,disagree,BR AR BF AF,conflict,conflict,failure_reported,failure_reported,failure_reported,failure_reported,conflict,conflict
+disagree,disagree,BR BF AF AR,conflict,conflict,returned,returned,returned,failure_reported,conflict,conflict
+disagree,disagree,BR BF AR AF,conflict,conflict,failure_reported,failure_reported,failure_reported,failure_reported,conflict,conflict
