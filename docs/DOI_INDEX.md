@@ -13,6 +13,8 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 ## Study collections and data
 
+[Try the Qwen4 comparison](../artifacts/qwen4-two-host-budgets/). Apply token and time limits to the same tasks on two machines using the data and methods from the two collections below.
+
 | Collection | Data and methods | Cite the collection |
 | --- | --- | --- |
 | [Local Language Models](../papers/local-language-models-2026/) covers output budgets, decision consistency and response deadlines in three studies. | [Hugging Face tables](https://huggingface.co/datasets/shafire/local-language-model-studies) · [Sources and scripts](../papers/local-language-models-2026/SOURCES.md) | 13 Dec 2026 · [10.5281/zenodo.25148335](https://doi.org/10.5281/zenodo.25148335) |

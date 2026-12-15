@@ -12,6 +12,8 @@ license: "CC BY 4.0"
 
 Shafaet Brady Hussain · ResearchForumOnline · United Kingdom · 12 December 2026
 
+**Follow-up, 15 December 2026** · [Explore the same 36 tasks on both hosts](../artifacts/qwen4-two-host-budgets/). Change the deadline and token limit in an offline chart, then check the task IDs with Python. [Archived model](https://doi.org/10.5281/zenodo.25095191) · [Data and budget study](https://doi.org/10.5281/zenodo.25148335)
+
 ## 1. What changed in Research v2?
 
 A model reads a file containing three counts. Its next move should be to add the numbers and answer. In two recorded runs, the original Research model requested the file again. Research v2 returned the requested number, 23, both times. This paper asks how often that improvement survives across cases and machines.

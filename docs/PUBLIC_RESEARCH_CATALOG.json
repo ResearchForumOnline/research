@@ -10,10 +10,10 @@
     "manuscript": 62,
     "manuscript-companion": 40,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 164,
+    "reproducibility-artifact": 168,
     "source-ledger": 5
   },
-  "file_count": 308,
+  "file_count": 312,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -709,6 +709,30 @@
       "nearby_notices": [
         "artifacts/quantum-evidence-qpu-factor-1.0/LICENSE"
       ]
+    },
+    {
+      "path": "artifacts/qwen4-two-host-budgets/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 5064,
+      "sha256": "d7f7f1d3881e9c0282f2957ba0c96735c201206310a19e6147c85a3e14f60f18"
+    },
+    {
+      "path": "artifacts/qwen4-two-host-budgets/check.py",
+      "category": "reproducibility-artifact",
+      "bytes": 5683,
+      "sha256": "9985c1a59f500a80416b3f6383cd13646185a79614ced0855455964fc6b9203d"
+    },
+    {
+      "path": "artifacts/qwen4-two-host-budgets/comparison.svg",
+      "category": "reproducibility-artifact",
+      "bytes": 10689,
+      "sha256": "b20cdee5f97d404fc5d18acdb7c0e107a0aa2cd5eefe1b645092c949b879bcf4"
+    },
+    {
+      "path": "artifacts/qwen4-two-host-budgets/explore.html",
+      "category": "reproducibility-artifact",
+      "bytes": 29068,
+      "sha256": "ffed2d1967a99896c5986436734b9af35c16cdb635e4f93be9ab50b80ba9e365"
     },
     {
       "path": "artifacts/research-corpus-claim-risk-1.0/CITATION.cff",
@@ -2196,8 +2220,8 @@
     {
       "path": "papers/talktoai-qwen4-paired-evaluation-1.0.md",
       "category": "manuscript",
-      "bytes": 9969,
-      "sha256": "22bf2442366463dd5aa7af069fc075bdbd7dc12c38f852beed36d4a11cd2793e",
+      "bytes": 10306,
+      "sha256": "d598ffc73f0a427fe4221bfa6bca349dc3d681e9b2e1a6dd003a5a72847fdb97",
       "title": "When should a local model stop calling tools?",
       "author": "Shafaet Brady Hussain",
       "date": "2026-12-12",

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 493" width="1040" height="493" role="img" aria-labelledby="title description">
+<title id="title">Qwen4 task outcomes on two hosts</title>
+<desc id="description">At 128 tokens and 30 seconds per task, Runtime passes 13 on both hosts, Research v1 passes 12 and v2 passes 24. At 4 seconds v1 alone passes project_kind.</desc>
+<defs><pattern id="stripe" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="7" height="7" fill="#fce9ce"/><rect width="3" height="7" fill="#ce8d32"/></pattern></defs>
+<rect width="1040" height="493" fill="#fff" rx="10"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="42" font-size="15" fill="#006b61" font-weight="700" text-anchor="start">QWEN4    /    WINDOWS + KAGGLE</text>
+<text x="1004" y="42" font-size="15" fill="#48636a" font-weight="600" text-anchor="end">36 TASKS   ·   216 ARCHIVED RESULTS</text>
+<text x="36" y="90" font-size="32" fill="#142f37" font-weight="600" text-anchor="start">Which tasks pass within 128 tokens and 30 seconds?</text>
+<text x="36" y="123" font-size="19" fill="#48636a" font-weight="400" text-anchor="start">Each column is the same task across releases. Both hosts must meet both limits.</text>
+<text x="182" y="168" font-size="16" fill="#48636a" font-weight="600" text-anchor="start">16 reasoning tasks</text>
+<text x="520" y="168" font-size="16" fill="#48636a" font-weight="600" text-anchor="start">20 tool tasks</text>
+<text x="1004" y="168" font-size="16" fill="#48636a" font-weight="600" text-anchor="end">Passes</text>
+<text x="36" y="208" font-size="20" fill="#142f37" font-weight="600" text-anchor="start">Runtime</text>
+<rect x="182" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="202" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="222" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="242" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="262" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="282" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="302" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="322" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="342" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="362" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="382" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="402" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="422" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="442" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="462" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="482" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="520" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="540" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="560" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="580" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="600" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="620" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="640" y="185" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="660" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="680" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="700" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="720" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="740" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="760" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="780" y="185" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="800" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="820" y="185" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="840" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="860" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="880" y="185" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="900" y="185" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<text x="1004" y="208" font-size="21" fill="#142f37" font-weight="700" text-anchor="end">13 / 36</text>
+<text x="36" y="259" font-size="20" fill="#142f37" font-weight="600" text-anchor="start">Research v1</text>
+<rect x="182" y="236" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="202" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="222" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="242" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="262" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="282" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="302" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="322" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="342" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="362" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="382" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="402" y="236" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="422" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="442" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="462" y="236" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="482" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="520" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="540" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="560" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="580" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="600" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="620" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="640" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="660" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="680" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="700" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="720" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="740" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="760" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="780" y="236" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="800" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="820" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="840" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="860" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="880" y="236" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="900" y="236" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<text x="1004" y="259" font-size="21" fill="#142f37" font-weight="700" text-anchor="end">12 / 36</text>
+<text x="36" y="310" font-size="20" fill="#142f37" font-weight="600" text-anchor="start">Research v2</text>
+<rect x="182" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="202" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="222" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="242" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="262" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="282" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="302" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="322" y="287" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="342" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="362" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="382" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="402" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="422" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="442" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="462" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="482" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="520" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="540" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="560" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="580" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="600" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="620" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="640" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="660" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="680" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="700" y="287" width="17" height="30" rx="3" fill="#e4e9e9"/>
+<rect x="720" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="740" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="760" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="780" y="287" width="17" height="30" rx="3" fill="url(#stripe)"/>
+<rect x="800" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="820" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="840" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="860" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="880" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<rect x="900" y="287" width="17" height="30" rx="3" fill="#006b61"/>
+<text x="1004" y="310" font-size="21" fill="#142f37" font-weight="700" text-anchor="end">24 / 36</text>
+<rect x="36" y="347" width="16" height="16" rx="3" fill="#006b61"/>
+<text x="61" y="361" font-size="17" fill="#48636a" font-weight="400" text-anchor="start">Inside both limits</text>
+<rect x="285" y="347" width="16" height="16" rx="3" fill="url(#stripe)"/>
+<text x="310" y="361" font-size="17" fill="#48636a" font-weight="400" text-anchor="start">Correct but over a limit</text>
+<rect x="590" y="347" width="16" height="16" rx="3" fill="#e4e9e9"/>
+<text x="615" y="361" font-size="17" fill="#48636a" font-weight="400" text-anchor="start">Failed on one or both hosts</text>
+<path d="M36 389H1004" stroke="#cbd6d5"/>
+<text x="36" y="427" font-size="24" fill="#142f37" font-weight="700" text-anchor="start">At 4 seconds, only Research v1 passes a task.</text>
+<text x="36" y="460" font-size="18" fill="#48636a" font-weight="400" text-anchor="start">For project_kind the slower host took 3.656 s on v1, 4.063 s on v2 and 4.437 s on Runtime.</text>
+</g>
+</svg>
