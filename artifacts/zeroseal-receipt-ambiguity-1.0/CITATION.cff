@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite the working paper and its replication package."
+title: "Which message did the receiver accept? A finite analysis of ZeroSeal receipts"
+type: software
+authors:
+  - family-names: Hussain
+    given-names: Shafaet Brady
+    orcid: "https://orcid.org/0009-0003-3420-7544"
+version: "1.0"
+date-released: "2026-12-15"
+license: MIT
+url: "https://github.com/ResearchForumOnline/research/tree/main/artifacts/zeroseal-receipt-ambiguity-1.0"
+preferred-citation:
+  type: report
+  title: "Which message did the receiver accept? A finite analysis of ZeroSeal receipts"
+  authors:
+    - family-names: Hussain
+      given-names: Shafaet Brady
+      orcid: "https://orcid.org/0009-0003-3420-7544"
+  year: 2026
+  doi: "10.5281/zenodo.25245638"
+  publisher:
+    name: Zenodo

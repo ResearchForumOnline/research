@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 62,
-    "manuscript-companion": 40,
+    "manuscript": 64,
+    "manuscript-companion": 44,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 168,
+    "reproducibility-artifact": 184,
     "source-ledger": 5
   },
-  "file_count": 312,
+  "file_count": 334,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -630,6 +630,78 @@
       "sha256": "385b88f2df0f86c607cad8dac54b93aa6c9251a19d0b79e55e2765c027f4dcdb"
     },
     {
+      "path": "artifacts/qke-identifiability-1.0/CITATION.cff",
+      "category": "reproducibility-artifact",
+      "bytes": 747,
+      "sha256": "f5f7ceed07546a69b31ac92467db9b303a7797e1557e6e8a89fe3b488b5dab31",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-identifiability-1.0/LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1309,
+      "sha256": "d3e3aef654ff2a997b8744640dc24e75ff26780aa25b8d3703406d1901b8ae88",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-identifiability-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 2576,
+      "sha256": "d9d3ce3237c205fd01c267a08e7d248c6898e02911b48b7f78e390a46ed6a16c",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-identifiability-1.0/check.py",
+      "category": "reproducibility-artifact",
+      "bytes": 4801,
+      "sha256": "f64d193da15c4fcf1e6e8ce5f58228dacc3fc07e49edb54c3da704f7e010f723",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-identifiability-1.0/classes.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 4180,
+      "sha256": "a41e2317f024ee849723f8d4d5508813efd71d434b745e9788a4cca32227eb35",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-identifiability-1.0/conditioning.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 279,
+      "sha256": "706cd719dff482d875afe5c059e1454645c43bc9c28388cc97a8f11773f99ebc",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-identifiability-1.0/curves.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 3038,
+      "sha256": "32d8d6b3d6b4a59863fe4cfabe5fe231ad5234959e188afd20b377d4f9b6f035",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-identifiability-1.0/designs.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 234,
+      "sha256": "91c76d9cb7e7cb2e0d3331a395f423f98021208ff31a4a4ec24b2aab1b39b181",
+      "nearby_notices": [
+        "artifacts/qke-identifiability-1.0/LICENSE.txt"
+      ]
+    },
+    {
       "path": "artifacts/quantum-evidence-qpu-factor-1.0/CITATION.cff",
       "category": "reproducibility-artifact",
       "bytes": 344,
@@ -1125,6 +1197,78 @@
       "category": "reproducibility-artifact",
       "bytes": 1884,
       "sha256": "707fc40ea34104cd2e06611e7e5a6ee84d6ed746d3ce6ce194e63a9eafed7ecc"
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/CITATION.cff",
+      "category": "reproducibility-artifact",
+      "bytes": 788,
+      "sha256": "4035412298ffd76adc00981af16e35b0341f9268615b5ec38905e1a70b68081d",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1309,
+      "sha256": "d3e3aef654ff2a997b8744640dc24e75ff26780aa25b8d3703406d1901b8ae88",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 2789,
+      "sha256": "f2c8c35b04a632dbda1333d02f7598d7aaedada92368e3f0ff66107b98c730af",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/check.py",
+      "category": "reproducibility-artifact",
+      "bytes": 4739,
+      "sha256": "3868a10341c64e8e71902cfa8cd96edb361a17f33a20a736d560ff52d662c019",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/complete-and-loss.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 415,
+      "sha256": "2096948901cafbc6fbd34555d4916547e5a25623d75ba59a32483121ecb5b627",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/reused-number.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 438,
+      "sha256": "318df3d85b224279dcb57ffa3e6b8e719619238561183d61f59c88beb009a644",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/roster.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 64,
+      "sha256": "ff97849af91650eb4723ee5de55c493493dc458d63f4a1cdacfdd5efc5b26ef8",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zeroseal-receipt-ambiguity-1.0/schedule-sweep.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 234,
+      "sha256": "71f733972a96a42b18e0c2b616456939f39898377116647d2f7230f7ef39ef82",
+      "nearby_notices": [
+        "artifacts/zeroseal-receipt-ambiguity-1.0/LICENSE.txt"
+      ]
     },
     {
       "path": "artifacts/zerothink-architecture-1.0/CITATION.cff",
@@ -2166,6 +2310,24 @@
       "license": "CC BY 4.0 paper; MIT reproducibility code"
     },
     {
+      "path": "papers/qke-identifiability-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 11281,
+      "sha256": "044c6656340a0e8e7fc96ec9f20365af2d91d8c19ed13094b06284e8cee2ab33"
+    },
+    {
+      "path": "papers/qke-identifiability-1.0/figure-1.svg",
+      "category": "manuscript-companion",
+      "bytes": 3420,
+      "sha256": "4f3dc9337567656758f366fe94bade9eb9410bd775893487a0b6205acde65dfa"
+    },
+    {
+      "path": "papers/qke-identifiability-1.0/qke-identifiability-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 193206,
+      "sha256": "63c6454270f3f92ecfbee89c67302ad0b2bea0c0f0b931e6b005fbb9fa2b3c13"
+    },
+    {
       "path": "papers/quantum-ready-evidence-graphs.md",
       "category": "manuscript",
       "bytes": 11255,
@@ -2324,6 +2486,24 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-08-18",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/zeroseal-receipt-ambiguity-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 14764,
+      "sha256": "a639ffb5012876fa29902117f084e0276f882badf4419361fb18fb9afd9a3568"
+    },
+    {
+      "path": "papers/zeroseal-receipt-ambiguity-1.0/figure-1.svg",
+      "category": "manuscript-companion",
+      "bytes": 2116,
+      "sha256": "027bc794335702a79fb13057a24927202086a478fd401c19fc2d30030d626841"
+    },
+    {
+      "path": "papers/zeroseal-receipt-ambiguity-1.0/zeroseal-receipt-ambiguity-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 171779,
+      "sha256": "18f901e8bd360fb64d92e643a1bba6fbc2db1c1b964b64a07c2089df8dcb75c0"
     },
     {
       "path": "papers/zerothink-authenticated-intelligence-benchmark-2026-07-09.md",

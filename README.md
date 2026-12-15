@@ -37,6 +37,14 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### Can a response curve identify Q in the Quantum Key Equation? (15 December 2026)
+
+Two parameter triples can give exactly the same curve. The paper proves why, tests 512 triples and derives an error bound for an experiment that separates them. [Read the paper](papers/qke-identifiability-1.0/) · [Reproduce the tables](artifacts/qke-identifiability-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25245604)
+
+### Which message did the receiver accept? (15 December 2026)
+
+When identical messages repeat, which one does a signed receipt identify? The ZeroSeal study counts ambiguous histories across eight choices of signed fields, then tests number reuse and receipt loss. [Read the paper](papers/zeroseal-receipt-ambiguity-1.0/) · [Reproduce the tables](artifacts/zeroseal-receipt-ambiguity-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25245638)
+
 ### Two wrapping keys, one media hop (15 December 2026)
 
 This offline study separates the cost of two key wraps from the cost of SRTP on 200 synthetic audio packets. [Read the note](papers/two-wrapping-keys-and-srtp-1.0.md) · [PDF](papers/two-wrapping-keys-and-srtp-1.0.pdf) · [Evidence and reproduction](sources/two-wrapping-keys-and-srtp-1.0.md) · [Contributor experiment](https://github.com/ResearchForumOnline/ragleap-core/blob/f4965e44872a5b316d38266af03bc6abf319f6f9/benchmarks/phone/srtp_custody.py)

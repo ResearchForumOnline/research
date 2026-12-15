@@ -1,0 +1,9 @@
+relative_shift,min_denominator_over_a,max_relative_error,max_error_pct
+1/100,-101/10000,unbounded,unbounded
+1/50,-1/5000,unbounded,unbounded
+1/40,19/4000,82/19,431.58
+1/20,59/2000,42/59,71.19
+1/10,79/1000,22/79,27.85
+1/4,91/400,10/91,10.99
+1,97/100,4/97,4.12
+4,197/50,5/197,2.54

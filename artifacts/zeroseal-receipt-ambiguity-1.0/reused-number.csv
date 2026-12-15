@@ -1,0 +1,9 @@
+signed_fields,bucket_sizes,distinct_logs,colliding_pairs,max_class,resolved_complete,queries_complete,resolved_loss,queries_loss
+constant,7,8,1652,35,14,896,7,15309
+S,4 3,20,636,18,160,896,351,15309
+N,3 2 2,36,296,12,352,896,1215,15309
+D,4 3,20,636,18,160,896,351,15309
+SN,2 1 1 1 1 1,96,32,2,768,896,4131,15309
+SD,2 2 2 1,54,152,8,512,896,2187,15309
+ND,2 1 1 1 1 1,96,32,2,768,896,4131,15309
+SND,1 1 1 1 1 1 1,128,0,1,896,896,5103,15309

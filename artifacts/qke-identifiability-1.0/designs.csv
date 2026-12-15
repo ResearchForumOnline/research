@@ -1,0 +1,6 @@
+design,distinct_observations,singleton_triples,ambiguous_triples,indistinguishable_pairs,largest_class
+baseline,422,350,162,112,4
+double_Q,422,350,162,112,4
+add_one_to_Q,512,512,0,0,1
+known_eta,512,512,0,0,1
+known_theta,512,512,0,0,1

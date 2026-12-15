@@ -1,0 +1,7 @@
+session,number,digest_label
+A,1,p
+A,2,p
+A,3,q
+B,1,p
+B,2,q
+B,3,p

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 348" role="img" aria-label="Signed field combinations distinguish between seven and 64 logs"><title>Signed field combinations distinguish between seven and 64 logs</title><rect width="850" height="348" fill="white"/><g font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#122A40">
+<text x="20" y="24" font-weight="bold">Distinct logs out of 64 possible histories</text>
+<text x="20" y="58">Constant</text><rect x="122" y="44" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="44" width="72.1875" height="18" fill="#476581"/><text x="816" y="58" text-anchor="end">7</text>
+<text x="20" y="95">D</text><rect x="122" y="81" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="81" width="154.6875" height="18" fill="#476581"/><text x="816" y="95" text-anchor="end">15</text>
+<text x="20" y="132">S</text><rect x="122" y="118" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="118" width="165.0" height="18" fill="#476581"/><text x="816" y="132" text-anchor="end">16</text>
+<text x="20" y="169">N</text><rect x="122" y="155" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="155" width="278.4375" height="18" fill="#476581"/><text x="816" y="169" text-anchor="end">27</text>
+<text x="20" y="206">S + D</text><rect x="122" y="192" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="192" width="371.25" height="18" fill="#476581"/><text x="816" y="206" text-anchor="end">36</text>
+<text x="20" y="243">N + D</text><rect x="122" y="229" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="229" width="495.0" height="18" fill="#476581"/><text x="816" y="243" text-anchor="end">48</text>
+<text x="20" y="280">S + N</text><rect x="122" y="266" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="266" width="660.0" height="18" fill="#006979"/><text x="816" y="280" text-anchor="end">64</text>
+<text x="20" y="317">S + N + D</text><rect x="122" y="303" width="660" height="18" fill="#E9EEF0"/><rect x="122" y="303" width="660.0" height="18" fill="#006979"/><text x="816" y="317" text-anchor="end">64</text>
+</g></svg>
