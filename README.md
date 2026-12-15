@@ -37,6 +37,10 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### Which gains survive a template swap? (15 December 2026)
+
+SpectraMind Q passed 29 of 48 new questions, up from 23 for v2. Swapping only the template gave 28 and swapping only the weights gave 26. The four-way comparison shows where the changes helped separately and interfered with one another. [Read the paper](papers/spectramind-q-template-swap-1.0/) · [Check the totals](artifacts/spectramind-q-template-swap-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25257241) · [Model](https://huggingface.co/shafire/SpectraMind-Q)
+
 ### What changed with SpectraMind v2? (15 December 2026)
 
 A comparison of Qwen4 reference notes, attention fine-tuning and reasoning effort. Fifteen paired reruns show why a correct number in an unfinished answer can mislead a benchmark. [Read the paper](papers/spectramind-v2-paired-evaluation-1.0/) · [Reproduce the tables](artifacts/spectramind-v2-paired-evaluation-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25254443) · [Model](https://huggingface.co/shafire/SpectraMind-v2)

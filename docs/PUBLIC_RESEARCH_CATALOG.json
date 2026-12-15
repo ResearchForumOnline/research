@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 68,
-    "manuscript-companion": 53,
+    "manuscript": 69,
+    "manuscript-companion": 55,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 234,
+    "reproducibility-artifact": 238,
     "source-ledger": 5
   },
-  "file_count": 397,
+  "file_count": 404,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1003,6 +1003,30 @@
       "nearby_notices": [
         "artifacts/research-corpus-claim-risk-1.0/LICENSE"
       ]
+    },
+    {
+      "path": "artifacts/spectramind-q-template-swap-1.0/LICENSE-MIT.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1078,
+      "sha256": "aa675be52c0bccca52be164b569df6aa69eb60b8f3596cdf31759ac4e47efd46"
+    },
+    {
+      "path": "artifacts/spectramind-q-template-swap-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 1762,
+      "sha256": "a36a9645cc4d0c4d66e7c6bffa11e49127cca0a010d5dec3644c1943233c08db"
+    },
+    {
+      "path": "artifacts/spectramind-q-template-swap-1.0/SHA256SUMS",
+      "category": "reproducibility-artifact",
+      "bytes": 240,
+      "sha256": "4f6dc74a1149a331c31f6598c5cb31138117a508cee60c0d20943a52ce364a56"
+    },
+    {
+      "path": "artifacts/spectramind-q-template-swap-1.0/check_totals.py",
+      "category": "reproducibility-artifact",
+      "bytes": 3198,
+      "sha256": "6b1de82d529d1dc417e26cecdbabb34463ffcf92460e1cee122ceac8422012a2"
     },
     {
       "path": "artifacts/spectramind-split-audit-1.0/CITATION.cff",
@@ -2846,6 +2870,24 @@
       "category": "manuscript",
       "bytes": 4660,
       "sha256": "195d784a3d8c9e1bc622b26b765050fc3d79ba511f45977649ecc41801362061"
+    },
+    {
+      "path": "papers/spectramind-q-template-swap-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 3521,
+      "sha256": "f1543441660319c518dcecf619622316ac4fe3838a3eb3bbbf407e275491a276"
+    },
+    {
+      "path": "papers/spectramind-q-template-swap-1.0/spectramind-q-research-lab-retest.png",
+      "category": "manuscript-companion",
+      "bytes": 371745,
+      "sha256": "3701b5a80c0eafad6e84b332d98d32db4881c8936b283881995a93639c449e29"
+    },
+    {
+      "path": "papers/spectramind-q-template-swap-1.0/spectramind-q-template-swap.pdf",
+      "category": "manuscript-companion",
+      "bytes": 170998,
+      "sha256": "1506e207ce05e95536ade34f047067466440daf5f9a43161fbc44060760b5035"
     },
     {
       "path": "papers/spectramind-split-audit-1.0/README.md",
