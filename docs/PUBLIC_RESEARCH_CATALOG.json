@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 64,
-    "manuscript-companion": 44,
+    "manuscript": 67,
+    "manuscript-companion": 51,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 184,
+    "reproducibility-artifact": 215,
     "source-ledger": 5
   },
-  "file_count": 334,
+  "file_count": 375,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -182,6 +182,114 @@
       "category": "reproducibility-artifact",
       "bytes": 2498,
       "sha256": "a25acb9409a0db11c9ddaabd13fac1ee7d986e0ad4825eee7fdf40de797fcf0f"
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/CITATION.cff",
+      "category": "reproducibility-artifact",
+      "bytes": 770,
+      "sha256": "ed3cb267ff3f1f76f6604dbabc308343ed66a9cf44d109787c3d59e560ec5454",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1309,
+      "sha256": "d3e3aef654ff2a997b8744640dc24e75ff26780aa25b8d3703406d1901b8ae88",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 2771,
+      "sha256": "f781afdae0e68c038a08c17274abc692b6b4ec9235fa0599880fcf0c1bae3386",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/crosscheck.py",
+      "category": "reproducibility-artifact",
+      "bytes": 1670,
+      "sha256": "27a002d7be71bf97913248c0205b9d3aaaf55b8044f3a68d889f0b98a9c4ea1c",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/decompose.py",
+      "category": "reproducibility-artifact",
+      "bytes": 1685,
+      "sha256": "27c451b7d5b4842f30371dfc1d92eae75668f7f942129d0f652b339a22e86bdc",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/files.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 2973,
+      "sha256": "924c5695f870072b2e813f6c63d15a1dfe32698695dd90f564d6c27ff342bd2f",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/inputs.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 5508,
+      "sha256": "5a7209a29e8c00a58e6f2635e64d704ca926fcde0bfa98f3b0e959d3c427451c",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/inspect_gguf.py",
+      "category": "reproducibility-artifact",
+      "bytes": 6940,
+      "sha256": "9644ecf591f25863b17a757b1f578008f81319128f76f13324703cb86021a472",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/largest.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 1845,
+      "sha256": "f35e9444d1deacd2904b62bb21233c8799774ceffa905270321e8ae30221ffeb",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/pairs.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 890,
+      "sha256": "41363a6c3e284816a15735987ff70ce6ab63371c78b6916bf24c1a68dbc1dd8c",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/q4_gap.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 753,
+      "sha256": "d4b0750fa368efc6ee92329e76fff191dc24ea49f68783fe69849a71125fb6c5",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/gguf-storage-audit-1.0/storage.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 1912,
+      "sha256": "01c841897db03d59d3c6c0cb34d86037ca13b7af52cd9a82be2e5aaafadcca44",
+      "nearby_notices": [
+        "artifacts/gguf-storage-audit-1.0/LICENSE.txt"
+      ]
     },
     {
       "path": "artifacts/offline-circuit-protocol-1.0/AI_ASSISTANCE.md",
@@ -897,6 +1005,105 @@
       ]
     },
     {
+      "path": "artifacts/spectramind-split-audit-1.0/CITATION.cff",
+      "category": "reproducibility-artifact",
+      "bytes": 773,
+      "sha256": "7b3cf32bb772e8a59a75672ddcd441e64a5cabeadaa932bbad856c23b9926156",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1309,
+      "sha256": "d3e3aef654ff2a997b8744640dc24e75ff26780aa25b8d3703406d1901b8ae88",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 2805,
+      "sha256": "90c8cd0fe89528c0eecea65c9e20cc5d3d20bb4d4ca013380b82067a73c0f930",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/audit.py",
+      "category": "reproducibility-artifact",
+      "bytes": 9173,
+      "sha256": "8bf2114e4dad04e0b3d73ad5a237527026546b27c28f514cfd5e5c9275060139",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/files.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 453,
+      "sha256": "4c07eda53bb8f7f3f170f007164c70113db516ecafe669b8b4da3173ae202553",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/folds.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 4255,
+      "sha256": "3197c893fb2b00b0dd65676a2f16424ed7da2732be27835248774fd0bd036f45",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/inputs.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 1059,
+      "sha256": "dcc54f57d5ad59b09445de500b174212e4b15f7c0574a279de265463c4f4ffa7",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/lengths.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 1941,
+      "sha256": "1cadc755ff1c99d722a210c800ad5846fdb53e5c1b0cb103e4c160f50e434487",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/multiplicity.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 3235,
+      "sha256": "668893584a26632e150f3305961847f5f8ac2e97fd5109b2692ae4694ff45ee9",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/overlap.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 756,
+      "sha256": "826877b9f05b959b98f6d4e83ef54ab0ed020c35f12245672ff8f90dcc5e0e7b",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-split-audit-1.0/verify_map.py",
+      "category": "reproducibility-artifact",
+      "bytes": 1827,
+      "sha256": "45303506bef68022181352048572e89363229f4f9fbccf9c7125186292f75e58",
+      "nearby_notices": [
+        "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
       "path": "artifacts/talktoai-qwen4-paired-evaluation-1.0/.gitattributes",
       "category": "reproducibility-artifact",
       "bytes": 8,
@@ -1161,6 +1368,78 @@
       "category": "reproducibility-artifact",
       "bytes": 6926,
       "sha256": "b6b36ec0dd6a4ef68f1ed9b23f06c542c16f63616f7659d2438dd65b11723d4f"
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/CITATION.cff",
+      "category": "reproducibility-artifact",
+      "bytes": 734,
+      "sha256": "7a9c5820b425415d56076efc362bc9a3d9176c3f57aab97bf147855b430fc267",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1309,
+      "sha256": "d3e3aef654ff2a997b8744640dc24e75ff26780aa25b8d3703406d1901b8ae88",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 2855,
+      "sha256": "a62bd41d15a63fdab605471c70d1fde43d0a516dfeba845e8f3607a793998682",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/evaluate.py",
+      "category": "reproducibility-artifact",
+      "bytes": 8945,
+      "sha256": "0b86fb283a2dd4630f1d4a3be597da1c329ff445aa2ce1b9b49011fec8f7b5b5",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/examples.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 568,
+      "sha256": "d085cfe5266ae1d93759d61784bff65be2bbdb72c9408fecbb3de4bb3188c1d9",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/geometry.py",
+      "category": "reproducibility-artifact",
+      "bytes": 2960,
+      "sha256": "78afdabb7f261cdd6c1e03cf6a771f26195f4655943b93789fddfff29d4c437e",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/ranks.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 142,
+      "sha256": "636a9131e8ea5f1e1ee125ff975e8c093d994e02637d7677c3eb20975a920d73",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zerochess-mate-ranking-1.0/results.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 448,
+      "sha256": "ef94d2baf0ceb4f22b12e682ca98cd5604dede8b02275e6d1d29a81740ae0cfc",
+      "nearby_notices": [
+        "artifacts/zerochess-mate-ranking-1.0/LICENSE.txt"
+      ]
     },
     {
       "path": "artifacts/zeromint-aios-evaluation-1.0/CITATION.cff",
@@ -2011,6 +2290,24 @@
       "archive_rights_evidence": "papers/research-forum-corpus-synthesis-2026.md"
     },
     {
+      "path": "papers/gguf-storage-audit-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 9577,
+      "sha256": "44c80fc7bde1312410511389d89ed3d2ab60f03f59eec8a5dc648983a20b8af2"
+    },
+    {
+      "path": "papers/gguf-storage-audit-1.0/figure-1.svg",
+      "category": "manuscript-companion",
+      "bytes": 3192,
+      "sha256": "6f0940d1b9c095db465259eb7d9af19bbbdc6fe4367258699c958f5c7f38aad0"
+    },
+    {
+      "path": "papers/gguf-storage-audit-1.0/gguf-storage-audit-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 161432,
+      "sha256": "d59a50e546b528c398ae4ac80607fc3dec890b32200fab1088aa512ceb672217"
+    },
+    {
       "path": "papers/information-gravity-controlled-data-diversity-2026.md",
       "category": "manuscript",
       "bytes": 9328,
@@ -2380,6 +2677,24 @@
       "sha256": "195d784a3d8c9e1bc622b26b765050fc3d79ba511f45977649ecc41801362061"
     },
     {
+      "path": "papers/spectramind-split-audit-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 9978,
+      "sha256": "7001f612326e1b4bdd705721c99f6043bf361e04b77e04215dc9e0a517c8678a"
+    },
+    {
+      "path": "papers/spectramind-split-audit-1.0/figure-1.svg",
+      "category": "manuscript-companion",
+      "bytes": 2610,
+      "sha256": "1279ebf3f3bffdfa4eec6fc423b740d648fdbba82521e960d2fa6bec9d42a5c3"
+    },
+    {
+      "path": "papers/spectramind-split-audit-1.0/spectramind-split-audit-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 160143,
+      "sha256": "476e7425cd815f24151cca68d4839a37a1a4add66661561bdfb3ab0a7b2cfac9"
+    },
+    {
       "path": "papers/talktoai-qwen4-paired-evaluation-1.0.md",
       "category": "manuscript",
       "bytes": 10306,
@@ -2476,6 +2791,30 @@
       "sha256": "8a69005ab0f8e56c7918e0f9e8888d55322c17a69ecdbd6a63ecc3a4bed45f48",
       "title": "Zero Boundary Algebra as a Provenance Workflow for AI Research Notes",
       "date": "2026-07-07"
+    },
+    {
+      "path": "papers/zerochess-mate-ranking-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 10227,
+      "sha256": "aaa5ba8646cd642c6372132f2a3e2b5995b4833f6b3991fd850efdaf03895adb"
+    },
+    {
+      "path": "papers/zerochess-mate-ranking-1.0/figure-1.svg",
+      "category": "manuscript-companion",
+      "bytes": 2390,
+      "sha256": "a7f45e140d874062506b95a0c6e725536eb12a907c59e736caf08be3e0ca883e"
+    },
+    {
+      "path": "papers/zerochess-mate-ranking-1.0/figure-2.svg",
+      "category": "manuscript-companion",
+      "bytes": 21785,
+      "sha256": "29131b490ae110dc49433a8a02b9bead8b35ae9801a58ac0404244d90188b2e3"
+    },
+    {
+      "path": "papers/zerochess-mate-ranking-1.0/zerochess-mate-ranking-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 182915,
+      "sha256": "172651af854b91d994bbadfafeab7bc29244954977f2f782683af73ee06d92e0"
     },
     {
       "path": "papers/zeromint-aios-engineering-evaluation-1.0.md",

@@ -1,8 +1,16 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all eleven works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all fourteen works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
+
+## Text evaluation, chess and model storage
+
+| Working paper | Replication files | Archived version |
+| --- | --- | --- |
+| [How much test text has a training copy? A ten-fold audit of SpectraMind](../papers/spectramind-split-audit-1.0/) | [Fold generator and independent check](../artifacts/spectramind-split-audit-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25247746](https://doi.org/10.5281/zenodo.25247746) |
+| [Ranking mate in one across 3,960 ZeroChess positions](../papers/zerochess-mate-ranking-1.0/) | [Move enumeration and tie bounds](../artifacts/zerochess-mate-ranking-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25247750](https://doi.org/10.5281/zenodo.25247750) |
+| [What does a quantization label predict? A storage audit of 21 GGUF files](../papers/gguf-storage-audit-1.0/) | [Directory readers and byte accounting](../artifacts/gguf-storage-audit-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25247752](https://doi.org/10.5281/zenodo.25247752) |
 
 ## Mathematical modelling and communication receipts
 

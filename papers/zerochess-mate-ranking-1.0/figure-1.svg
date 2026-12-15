@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 172" role="img" aria-labelledby="title"><title id="title">POSITIONS WITH A MATE ON THE LIST</title><rect width="510" height="100%" fill="white"/>
+<text x="6" y="12" font-family="Arial,sans-serif" font-size="9" fill="#41566A" text-anchor="start">POSITIONS WITH A MATE ON THE LIST</text>
+<text x="6" y="36" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Rook   /   First</text>
+<rect x="132" y="27" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="27" width="266.7297421155689" height="10" fill="#78422C"/>
+<text x="501.27559055118115" y="36" font-family="Arial,sans-serif" font-size="10.4" fill="#78422C" text-anchor="end">86.24%</text>
+<text x="6" y="68" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Rook   /   First three</text>
+<rect x="132" y="59" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="59" width="309.27559055118115" height="10" fill="#526D86"/>
+<text x="501.27559055118115" y="68" font-family="Arial,sans-serif" font-size="10.4" fill="#526D86" text-anchor="end">100.00%</text>
+<text x="6" y="100" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Queen   /   First</text>
+<rect x="132" y="91" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="91" width="41.312548247645516" height="10" fill="#78422C"/>
+<text x="501.27559055118115" y="100" font-family="Arial,sans-serif" font-size="10.4" fill="#78422C" text-anchor="end">13.36%</text>
+<text x="6" y="132" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Queen   /   First three</text>
+<rect x="132" y="123" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="123" width="203.02527533323047" height="10" fill="#526D86"/>
+<text x="501.27559055118115" y="132" font-family="Arial,sans-serif" font-size="10.4" fill="#526D86" text-anchor="end">65.65%</text>
+<text x="130.0" y="160" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">0%</text>
+<text x="284.6377952755906" y="160" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">50%</text>
+<text x="439.27559055118115" y="160" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">100%</text>
+</svg>

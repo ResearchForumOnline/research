@@ -4,6 +4,9 @@ This archive brings together working papers, code, fixtures and evaluations by S
 
 | If you want to… | Start here | What you can check |
 | --- | --- | --- |
+| Build a grouped text split | [Fold generator and independent check](../artifacts/spectramind-split-audit-1.0/) | Verify ten fold counts and confirm that normalized text never spans two folds. |
+| Check a chess recommendation | [Move enumeration and tie bounds](../artifacts/zerochess-mate-ranking-1.0/) | Compare two move generators and reproduce the ranks of immediate mates. |
+| Explain a GGUF file size | [Directory readers and byte accounting](../artifacts/gguf-storage-audit-1.0/) | Attribute the gap from a four-bit storage budget with the offline decomposition. |
 | Compare local models under a deadline | [Interactive Qwen4 chart and Python checker](../artifacts/qwen4-two-host-budgets/) | See which tasks pass on two hosts and why the leading release changes at four seconds. |
 | Test a Zero Boundary Algebra validator | [Repeated resets](../papers/zba-phase-reset-0.1.md) and [Python verifier](../artifacts/zba-phase-reset-0.1/README.md) | Enter a 36-bit rule and find the shortest sequence that sends all states to one destination, if one exists. |
 | Reproduce a result with standard Python | [Flower Patterns Revisited](../papers/flower-patterns-synthetic-spacing-2026.md) and [source](../artifacts/phyllotaxis-spacing-2026/README.md) | Recompute the nearest-neighbour distances for three synthetic arrangements of 200 points. Change the angle or point count and compare how the results move. |

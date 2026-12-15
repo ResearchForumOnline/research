@@ -37,6 +37,18 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### How much test text has a training copy? A ten-fold audit of SpectraMind (15 December 2026)
+
+Of 580,670 nonblank rows, 92,897 have a normalized copy in another file. An assignment with no cross-fold copies keeps every nonblank row and balances ten character totals to within one. [Read the paper](papers/spectramind-split-audit-1.0/) · [Reproduce the tables](artifacts/spectramind-split-audit-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25247746)
+
+### Ranking mate in one across 3,960 ZeroChess positions (15 December 2026)
+
+Two move generators agree on 93,856 legal moves. In 544 queen endings, three or more moves strictly outrank every immediate mate. [Read the paper](papers/zerochess-mate-ranking-1.0/) · [Reproduce the tables](artifacts/zerochess-mate-ranking-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25247750)
+
+### What does a quantization label predict? A storage audit of 21 GGUF files (15 December 2026)
+
+Two readers agree on 7,475 tensor entries. Three Q4 files occupy 4.967 to 5.904 bits per element. One embedding accounts for 68.28% of the largest proportional shortfall. [Read the paper](papers/gguf-storage-audit-1.0/) · [Reproduce the tables](artifacts/gguf-storage-audit-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25247752)
+
 ### Can a response curve identify Q in the Quantum Key Equation? (15 December 2026)
 
 Two parameter triples can give exactly the same curve. The paper proves why, tests 512 triples and derives an error bound for an experiment that separates them. [Read the paper](papers/qke-identifiability-1.0/) · [Reproduce the tables](artifacts/qke-identifiability-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25245604)

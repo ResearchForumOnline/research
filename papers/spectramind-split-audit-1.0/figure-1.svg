@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 179" role="img" aria-labelledby="title"><title id="title">TEST ROWS WITH A MATCH IN TRAINING</title><rect width="510" height="100%" fill="white"/>
+<text x="6" y="12" font-family="Arial,sans-serif" font-size="9" fill="#41566A" text-anchor="start">TEST ROWS WITH A MATCH IN TRAINING</text>
+<text x="6" y="36" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Source file</text>
+<rect x="132" y="27" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="27" width="49.47866177938084" height="10" fill="#006979"/>
+<text x="501.27559055118115" y="36" font-family="Arial,sans-serif" font-size="10.4" fill="#006979" text-anchor="end">16.00%</text>
+<text x="6" y="63" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Row hash</text>
+<rect x="132" y="54" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="54" width="271.8745861182081" height="10" fill="#526D86"/>
+<text x="501.27559055118115" y="63" font-family="Arial,sans-serif" font-size="10.4" fill="#526D86" text-anchor="end">87.91%</text>
+<text x="6" y="90" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Raw groups</text>
+<rect x="132" y="81" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="81" width="6.091025287242854" height="10" fill="#006979"/>
+<text x="501.27559055118115" y="90" font-family="Arial,sans-serif" font-size="10.4" fill="#006979" text-anchor="end">1.97%</text>
+<text x="6" y="117" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Normalized groups</text>
+<rect x="132" y="108" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<text x="501.27559055118115" y="117" font-family="Arial,sans-serif" font-size="10.4" fill="#006979" text-anchor="end">0.00%</text>
+<text x="6" y="144" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">After balancing</text>
+<rect x="132" y="135" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<text x="501.27559055118115" y="144" font-family="Arial,sans-serif" font-size="10.4" fill="#006979" text-anchor="end">0.00%</text>
+<text x="130.0" y="167" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">0%</text>
+<text x="284.6377952755906" y="167" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">50%</text>
+<text x="439.27559055118115" y="167" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">100%</text>
+</svg>

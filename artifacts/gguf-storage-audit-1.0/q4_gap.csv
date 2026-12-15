@@ -1,0 +1,17 @@
+family,component,excess_bits,pct_of_gap,additive
+Fusion-4B,header_and_padding,47651072,1.225477,yes
+Fusion-4B,F32,5490688,0.141208,yes
+Fusion-4B,Q4_K,1568931840,40.349346,yes
+Fusion-4B,Q6_K,2266296320,58.283969,yes
+Fusion-4B,largest_tensor_only,996700160,25.632853,no
+Gemma4-E2B,header_and_padding,126528928,1.435434,yes
+Gemma4-E2B,F16,165150720,1.873587,yes
+Gemma4-E2B,F32,8014804,0.090926,yes
+Gemma4-E2B,Q4_K,802357248,9.102511,yes
+Gemma4-E2B,Q6_K,7712628736,87.497542,yes
+Gemma4-E2B,largest_tensor_only,6018826240,68.281843,no
+Qwen3-1.7B,header_and_padding,47609344,2.408199,yes
+Qwen3-1.7B,F32,3469312,0.175486,yes
+Qwen3-1.7B,Q4_K,601882624,30.444722,yes
+Qwen3-1.7B,Q6_K,1324007424,66.971592,yes
+Qwen3-1.7B,largest_tensor_only,797360128,40.332461,no

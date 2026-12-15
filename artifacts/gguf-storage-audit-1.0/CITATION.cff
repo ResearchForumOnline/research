@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite the working paper and its replication package."
+title: "What does a quantization label predict? A storage audit of 21 GGUF files"
+type: software
+authors:
+  - family-names: Hussain
+    given-names: Shafaet Brady
+    orcid: "https://orcid.org/0009-0003-3420-7544"
+version: "1.0"
+date-released: "2026-12-15"
+license: MIT
+url: "https://github.com/ResearchForumOnline/research/tree/main/artifacts/gguf-storage-audit-1.0"
+preferred-citation:
+  type: report
+  title: "What does a quantization label predict? A storage audit of 21 GGUF files"
+  authors:
+    - family-names: Hussain
+      given-names: Shafaet Brady
+      orcid: "https://orcid.org/0009-0003-3420-7544"
+  year: 2026
+  doi: "10.5281/zenodo.25247752"
+  publisher:
+    name: Zenodo

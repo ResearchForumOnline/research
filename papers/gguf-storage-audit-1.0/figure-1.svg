@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 188" role="img" aria-labelledby="title"><title id="title">FILE BITS PER STORED ELEMENT</title><rect width="510" height="100%" fill="white"/>
+<text x="6" y="12" font-family="Arial,sans-serif" font-size="9" fill="#41566A" text-anchor="start">FILE BITS PER STORED ELEMENT</text>
+<text x="6" y="36" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Fusion-4B   /   Q4</text>
+<rect x="132" y="27" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="27" width="153.60676323937008" height="10" fill="#414F94"/>
+<text x="501.27559055118115" y="36" font-family="Arial,sans-serif" font-size="10.4" fill="#414F94" text-anchor="end">4.967</text>
+<text x="6" y="60" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Fusion-4B   /   Q8</text>
+<rect x="132" y="51" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="51" width="263.2860628157481" height="10" fill="#526D86"/>
+<text x="501.27559055118115" y="60" font-family="Arial,sans-serif" font-size="10.4" fill="#526D86" text-anchor="end">8.513</text>
+<text x="6" y="84" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Qwen3-1.7B   /   Q4</text>
+<rect x="132" y="75" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="75" width="159.24649641574803" height="10" fill="#414F94"/>
+<text x="501.27559055118115" y="84" font-family="Arial,sans-serif" font-size="10.4" fill="#414F94" text-anchor="end">5.149</text>
+<text x="6" y="108" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Qwen3-1.7B   /   Q8</text>
+<rect x="132" y="99" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="99" width="263.7923778850394" height="10" fill="#526D86"/>
+<text x="501.27559055118115" y="108" font-family="Arial,sans-serif" font-size="10.4" fill="#526D86" text-anchor="end">8.529</text>
+<text x="6" y="132" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Gemma4-E2B   /   Q4</text>
+<rect x="132" y="123" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="123" width="182.60889617795277" height="10" fill="#414F94"/>
+<text x="501.27559055118115" y="132" font-family="Arial,sans-serif" font-size="10.4" fill="#414F94" text-anchor="end">5.904</text>
+<text x="6" y="156" font-family="Arial,sans-serif" font-size="10.3" fill="#122A40" text-anchor="start">Gemma4-E2B   /   Q8</text>
+<rect x="132" y="147" width="309.27559055118115" height="10" fill="#E7EDF2"/>
+<rect x="132" y="147" width="264.46434096063" height="10" fill="#526D86"/>
+<text x="501.27559055118115" y="156" font-family="Arial,sans-serif" font-size="10.4" fill="#526D86" text-anchor="end">8.551</text>
+<text x="130.0" y="176" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">0</text>
+<text x="284.6377952755906" y="176" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">5</text>
+<text x="439.27559055118115" y="176" font-family="Arial,sans-serif" font-size="8.6" fill="#41566A" text-anchor="start">10</text>
+</svg>

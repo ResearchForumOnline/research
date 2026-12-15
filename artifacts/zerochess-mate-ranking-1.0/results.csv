@@ -1,0 +1,5 @@
+material,final_mates,roots,orbits,moves,mating_moves,top_k,source_hits,guaranteed,possible,random_tie_expected,checks_first,mate_first,file_pairs,discordant_pairs,max_rank
+KRK,216,1512,189,27824,1512,1,1304,1160,1448,1304,1304,1512,756,0,2
+KRK,216,1512,189,27824,1512,3,1512,1512,1512,1512,1512,1512,756,0,2
+KQK,364,2448,306,66032,3936,1,327,104,560,1494/5,327,2448,1224,25,9
+KQK,364,2448,306,66032,3936,3,1607,1240,1904,8074/5,1607,2448,1224,31,9
