@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 67,
-    "manuscript-companion": 51,
+    "manuscript": 68,
+    "manuscript-companion": 53,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 215,
+    "reproducibility-artifact": 234,
     "source-ledger": 5
   },
-  "file_count": 375,
+  "file_count": 397,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1101,6 +1101,177 @@
       "sha256": "45303506bef68022181352048572e89363229f4f9fbccf9c7125186292f75e58",
       "nearby_notices": [
         "artifacts/spectramind-split-audit-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE",
+      "category": "reproducibility-artifact",
+      "bytes": 11544,
+      "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE-MIT.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1078,
+      "sha256": "aa675be52c0bccca52be164b569df6aa69eb60b8f3596cdf31759ac4e47efd46",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/NOTICE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1070,
+      "sha256": "0766e6802b722e14698e5ec92055f2e5fe86184086e5f1012126030cb57277da",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 4857,
+      "sha256": "e79a484d55c7dcadc127fb9559d8a51f6503cc7508d0040eb179fb7d3727316c",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/SHA256SUMS",
+      "category": "reproducibility-artifact",
+      "bytes": 1433,
+      "sha256": "d6091d48793fda663e2d1951bde67aa30480b691b8bbb2f80513cb7c7368f5a7",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/comparison.json",
+      "category": "reproducibility-artifact",
+      "bytes": 9811,
+      "sha256": "929637ef7949f1fc4632954c477187b955e9b5032fa55acd3d76c27cf2ef0ca3",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/equivalent.py",
+      "category": "reproducibility-artifact",
+      "bytes": 2961,
+      "sha256": "89daaeefd709185c1168f33eda484a3e38d0e8cb2d1e8d084336637f3f29bc9b",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/grade.py",
+      "category": "reproducibility-artifact",
+      "bytes": 3307,
+      "sha256": "32f355ab82bf6258506e8c8c7c0fb093d2ab5f1e9617f93ad1470616531a4185",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/notebook-new.json",
+      "category": "reproducibility-artifact",
+      "bytes": 3864,
+      "sha256": "8ee8242bd1a75700884fa03151fee1eda37935b2fffbe3e6fb0f30dc0dccd8b8",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/quoted.json",
+      "category": "reproducibility-artifact",
+      "bytes": 5723,
+      "sha256": "90b80c0b2262f9708a2e2f947efe9adeb68051f12bc3daecae60fa109ce08f7c",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/release-suite.json",
+      "category": "reproducibility-artifact",
+      "bytes": 9166,
+      "sha256": "13410d2acc2ed884762d77d74345890825fe1f0f4298bf88a309c2ad7c74addc",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/repeat.json",
+      "category": "reproducibility-artifact",
+      "bytes": 17728,
+      "sha256": "4f2cd7d6538dafd21ca83afbbbf528ecbb1be970968310747f8786636eb83cef",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/research-template.jinja",
+      "category": "reproducibility-artifact",
+      "bytes": 16384,
+      "sha256": "e1575ed2ff47b7829d5efcdf784e422b6a1e62bb7bf43fc3a3b867b1d585c1ad",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/responses.json",
+      "category": "reproducibility-artifact",
+      "bytes": 109478,
+      "sha256": "b041441eb54bb039fc835c785858b0466e9c0211fc22203d408cc8d5fa92bd72",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/retry.py",
+      "category": "reproducibility-artifact",
+      "bytes": 2747,
+      "sha256": "5f6061295e1b0b06d0a9e9eb3585b30a53483de47f29e4f2ed840d7d8d365486",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/tables.json",
+      "category": "reproducibility-artifact",
+      "bytes": 10874,
+      "sha256": "9abcd4ca9c4a5c1d3a00d3f3b7ba83ef3362f4d084b84e09f192e9b302d45626",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/training.json",
+      "category": "reproducibility-artifact",
+      "bytes": 2643,
+      "sha256": "fb29f72b61f5e37634842da1311d13d2553ab8e91814714eac5e73bf35555b04",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/validation.json",
+      "category": "reproducibility-artifact",
+      "bytes": 22696,
+      "sha256": "a7366d890ed2f57130f68097813865b0b417c11238e333e52cbde57525eb0586",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
+      ]
+    },
+    {
+      "path": "artifacts/spectramind-v2-paired-evaluation-1.0/verify.py",
+      "category": "reproducibility-artifact",
+      "bytes": 6887,
+      "sha256": "ba90d105566f9c7416d55dc36d3dfcce8eb4ee7185f9d80478773251bb041eb3",
+      "nearby_notices": [
+        "artifacts/spectramind-v2-paired-evaluation-1.0/LICENSE"
       ]
     },
     {
@@ -2693,6 +2864,24 @@
       "category": "manuscript-companion",
       "bytes": 160143,
       "sha256": "476e7425cd815f24151cca68d4839a37a1a4add66661561bdfb3ab0a7b2cfac9"
+    },
+    {
+      "path": "papers/spectramind-v2-paired-evaluation-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 3313,
+      "sha256": "a8a02c5f4c49064ae76e88d33d85ef12f5f6365a6370982d91e29ed524e0292c"
+    },
+    {
+      "path": "papers/spectramind-v2-paired-evaluation-1.0/spectramind-v2-paired-evaluation.pdf",
+      "category": "manuscript-companion",
+      "bytes": 151331,
+      "sha256": "5ce8478aefbcc6620488dd058445f7922e81eccdfd78ae5d1dd523d583d01efc"
+    },
+    {
+      "path": "papers/spectramind-v2-paired-evaluation-1.0/spectramind-v2-qwen4-benchmarks.png",
+      "category": "manuscript-companion",
+      "bytes": 385302,
+      "sha256": "78de978dda45db75237cfa04781017bb539b5a2b8f1b98a02f5e9b9866e5cafe"
     },
     {
       "path": "papers/talktoai-qwen4-paired-evaluation-1.0.md",
