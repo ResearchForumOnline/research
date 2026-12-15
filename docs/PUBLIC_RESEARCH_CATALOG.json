@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 61,
-    "manuscript-companion": 39,
+    "manuscript": 62,
+    "manuscript-companion": 40,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 164,
-    "source-ledger": 4
+    "source-ledger": 5
   },
-  "file_count": 305,
+  "file_count": 308,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -2220,6 +2220,22 @@
       "license": "CC BY 4.0"
     },
     {
+      "path": "papers/two-wrapping-keys-and-srtp-1.0.md",
+      "category": "manuscript",
+      "bytes": 6028,
+      "sha256": "77ac0bbc3b524923f3a9675920226076633a5654b12cd8a23bfd7df1167e9aaa",
+      "title": "Two wrapping keys, one media hop",
+      "author": "Shafaet Brady Hussain",
+      "date": "2026-12-15",
+      "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/two-wrapping-keys-and-srtp-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 128877,
+      "sha256": "2807dc727bfbb1527501a267cc846310a667ec73200d24d389f2a84ce2b8f4ab"
+    },
+    {
       "path": "papers/zba-boundary-completion-cycle-memory-0.1.md",
       "category": "manuscript",
       "bytes": 1425,
@@ -2374,6 +2390,12 @@
       "title": "Evidence ledger for the TalkToAi Qwen4 paired evaluation",
       "author": "Shafaet Brady Hussain",
       "date": "2026-12-12"
+    },
+    {
+      "path": "sources/two-wrapping-keys-and-srtp-1.0.md",
+      "category": "source-ledger",
+      "bytes": 4254,
+      "sha256": "c907a3f84f00b9222cce68100b522ca8fe5df2e89f26f7f2c4ef84ef2f15bd9e"
     }
   ]
 }

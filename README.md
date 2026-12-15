@@ -37,6 +37,10 @@ The new ZeroThink Local source release is distinct from the historical ZeroThink
 
 ## New Working Papers
 
+### Two wrapping keys, one media hop (15 December 2026)
+
+This offline study separates the cost of two key wraps from the cost of SRTP on 200 synthetic audio packets. [Read the note](papers/two-wrapping-keys-and-srtp-1.0.md) · [PDF](papers/two-wrapping-keys-and-srtp-1.0.pdf) · [Evidence and reproduction](sources/two-wrapping-keys-and-srtp-1.0.md) · [Contributor experiment](https://github.com/ResearchForumOnline/ragleap-core/blob/f4965e44872a5b316d38266af03bc6abf319f6f9/benchmarks/phone/srtp_custody.py)
+
 ### When the right attempt gets two answers (15 December 2026)
 
 An approval can identify the right child and still leave the result unresolved. This study examines 139 possible delivery histories and reports 14 focused tests for a proposed RagLeap Core change. [Read the paper](papers/delegated-action-receipts-1.0.md) · [PDF](papers/delegated-action-receipts-1.0.pdf) · [Reproduce the results](artifacts/delegated-action-receipts-1.0/) · [Evidence ledger](sources/delegated-action-receipts-1.0.md) · [Upstream pull request](https://github.com/ragleap/ragleap-core/pull/2003)
