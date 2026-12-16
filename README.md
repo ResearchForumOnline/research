@@ -6,6 +6,10 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 ## SpectraMind Q · flagship research model
 
+**16 December 2026 · Stock Qwen4 comparison.** SpectraMind Q passed 32 of 64 questions and stock Qwen4 passed 18 under the exact-answer rule. On the same items, Q gained 15 passes and lost 1 relative to stock. The difference was +21.9 percentage points. An exploratory check added after seeing the replies counted clear values in calculations and equivalent fractions. It found 35 matches for Q and 32 for stock. Answer format matters here. This test used short answers on one PC.
+
+[Try the interactive demo](https://talktoai.org/spectramind-q/#comparison) · [3-page benchmark report](artifacts/spectramind-q-stock-2026-12-16/spectramind-q-stock-benchmark.pdf) · [Data and code](artifacts/spectramind-q-stock-2026-12-16/)
+
 [**SpectraMind Q**](https://huggingface.co/shafire/SpectraMind-Q) is my recommendation for local research and quantum maths. It runs offline from a single Qwen4 35B-A3B GGUF. On two shared question sets, Q scored **40/41 and 33/39**. The earlier TalkToAi Code Research v2 scored **33/41 and 32/39**.
 
 [Download the GGUF · 30.13 GB](https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true) · [Compare the models](BENCHMARKS.md#spectramind-q) · [Read the preprint](papers/spectramind-q-template-swap-1.0/) · [Request an evaluation](https://huggingface.co/shafire/SpectraMind-Q/discussions/new)

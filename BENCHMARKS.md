@@ -4,6 +4,23 @@ This page indexes public benchmark snapshots for Shafire, TalkToAI, Spectra, and
 
 ## SpectraMind Q
 
+### Stock Qwen4 comparison · 16 December 2026
+
+SpectraMind Q passed 32 of 64 questions and stock Qwen4 passed 18 under the exact-answer rule. On the same items, Q gained 15 passes and lost 1 relative to stock. The difference was +21.9 percentage points. An exploratory check added after seeing the replies counted clear values in calculations and equivalent fractions. It found 35 matches for Q and 32 for stock. Answer format matters here.
+
+| Configuration | Exact | Relaxed | Cut off | Median time |
+| --- | ---: | ---: | ---: | ---: |
+| Stock | 18/64 | 22/64 | 0 | 5.33 s |
+| Q weights with stock template | 28/64 | 31/64 | 0 | 4.98 s |
+| Stock weights with Q template | 24/64 | 27/64 | 0 | 9.54 s |
+| Q | 32/64 | 33/64 | 0 | 10.29 s |
+
+The [public protocol](artifacts/spectramind-q-stock-2026-12-16/PROTOCOL.md) fixed 48 new questions and 16 externally authored GSM8K test problems before inference. Both weight sets ran under both templates on the same PC. The stricter check requires a completed answer in the requested form. This is an author-run comparison of two quantized builds under a 128-token limit. General performance and other hardware remain open questions.
+
+[Try the interactive demo](https://talktoai.org/spectramind-q/#comparison) · [3-page benchmark report](artifacts/spectramind-q-stock-2026-12-16/spectramind-q-stock-benchmark.pdf) · [Data and code](artifacts/spectramind-q-stock-2026-12-16/)
+
+### Earlier comparisons with Research v2 and SpectraMind v2
+
 **15 December 2026** · [Flagship model](https://huggingface.co/shafire/SpectraMind-Q) · [Single GGUF download · 30.13 GB](https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true) · [Preprint](https://doi.org/10.5281/zenodo.25257241)
 
 I rescored saved replies from three releases with the [same grading code](artifacts/spectramind-v2-paired-evaluation-1.0/grade.py). I checked that the initial and transfer tests used identical question files across runs. TalkToAi Code Research v2 and SpectraMind v2 are separate models.

@@ -10,10 +10,10 @@
     "manuscript": 69,
     "manuscript-companion": 55,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 243,
+    "reproducibility-artifact": 260,
     "source-ledger": 5
   },
-  "file_count": 409,
+  "file_count": 426,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1017,10 +1017,46 @@
       "sha256": "f7f750695484f85ab51d46d53c511c02a26cd19004b8d68180bbfd33b8bf6c56"
     },
     {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 8058,
+      "sha256": "d468d4deab1765bb21fbbe4bd21939cf21cc28564f810004022a3df5ee28bdd0"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/SHA256SUMS",
+      "category": "reproducibility-artifact",
+      "bytes": 1725,
+      "sha256": "bd07b63ac7562bbd37fb4ea0e72fb809d0762cead1a8c1a7eeb7d6c6eb49714d"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/SpectraMind-Q-blind-review.html",
+      "category": "reproducibility-artifact",
+      "bytes": 38441,
+      "sha256": "6b6c9ab3a466b8a7607152cc13408e73be1e163f8fcf58ea82aa3ef06dc9411f"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/SpectraMind-Q-replay.html",
+      "category": "reproducibility-artifact",
+      "bytes": 77299,
+      "sha256": "091c26a593d4c2c228939bcce0c50b4d85c1c05cfbbd04b64f3b8b4a231c7b5c"
+    },
+    {
       "path": "artifacts/spectramind-q-stock-2026-12-16/audit.py",
       "category": "reproducibility-artifact",
       "bytes": 2797,
       "sha256": "3b525e75a80274e821a96c14f398aaafa13d7c568bd98e101b0bfe213091a500"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/check.mjs",
+      "category": "reproducibility-artifact",
+      "bytes": 2829,
+      "sha256": "36ed1fdd2cb62ee7ab12aaae6acc21c89944709b2c211bcd2e733ca5ac28614b"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/check_keys.py",
+      "category": "reproducibility-artifact",
+      "bytes": 4652,
+      "sha256": "8604a68eeae6a84c97f371f52d487d827a0b953b7d532812d6b904433e97f87f"
     },
     {
       "path": "artifacts/spectramind-q-stock-2026-12-16/items.py",
@@ -1029,10 +1065,76 @@
       "sha256": "3ae4cb04783febfef8156f9e119ba40fe576538e5fd0af5e4e2dbe7cdd4a0761"
     },
     {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/questions.json",
+      "category": "reproducibility-artifact",
+      "bytes": 30565,
+      "sha256": "8637b5623c1cd1768ed66369c0ec31eec68159c5c00c3f430e5cb683acb4363e"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/results/QQ.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 14431,
+      "sha256": "a4f0cf4ded53a86e040f55dfbd9617dd2963ade167f7dc76bf36af31c4910702"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/results/QS.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 14421,
+      "sha256": "525ffb1a1002009bf96709e9fee28ea1ff55fafbdcccbfbec48bdc66eb86f534"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/results/SQ.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 14612,
+      "sha256": "d08f8bd901d7285e6cb229b8812d69884960f56f6f68bd38973d9991d0c42f4b"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/results/SS.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 15158,
+      "sha256": "1c5ecffd3d572e58b65a74763654cb7bab4d131222072674c6d1d44fdd85d8e3"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/results/settings.json",
+      "category": "reproducibility-artifact",
+      "bytes": 5417,
+      "sha256": "c04b9f4045924458ab3524008a41f2133b100602dc65229ea48d614e7ccf3f33"
+    },
+    {
       "path": "artifacts/spectramind-q-stock-2026-12-16/run.py",
       "category": "reproducibility-artifact",
       "bytes": 6995,
       "sha256": "133b4e4a787987dc480c4df5b3a677f51cc36ae199a91964150025c367ec8dbe"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/scores.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 9891,
+      "sha256": "5add7021e2beff1cc20fdbb06f9364ffb0081947560d9e9cc4f7f5a96eefa3b6"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/spectramind-q-stock-benchmark.pdf",
+      "category": "reproducibility-artifact",
+      "bytes": 75882,
+      "sha256": "ac5e1cfa823de653ba2472ee6a0a0eafa155eec3b207f780fb29880c113ad4d6"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/summary.json",
+      "category": "reproducibility-artifact",
+      "bytes": 16483,
+      "sha256": "3d3015cce8457223304e7ef4411bfbc14f175025df50b79b77c8b907cc4b6958"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/value-review.json",
+      "category": "reproducibility-artifact",
+      "bytes": 4167,
+      "sha256": "01323136389cb24ac13143c68e838fc839ae0d71f71ad6b383d228f65c64ae02"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/value_check.py",
+      "category": "reproducibility-artifact",
+      "bytes": 3251,
+      "sha256": "f27167950e7e6948e4559e83b9a4e324834ae39a5072c9d7ec909203e830e3d0"
     },
     {
       "path": "artifacts/spectramind-q-template-swap-1.0/LICENSE-MIT.txt",

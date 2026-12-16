@@ -1,0 +1,264 @@
+{
+  "all": {
+    "totals": {
+      "SS": {
+        "n": 64,
+        "matches": 32,
+        "additional_vs_exact": [
+          "G01",
+          "G02",
+          "G04",
+          "G09",
+          "G15",
+          "G16",
+          "L09",
+          "L10",
+          "Q10",
+          "Q14",
+          "R02",
+          "R04",
+          "R10",
+          "R13"
+        ]
+      },
+      "QS": {
+        "n": 64,
+        "matches": 36,
+        "additional_vs_exact": [
+          "G02",
+          "G14",
+          "L09",
+          "L10",
+          "Q10",
+          "Q14",
+          "R04",
+          "R13"
+        ]
+      },
+      "SQ": {
+        "n": 64,
+        "matches": 30,
+        "additional_vs_exact": [
+          "G01",
+          "G09",
+          "L09",
+          "L10",
+          "R04",
+          "R13"
+        ]
+      },
+      "QQ": {
+        "n": 64,
+        "matches": 35,
+        "additional_vs_exact": [
+          "Q14",
+          "R04",
+          "R13"
+        ]
+      }
+    },
+    "native": {
+      "gain": [
+        "R14",
+        "R15",
+        "G03",
+        "R05",
+        "Q05",
+        "Q03",
+        "L14",
+        "G13",
+        "Q01"
+      ],
+      "loss": [
+        "G01",
+        "G15",
+        "G02",
+        "Q10",
+        "Q13",
+        "G16"
+      ],
+      "net": 3
+    }
+  },
+  "R": {
+    "totals": {
+      "SS": {
+        "n": 16,
+        "matches": 7,
+        "additional_vs_exact": [
+          "R02",
+          "R04",
+          "R10",
+          "R13"
+        ]
+      },
+      "QS": {
+        "n": 16,
+        "matches": 8,
+        "additional_vs_exact": [
+          "R04",
+          "R13"
+        ]
+      },
+      "SQ": {
+        "n": 16,
+        "matches": 7,
+        "additional_vs_exact": [
+          "R04",
+          "R13"
+        ]
+      },
+      "QQ": {
+        "n": 16,
+        "matches": 10,
+        "additional_vs_exact": [
+          "R04",
+          "R13"
+        ]
+      }
+    },
+    "native": {
+      "gain": [
+        "R14",
+        "R15",
+        "R05"
+      ],
+      "loss": [],
+      "net": 3
+    }
+  },
+  "Q": {
+    "totals": {
+      "SS": {
+        "n": 16,
+        "matches": 7,
+        "additional_vs_exact": [
+          "Q10",
+          "Q14"
+        ]
+      },
+      "QS": {
+        "n": 16,
+        "matches": 9,
+        "additional_vs_exact": [
+          "Q10",
+          "Q14"
+        ]
+      },
+      "SQ": {
+        "n": 16,
+        "matches": 7,
+        "additional_vs_exact": []
+      },
+      "QQ": {
+        "n": 16,
+        "matches": 8,
+        "additional_vs_exact": [
+          "Q14"
+        ]
+      }
+    },
+    "native": {
+      "gain": [
+        "Q05",
+        "Q03",
+        "Q01"
+      ],
+      "loss": [
+        "Q10",
+        "Q13"
+      ],
+      "net": 1
+    }
+  },
+  "L": {
+    "totals": {
+      "SS": {
+        "n": 16,
+        "matches": 9,
+        "additional_vs_exact": [
+          "L09",
+          "L10"
+        ]
+      },
+      "QS": {
+        "n": 16,
+        "matches": 10,
+        "additional_vs_exact": [
+          "L09",
+          "L10"
+        ]
+      },
+      "SQ": {
+        "n": 16,
+        "matches": 10,
+        "additional_vs_exact": [
+          "L09",
+          "L10"
+        ]
+      },
+      "QQ": {
+        "n": 16,
+        "matches": 10,
+        "additional_vs_exact": []
+      }
+    },
+    "native": {
+      "gain": [
+        "L14"
+      ],
+      "loss": [],
+      "net": 1
+    }
+  },
+  "G": {
+    "totals": {
+      "SS": {
+        "n": 16,
+        "matches": 9,
+        "additional_vs_exact": [
+          "G01",
+          "G02",
+          "G04",
+          "G09",
+          "G15",
+          "G16"
+        ]
+      },
+      "QS": {
+        "n": 16,
+        "matches": 9,
+        "additional_vs_exact": [
+          "G02",
+          "G14"
+        ]
+      },
+      "SQ": {
+        "n": 16,
+        "matches": 6,
+        "additional_vs_exact": [
+          "G01",
+          "G09"
+        ]
+      },
+      "QQ": {
+        "n": 16,
+        "matches": 7,
+        "additional_vs_exact": []
+      }
+    },
+    "native": {
+      "gain": [
+        "G03",
+        "G13"
+      ],
+      "loss": [
+        "G01",
+        "G15",
+        "G02",
+        "G16"
+      ],
+      "net": -2
+    }
+  }
+}

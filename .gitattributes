@@ -4,3 +4,11 @@
 artifacts/offline-circuit-protocol-1.0/** text eol=lf
 artifacts/spectramind-v2-paired-evaluation-1.0/** text eol=lf
 artifacts/spectramind-q-template-swap-1.0/** text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/*.py text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/*.md text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/*.mjs text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/*.csv text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/*.json text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/*.jsonl text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/*.html text eol=lf
+artifacts/spectramind-q-stock-2026-12-16/**/SHA256SUMS text eol=lf
