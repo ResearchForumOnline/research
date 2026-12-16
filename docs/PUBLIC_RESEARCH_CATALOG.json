@@ -10,10 +10,10 @@
     "manuscript": 71,
     "manuscript-companion": 61,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 282,
+    "reproducibility-artifact": 283,
     "source-ledger": 5
   },
-  "file_count": 456,
+  "file_count": 457,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1111,6 +1111,12 @@
       "nearby_notices": [
         "artifacts/research-corpus-claim-risk-1.0/LICENSE"
       ]
+    },
+    {
+      "path": "artifacts/spectramind-q-recursive-labels-1.0/PROTOCOL.md",
+      "category": "reproducibility-artifact",
+      "bytes": 5152,
+      "sha256": "9c9e34adc8cabc16305bbabfd44642bdc4fc7caa0494aff98fac10ac17ad39ba"
     },
     {
       "path": "artifacts/spectramind-q-stock-2026-12-16/GSM8K-LICENSE",
