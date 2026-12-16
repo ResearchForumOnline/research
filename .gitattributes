@@ -12,3 +12,7 @@ artifacts/spectramind-q-stock-2026-12-16/**/*.json text eol=lf
 artifacts/spectramind-q-stock-2026-12-16/**/*.jsonl text eol=lf
 artifacts/spectramind-q-stock-2026-12-16/**/*.html text eol=lf
 artifacts/spectramind-q-stock-2026-12-16/**/SHA256SUMS text eol=lf
+artifacts/zba-exchanged-anchors-1.0/** text eol=lf
+papers/zba-exchanged-anchors-1.0/*.tex text eol=lf
+artifacts/qke-collisions-1.0/** text eol=lf
+papers/qke-collisions-1.0/*.tex text eol=lf

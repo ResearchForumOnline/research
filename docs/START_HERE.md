@@ -4,6 +4,8 @@ This archive brings together working papers, code, fixtures and evaluations by S
 
 | If you want to… | Start here | What you can check |
 | --- | --- | --- |
+| Find the eight maps and test repairs | [Zero Boundary Algebra](../artifacts/zba-exchanged-anchors-1.0/) | Four states can generate eight transformations. A reset that preserves its own verdict rules out eight. [Try the example](https://talktoai.org/research/zba-exchanged-anchors/#try) |
+| Count ambiguous settings and replay labels | [Quantum Key Equation](../artifacts/qke-collisions-1.0/) | One label lookup scores 512/512 against rewritten targets and 422/512 against the originals. [Try the example](https://talktoai.org/research/qke-collisions/#try) |
 | Build a grouped text split | [Fold generator and independent check](../artifacts/spectramind-split-audit-1.0/) | Verify ten fold counts and confirm that normalized text never spans two folds. |
 | Check a chess recommendation | [Move enumeration and tie bounds](../artifacts/zerochess-mate-ranking-1.0/) | Compare two move generators and reproduce the ranks of immediate mates. |
 | Explain a GGUF file size | [Directory readers and byte accounting](../artifacts/gguf-storage-audit-1.0/) | Attribute the gap from a four-bit storage budget with the offline decomposition. |

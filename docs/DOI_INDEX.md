@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all sixteen works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all eighteen works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -23,6 +23,8 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Working paper | Replication files | Archived version |
 | --- | --- | --- |
+| [Reset transformations in Zero Boundary Algebra with exchanged anchors](../papers/zba-exchanged-anchors-1.0/) | [Find the eight maps and test repairs](../artifacts/zba-exchanged-anchors-1.0/) | 16 Dec 2026 · [10.5281/zenodo.25303238](https://doi.org/10.5281/zenodo.25303238) |
+| [Counting collisions and ambiguous parameters in the Quantum Key Equation](../papers/qke-collisions-1.0/) | [Count ambiguous settings and replay labels](../artifacts/qke-collisions-1.0/) | 16 Dec 2026 · [10.5281/zenodo.25303251](https://doi.org/10.5281/zenodo.25303251) |
 | [Can a response curve identify Q in the Quantum Key Equation?](../papers/qke-identifiability-1.0/) | [Parameter classes and error bounds](../artifacts/qke-identifiability-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25245604](https://doi.org/10.5281/zenodo.25245604) |
 | [Which message did the receiver accept? A finite analysis of ZeroSeal receipts](../papers/zeroseal-receipt-ambiguity-1.0/) | [Receipt counts and alternative rosters](../artifacts/zeroseal-receipt-ambiguity-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25245638](https://doi.org/10.5281/zenodo.25245638) |
 

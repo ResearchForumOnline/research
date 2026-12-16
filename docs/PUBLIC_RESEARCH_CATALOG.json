@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 69,
-    "manuscript-companion": 55,
+    "manuscript": 71,
+    "manuscript-companion": 61,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 260,
+    "reproducibility-artifact": 282,
     "source-ledger": 5
   },
-  "file_count": 426,
+  "file_count": 456,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -736,6 +736,114 @@
       "category": "reproducibility-artifact",
       "bytes": 763,
       "sha256": "385b88f2df0f86c607cad8dac54b93aa6c9251a19d0b79e55e2765c027f4dcdb"
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1325,
+      "sha256": "cd86220bbfc30c7efc329c4a3364c1c6028c5aa90d2bed53bd5c094fb166477a",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 3251,
+      "sha256": "82664d543f5b184f5e10513f5e854dcccb03e3ff83bd2ec6265e0042f79b3f4c",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/SHA256SUMS",
+      "category": "reproducibility-artifact",
+      "bytes": 851,
+      "sha256": "b2e36b49e6f070d28c4e27a6dbf55015588b3b36793a65c44463fd7a175c5758",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/blocks.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 368,
+      "sha256": "77147a77d9f8e550cccf6e413bd317cffdc38f809f09abcf2451f58ded4506d0",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/crosscheck.mjs",
+      "category": "reproducibility-artifact",
+      "bytes": 2981,
+      "sha256": "de74d7850ce86029239979cab9bacff9b146c489cb949a63e3c09a32ddcc8d30",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/fibres.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 19902,
+      "sha256": "0cfe1f8320822cc9a795bf51ec08f5183f090befa0d5d58a6bb96a63b5966aae",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/grids.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 3228,
+      "sha256": "bfc618eda9796a785e3922c879f4fb6bd8d5558f7c4d1837d848fa84fe519e40",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/intervals.mjs",
+      "category": "reproducibility-artifact",
+      "bytes": 2262,
+      "sha256": "1a0fb74f99833c000f670afb4d3c5e2a8e370ff258e8336b67faa7c4a6bdca37",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/labels.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 1493,
+      "sha256": "57813d7f42537f352bd9be2950760ee8aaf666a916c6ad1af70fa225d1b4ebb7",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/labels.py",
+      "category": "reproducibility-artifact",
+      "bytes": 3069,
+      "sha256": "6f24b1aa435d019b4008250adb5a3a2d29027153b713283d1e7e932f289c379f",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/limits.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 610,
+      "sha256": "dd27d37d0a609dab6457cc35663bd38d7661085b0bd118641c4a8cf206c4b753",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/qke-collisions-1.0/verify.py",
+      "category": "reproducibility-artifact",
+      "bytes": 6349,
+      "sha256": "4fd90a3f13bbb371232ca336198be2fc7718d50372bc641c703a0502cfdffa12",
+      "nearby_notices": [
+        "artifacts/qke-collisions-1.0/LICENSE.txt"
+      ]
     },
     {
       "path": "artifacts/qke-identifiability-1.0/CITATION.cff",
@@ -1609,6 +1717,96 @@
       "category": "reproducibility-artifact",
       "bytes": 5431,
       "sha256": "fc717e1c60c3a42fab83f80370f4dbc31b33d6ff95fcdc643b94bba3bc5328d6"
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1325,
+      "sha256": "cd86220bbfc30c7efc329c4a3364c1c6028c5aa90d2bed53bd5c094fb166477a",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 3161,
+      "sha256": "d5c4679cb54d0e0361767f2a25329a01a984bff7573a72c00aecb537d7fc2425",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/SHA256SUMS",
+      "category": "reproducibility-artifact",
+      "bytes": 697,
+      "sha256": "fa811ac71ffcf4efadf03d8b5259c0d11f30df02051e6ebcd02109f3f549b4ea",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/crosscheck.mjs",
+      "category": "reproducibility-artifact",
+      "bytes": 2518,
+      "sha256": "024b6e0ce11d8f7ea2de462a1385b9e077dc92539a42340c67849a46e73b02b6",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/groups.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 865,
+      "sha256": "1badafa015de4575b9a76ea864976a6801b62d896c1c830d1f32a6c63cacf761",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/labels.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 945,
+      "sha256": "d5c2171a0a6c322c17069f1714bc64b3cf4e97bf94e228ed736cd5eaa4b72181",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/labels.py",
+      "category": "reproducibility-artifact",
+      "bytes": 2502,
+      "sha256": "200bd4827933c1a5dabe6d2f0e6b1119e384702e3fea3ed164eae7061cc818a1",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/mirrors.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 3000,
+      "sha256": "b32422c7509aa0d8099bade9fd7a91a2fff8f41217195bc0a8ad8282b28d3fe5",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/verify.py",
+      "category": "reproducibility-artifact",
+      "bytes": 5260,
+      "sha256": "4325ed89ebea774fe597346407fc6c2470e7ec27ea87ad4dee294054e4e05e67",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
+    },
+    {
+      "path": "artifacts/zba-exchanged-anchors-1.0/witness.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 96,
+      "sha256": "5aea8dc68111deadb63705a56aa2c7094e1f56a591e5806868efa1798617af7c",
+      "nearby_notices": [
+        "artifacts/zba-exchanged-anchors-1.0/LICENSE.txt"
+      ]
     },
     {
       "path": "artifacts/zba-phase-reset-0.1/README.md",
@@ -2934,6 +3132,30 @@
       "license": "CC BY 4.0 paper; MIT reproducibility code"
     },
     {
+      "path": "papers/qke-collisions-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2394,
+      "sha256": "12f1ae2b0ab4c34ab8e09178a37f56062beeac1265e09022b97a48b2eb57000d"
+    },
+    {
+      "path": "papers/qke-collisions-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 430,
+      "sha256": "b3ce4de90a5e53f38d2beb16d5ebebf8a42a1a0c0cfbac0db366098b3ec64e1b"
+    },
+    {
+      "path": "papers/qke-collisions-1.0/qke-collisions-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 87972,
+      "sha256": "57d14b63730b116219dad617c2d0965487d98fc2e9a4a04c092932c25ef3648a"
+    },
+    {
+      "path": "papers/qke-collisions-1.0/qke-collisions-1.0.tex",
+      "category": "manuscript-companion",
+      "bytes": 19165,
+      "sha256": "7f4eea0e6fb9d7aadae90e8db96fadfced45a4035fc3d488b09942e6a8ba69ab"
+    },
+    {
       "path": "papers/qke-identifiability-1.0/README.md",
       "category": "manuscript",
       "bytes": 11281,
@@ -3104,6 +3326,30 @@
       "category": "manuscript",
       "bytes": 1425,
       "sha256": "e86301f310294b4c0e32d5ecdf889a75defc36917cb70ec1858dc8bbdd91ff5c"
+    },
+    {
+      "path": "papers/zba-exchanged-anchors-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2367,
+      "sha256": "7d9c05bd733b728dd2c117ff2f7ee95e64c1043475d6595a648e6c203fb156fc"
+    },
+    {
+      "path": "papers/zba-exchanged-anchors-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 433,
+      "sha256": "54f5d3d10b9ce7bc0a24660532a44bb29a7afcfba4f53835b7aca999ff1081a0"
+    },
+    {
+      "path": "papers/zba-exchanged-anchors-1.0/zba-exchanged-anchors-1.0.pdf",
+      "category": "manuscript-companion",
+      "bytes": 68513,
+      "sha256": "565d6bd22a313ffc8aad66571b48b4e27f77eb3397e7a8b7c199ec5e677991fe"
+    },
+    {
+      "path": "papers/zba-exchanged-anchors-1.0/zba-exchanged-anchors-1.0.tex",
+      "category": "manuscript-companion",
+      "bytes": 17103,
+      "sha256": "24bf9ba659160c8c8cf9bdaf026366196caa8642626ae4879781c6ac43265da2"
     },
     {
       "path": "papers/zba-phase-reset-0.1.md",

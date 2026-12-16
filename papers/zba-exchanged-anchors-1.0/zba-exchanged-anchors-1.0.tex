@@ -1,0 +1,187 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,graphicx,xcolor,hyperref,fancyhdr,tabularx}
+\definecolor{ink}{HTML}{142943}
+\definecolor{accent}{HTML}{006B65}
+\definecolor{pale}{HTML}{E8F5F2}
+\definecolor{muted}{HTML}{42566C}
+\definecolor{faint}{HTML}{D8E3EF}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,
+ pdftitle={Reset transformations in Zero Boundary Algebra with exchanged anchors},pdfauthor={Shafaet Brady Hussain},pdfsubject={Finite transformation monoids and label consistency}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{ink}TalkToAI\quad\textcolor{accent}{RESEARCH}}
+\fancyhead[R]{\small\sffamily\color{muted}Discrete mathematics\enspace /\enspace ZBA}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Shafaet Brady Hussain\quad / \quad Working paper 1.0\quad / \quad 16 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{accent}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{faint}\leaders\hrule height 0.85pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.19}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\heading}[2]{\noindent{\sffamily\large\bfseries\textcolor{accent}{#1}\hspace{0.7em}\textcolor{ink}{#2}}\par\nobreak}
+\newcommand{\sub}[1]{\par\smallskip{\color{accent}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\panel}[1]{\par\smallskip{\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-18pt}{\color{ink}\sffamily #1}}}\par\smallskip}
+\newcommand{\note}[1]{{\small\color{muted}#1\par}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi.org/#1}}
+\newcommand{\source}[2]{\href{https://github.com/ResearchForumOnline/research/blob/58ec8d51ad5ebdef7783235056b66afcbde24eec/#1}{#2}}
+\newcommand{\files}{\href{https://github.com/ResearchForumOnline/research/tree/main/artifacts/zba-exchanged-anchors-1.0}{Code and data}}
+\newcommand{\pageurl}{\href{https://talktoai.org/research/zba-exchanged-anchors/}{Paper and citation}}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\refrow}[2]{\par\hangindent=2em\hangafter=1\makebox[2em][l]{\color{accent}\sffamily[#1]}#2\par}
+\raggedbottom
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\fontsize{22}{25}\selectfont Reset transformations in Zero Boundary\\Algebra with exchanged anchors\par}
+\smallskip
+{\sffamily\bfseries Shafaet Brady Hussain}\quad{\small Independent researcher\quad\href{https://orcid.org/0009-0003-3420-7544}{ORCID 0009-0003-3420-7544}}\par
+{\small\sffamily Working paper\enspace / \enspace 16 December 2026\enspace / \enspace \pageurl\enspace / \enspace \files\enspace / \enspace \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}\par
+\smallskip
+
+\sub{Abstract}
+In a two-outcome reset, a mirror that fixes both destinations allows at most six different transformations. What changes if the mirror exchanges them? We classify all possible sizes, give exact frequencies under a uniform choice of Boolean rule and prove an orbit formula for groups that preserve the pair. The largest case has eight transformations. It requires a nonconstant rule that sends both destinations to the same state, so a reset that is stable under immediate repetition rules it out. We also count conflicting examples under mirrored relabelling and determine when a repair can remove approvals without adding any. Direct closure tests cover 92,832 exchanged-anchor rules across mirror types. The analysis concerns finite deterministic functions.
+
+\heading{1}{What does swapping a destination change?}
+Consider four states labelled $0,1,2,3$. A reset sends an input to one of the first two states according to a rule $v$. A mirror swaps the first two states and also swaps the last two. Write a function by listing its outputs in input order, and apply the rightmost function first. Take
+\[
+ M=1032,\qquad R=0001 .
+\]
+Only input $3$ goes to $1$. Both destinations go to $0$ when reset. Applying another reset therefore erases the first decision. Mirroring that constant output produces the other constant. The following list includes every possible composite, including the empty word $I$.
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}} lll @{}}
+\toprule
+Kind & Words & Outputs in order $0,1,2,3$\\
+\midrule
+Permutations & $I,\ M$ & \texttt{0123}\quad\texttt{1032}\\
+Reset with optional input mirror & $R,\ RM$ & \texttt{0001}\quad\texttt{0010}\\
+Mirror the reset output & $MR,\ MRM$ & \texttt{1110}\quad\texttt{1101}\\
+Constants & $R^2,\ MR^2$ & \texttt{0000}\quad\texttt{1111}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\panel{\textbf{A check before counting.} If a reset must preserve each of its two verdicts, the bottom row cannot occur. The eight-function example tests a deliberately weaker contract.}
+
+The reference mirror in Zero Boundary Algebra (ZBA) 1.1 fixes the destinations [1]. The earlier fixed-anchor analysis [2] explicitly left an exchange open. Here $M$ acts on the states themselves. A simultaneous renaming of every symbol in a fixed-anchor system would preserve its multiplication table and could never produce this change.
+
+\newpage
+\heading{2}{A normal form for any symmetry group on the pair}
+Let $X$ have $N\ge4$ elements, including distinct anchors $A=\{0,1\}$. Identify any Boolean function $v:X\to A$ with the transformation $R$ into those two states. Let $G$ be a group of permutations of $X$ that carries $A$ onto itself. Assume at least one element exchanges the anchors. Define
+\[
+ O=\{v\circ g:g\in G\},\qquad \bar O=\{1-u:u\in O\},\qquad c_i(x)=i.
+\]
+Here $1-u$ is the pointwise complement. The transformation monoid $T=\langle G,R\rangle$ consists of all finite compositions, including the identity.
+
+\sub{Theorem 1. Exact set and size}
+The two orbits $O,\bar O$ are equal or disjoint. If $v(0)\ne v(1)$ then $T=G\cup O\cup\bar O$. If $v(0)=v(1)$, include both $c_0,c_1$ as well. In either case,
+\[
+ |T|=|G|+|O\cup\bar O|+
+ 2\,\mathbf{1}_{\{v\ \mathrm{nonconstant},\ v(0)=v(1)\}}. \tag{1}
+\]
+In particular, the two constant validators already have both constant maps in the orbit union.
+
+\textit{Proof.} Complementation commutes with precomposition. An equality $v\circ g=1-v\circ h$ implies $v\circ gh^{-1}=1-v$, so every element of one orbit belongs to the other. This proves the dichotomy.
+
+A word without a reset gives a permutation. In a word with a reset, first apply the product $g$ of all operations before the first reset. The result immediately after that reset is $v\circ g$. From then on the state stays in $A$. Every group operation on $A$ either preserves or flips the bit. The restriction $R|_A$ does the same if it is a bijection. Otherwise it is constant, and a further reset forces a constant thereafter. These possibilities exhaust the list.
+
+Conversely $Rg$ realises every element of $O$, and appending an anchor exchange realises $\bar O$. If the two anchor values coincide, $R^2$ is one constant and an exchange supplies the other. All group elements have rank $N$. Nonconstant Boolean maps have rank two and constants have rank one. Counting those disjoint ranks proves (1). \hfill$\square$
+
+\sub{Specialising to one mirror}
+Take $G=\{I,M\}$, where $M^2=I$ and $M(0)=1$. Then $MR=1-v$ and $RM=v\circ M$. A nonconstant rule produces just two rank-two maps precisely when $v\circ M=v$ or $v\circ M=1-v$. Otherwise it produces four. Equality with $v$ forces equal anchor values. Equality with $1-v$ forces distinct anchor values. This separates the two ways the orbit can shrink.
+
+\panel{\textbf{Commutation test.} $RM=MR$ exactly when $v(Mx)=1-v(x)$ for every input. A single fixed state makes this equation impossible, since its bit would have to equal its complement.}
+
+\newpage
+\heading{3}{The exact distribution for a single mirror}
+Write $t$ for the number of transpositions outside the anchor pair. The number of fixed states is $f=N-2-2t$ and the number of orbits is $K=N-1-t$. Put $H=2^{N-2}$ and take $D=2^K$ when $f=0$, or $D=0$ otherwise. Let $vM$ abbreviate $v\circ M$.
+
+\sub{Theorem 2. Classification of all $2^N$ validators}
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}} llrr @{}}
+\toprule
+Anchor behaviour & Additional condition & $|T|$ & Rules\\
+\midrule
+Constant on all states & & 4 & $2$\\
+Distinct & $vM=1-v$ & 4 & $D$\\
+Distinct & $vM\ne 1-v$ & 6 & $2H-D$\\
+Equal, nonconstant & $vM=v$ & 6 & $2^K-2$\\
+Equal, nonconstant & $vM\ne v$ & 8 & $2H-2^K$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\textit{Proof.} The sizes follow from (1) and the two orbit tests. Exactly $2H$ assignments have equal anchor bits. The same count have distinct bits. There are $2^K$ invariant assignments because each orbit receives one bit. Two are constant. Complementing across the mirror requires a free choice on each transposition and fails at any fixed point. That gives $D$. Subtracting within each anchor class gives the remaining rows. \hfill$\square$
+
+For independent fair bits, the last row gives
+\[
+ \Pr(|T|=8)=\frac{2H-2^K}{2^N}=\frac{1-2^{-t}}{2}.
+\]
+No extra transposition means no chance of eight, even on a large state set. One extra swap gives $1/4$ and five give $31/64$. Adding fixed states while keeping $t$ fixed leaves this probability unchanged. These are counting fractions under the stated uniform distribution.
+
+\sub{Which resets stabilise?}
+A nonconstant $R$ visits both anchors. Thus $R^2=R$ forces $v(0)=0$ and $v(1)=1$, and these conditions suffice. Each constant is also idempotent. The $H+2$ idempotent validators consequently have sizes four or six. With $M=1032$, the rules $0101$ and $0100$ attain four and six respectively. A different restriction, $v(0)=1$ and $v(1)=0$, makes the two verdicts alternate under successive resets.
+
+\sub{From four states to a larger group}
+For six states let one generator exchange the anchors and rotate the other four in a cycle. Its fourth power is $I$. The 64 validators yield sizes $6,8,10,12,14$. Separating the anchor exchange from the rotation doubles the group order to eight and permits size 24. These are enumerated examples of (1). The upper bound of eight belongs specifically to one mirror.
+
+\newpage
+\heading{4}{Mirrored training examples and conservative repairs}
+An intended output exchange can be checked before using transformed labels in a subsequent training pass. Suppose a complete source table has one row $(x,v(x))$ for each state. Append $(Mx,1-v(x))$ for every source row. This is an explicit choice of what a mirror means. An application that preserves the output under mirroring would require a different test.
+
+\sub{Proposition 3. Minimum disagreements}
+Let $e$ count the non-anchor transpositions with equal source bits. Each input now occurs twice. The least possible number of mistakes by any deterministic binary lookup on these $2N$ rows is
+\[
+ \Delta=f+2\cdot\mathbf{1}_{\{v(0)=v(1)\}}+2e .
+\]
+Indeed the labels at $x$ are $v(x)$ and $1-v(Mx)$. If they disagree, either prediction makes one mistake. Every fixed point gives one such conflict and each equal-bit transposition gives two. All other rows can be fitted exactly. Replaying the same pooled table any number of times leaves the fraction $\Delta/(2N)$ unchanged.
+
+\sub{Proposition 4. Nearest and deletion-only repairs}
+Require a replacement $w$ with $w(0)=0,w(1)=1$ and $wM=1-w$. If $f>0$ no such $w$ exists. If $f=0$, each free pair must contain one 1. Its nearest orientation is forced for unequal bits. Equal bits require one change with either orientation. Therefore the minimum Hamming distance and number of minimisers are
+\[
+ d_{\min}=v(0)+1-v(1)+e,\qquad \#\mathrm{minimisers}=2^e .
+\]
+If a 1 means acceptance, a deletion-only repair also requires $w\le v$ pointwise. It exists precisely when $v(1)=1$ and every free pair contains at least one 1. A pair of ones admits two choices, and all other feasible pairs admit one. With $b$ pairs of ones this gives $2^b$ repairs. They all contain exactly $N/2$ ones, so distinct repairs are incomparable. A greatest repair exists precisely when $b=0$ among feasible instances.
+
+\panel{\textbf{Example.} For $M=1032$ and $v=0111$, the pooled data force two errors in eight rows. Both $0101$ and $0110$ repair the rule by deleting one acceptance. Their pointwise union is $0111$, which fails the mirror test again.}
+
+\sub{A finite audit}
+For $N=12$ with all states paired, 64 of 4,096 rules give consistent pooled labels. Only 32 of those also respect both anchors. Deletion is feasible for $2\cdot3^5=486$ rules and has a greatest solution for $2\cdot2^5=64$. The first factor of two allows either original bit at state 0. The equal counts of 64 measure different properties. The checks concern exact label tables and do not measure a trained model.
+
+\newpage
+\heading{5}{Evidence, prior work and limits}
+\sub{Reproducing the finite checks}
+Run \texttt{python verify.py}, \texttt{python labels.py} and \texttt{node crosscheck.mjs} in the linked \files{} directory. Python 3.11+ and Node.js 20+ suffice. Default runs compare fresh calculations with release tables. No inputs are sampled.
+
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Enumeration & Coverage & Validator cases\\
+\midrule
+Python, fixed anchors & $N=4$ to $13$, nonidentity types & 76,464\\
+Python, exchanged anchors & $N=4$ to $13$, one mirror per type & 92,832\\
+Python, larger groups & 18 generator configurations & 6,048\\
+Python, label and repair audit & 34 exchanged types, $N=4$ to $12$ & 43,680\\
+JavaScript, labelled mirrors & $N=4$ to $9$, both actions & 283,728\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{The rows overlap. Python composes generators on the left. JavaScript uses strings and multiplies on the right. The 92,832 exchanged cases split into 204 of size four, 62,208 of size six and 30,420 of size eight. The counts weight mirror types equally within a given $N$, not by the number of labellings.}
+
+Relabelling the non-anchor states conjugates any mirror with $t$ extra swaps to the chosen representative and permutes the validator list. The second implementation checks all labelled mirrors in its smaller range. For larger groups the tests rotate the remaining states, couple or separate the anchor flip and optionally include a reflection. The proofs establish the formula beyond these cases.
+
+\sub{Scope of the contribution}
+The fixed-anchor question comes from [2]. The phase model [3] already uses validator orbits, with an argument excluding complement overlap in its setting. Here overlap changes the count. The general setting of groups plus a singular map is standard [4]. Work on projection and involution generators [5] covers the idempotent framework. The eight-map case lies outside that hypothesis for this reset. Group actions on augmented data have a substantial literature [6]. A search on 16 December 2026 for these topics and rank-two reset monoids located no exact match for the combined labelled census and repair formulas. An equivalent presentation under other terminology remains possible.
+
+{\small\setlength{\parskip}{2.5pt}
+\refrow{1}{S. B. Hussain (2026). \source{papers/zero-boundary-algebra-formal-specification-1.1.md}{Zero Boundary Algebra, formal specification 1.1}.}
+\refrow{2}{S. B. Hussain (2026). \source{papers/zba-reset-compatibility-0.1.tex}{Reset compatibility in Zero Boundary Algebra}, especially the final questions.}
+\refrow{3}{S. B. Hussain (2026). \source{papers/zba-phase-reset-0.1.md}{When a second reset changes the verdict}, draft 0.1, Theorem 2.}
+\refrow{4}{J. Ara\'ujo, P. J. Cameron and B. Steinberg (2017). Between primitive and 2-transitive: synchronization and its friends. \doi{10.4171/EMSS/4-2-1}.}
+\refrow{5}{P. Caron, J.-G. Luque and B. Patrou (2024). Presentation of monoids generated by a projection and an involution. \href{https://arxiv.org/abs/2402.00417}{arXiv:2402.00417}.}
+\refrow{6}{S. Chen, E. Dobriban and J. Lee (2020). \href{https://proceedings.neurips.cc/paper/2020/hash/f4573fc71c731d5c362f0d7860945b88-Abstract.html}{A group-theoretic framework for data augmentation}. NeurIPS 33.}
+}
+
+\sub{Contributions, context and status}
+{\small
+Hussain supplied the earlier research, directed the follow-up and proposed analysing data for recursive fine-tuning. OpenAI Codex proposed the mathematical extensions, developed the proofs and programs, ran the checks, searched the literature and drafted this text. The two implementations share that origin. Hussain takes responsibility for the record. Independent replication and external peer review remain open.
+
+The author acknowledges earlier discussions with researchers at the University of Nottingham about his wider work, exchanges on AI software safety and information from IonQ support about research access. These contacts imply no institutional affiliation, funding, review or endorsement of this study.\par}
+\end{document}

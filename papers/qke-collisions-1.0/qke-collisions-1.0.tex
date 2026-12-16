@@ -1,0 +1,243 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,graphicx,xcolor,hyperref,fancyhdr,tabularx}
+\definecolor{ink}{HTML}{142943}
+\definecolor{accent}{HTML}{354FAB}
+\definecolor{pale}{HTML}{EDF1FC}
+\definecolor{muted}{HTML}{42566C}
+\definecolor{faint}{HTML}{D8E3EF}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,
+ pdftitle={Counting collisions and ambiguous parameters in the Quantum Key Equation},pdfauthor={Shafaet Brady Hussain},pdfsubject={Structural identifiability and multiplicity on integer grids}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{ink}TalkToAI\quad\textcolor{accent}{RESEARCH}}
+\fancyhead[R]{\small\sffamily\color{muted}Mathematical modelling\enspace /\enspace QKE}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Shafaet Brady Hussain\quad / \quad Working paper 1.0\quad / \quad 16 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{accent}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{faint}\leaders\hrule height 0.85pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.19}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\heading}[2]{\noindent{\sffamily\large\bfseries\textcolor{accent}{#1}\hspace{0.7em}\textcolor{ink}{#2}}\par\nobreak}
+\newcommand{\sub}[1]{\par\smallskip{\color{accent}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\panel}[1]{\par\smallskip{\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-18pt}{\color{ink}\sffamily #1}}}\par\smallskip}
+\newcommand{\note}[1]{{\small\color{muted}#1\par}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi.org/#1}}
+\newcommand{\source}[2]{\href{https://github.com/ResearchForumOnline/research/blob/58ec8d51ad5ebdef7783235056b66afcbde24eec/#1}{#2}}
+\newcommand{\files}{\href{https://github.com/ResearchForumOnline/research/tree/main/artifacts/qke-collisions-1.0}{Code and data}}
+\newcommand{\pageurl}{\href{https://talktoai.org/research/qke-collisions/}{Paper and citation}}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\refrow}[2]{\par\hangindent=2em\hangafter=1\makebox[2em][l]{\color{accent}\sffamily[#1]}#2\par}
+\raggedbottom
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\fontsize{22}{25}\selectfont Counting collisions and ambiguous\\parameters in the Quantum Key Equation\par}
+\smallskip
+{\sffamily\bfseries Shafaet Brady Hussain}\quad{\small Independent researcher\quad\href{https://orcid.org/0009-0003-3420-7544}{ORCID 0009-0003-3420-7544}}\par
+{\small\sffamily Working paper\enspace / \enspace 16 December 2026\enspace / \enspace \pageurl\enspace / \enspace \files\enspace / \enspace \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}\par
+\smallskip
+
+\sub{Abstract}
+The normalized Quantum Key Equation identifies two products of three positive parameters. How often can two integer settings explain the same curve? We distinguish the number of colliding pairs from the probability that a randomly chosen setting has a second explanation. A classical greatest-common-divisor sum counts pairs. A decomposition by primitive vectors gives the full multiplicity distribution and a convergent series for the limiting ambiguous fraction. On the uniform grid with side 2,048, exactly 2,977,721,538 of 8,589,934,592 settings are ambiguous. A separate label experiment on the earlier 512 settings shows how a perfect score on rewritten targets can coexist with 90 errors against the original targets.
+
+\heading{1}{One curve, four possible labels}
+Write $q=Q$, $a=q\eta$ and $b=q\theta$. With other terms fixed as in the normalized case of [2], the response derived from [1] is
+\[
+ F(x)=\log(1+ax)\left(x+\exp(-bx^2)\right),\qquad q,\eta,\theta>0 .
+\]
+The symbol $Q$ names a parameter in the source equation. We analyse a mathematical inverse problem. There is no quantum hardware experiment or cryptographic security claim here.
+
+\begin{center}
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}} rrrcc @{}}
+\toprule
+$q$ & $\eta$ & $\theta$ & $(a,b)$ & Response\\
+\midrule
+1&6&6&$(6,6)$&$F(x)$ with $a=b=6$\\
+2&3&3&$(6,6)$&same curve\\
+3&2&2&$(6,6)$&same curve\\
+6&1&1&$(6,6)$&same curve\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\panel{\textbf{Three ways to count the same example.} These rows make one distinct curve, four ambiguous settings and six unordered pairs. A deterministic prediction of $q$ from this curve alone can get at most one row right.}
+
+\sub{Why exact products suffice}
+Let $f_j$ denote the coefficient of $x^j$ at zero. Multiplying the two power series gives $f_1=a$ and $f_3=a^3/3-a^2/2-ab$. Hence $b=a^2/3-a/2-f_3/a$. Positive $a$ makes the division valid. Equality on a right neighbourhood of zero forces equality of both products, and the converse follows by substitution [2]. This is why the calculations can use integer keys without sampling a curve or choosing a numerical tolerance.
+
+\newpage
+\heading{2}{Counting pairs and counting settings}
+Write $[n]=\{1,\ldots,n\}$. For $d\ge2$ consider
+\[
+ P(q,\boldsymbol{x})=(qx_1,\ldots,qx_d),\qquad
+ (q,\boldsymbol{x})\in[n]^{d+1}.
+\]
+The normalized model corresponds to $d=2$, with $\boldsymbol{x}=(\eta,\theta)$. The higher dimensions describe a mathematical extension with further observed products. A \emph{fibre} consists of the settings with a given output. Let $B_k$ count outputs with exactly $k$ settings. Then
+\[
+ S=n^{d+1}=\sum_{k\ge1} kB_k,\quad
+ U=\sum_{k\ge1} B_k,\quad A=S-B_1,\quad
+ C=\sum_{k\ge1}\binom{k}{2} B_k .
+\]
+Here $S$ counts settings, $U$ distinct outputs, $A$ ambiguous settings and $C$ unordered colliding pairs. The probability studied below is $A/S$ under uniform sampling of settings. Sampling outputs uniformly would give $(U-B_1)/U$.
+
+\sub{Proposition 1. The classical arithmetic behind the pair count}
+For side lengths $n_0,\ldots,n_d$ with $q\in[n_0]$ and $x_j\in[n_j]$, the pair count is
+\[
+ C=\sum_{s=2}^{\min_j n_j}\varphi(s)\prod_{j=0}^{d}\floor{n_j/s}
+   =\sum_{1\le y_j\le n_j}\left(\gcd(y_0,\ldots,y_d)-1\right). \tag{1}
+\]
+Here $\varphi$ is Euler's totient function.
+
+\textit{Proof.} Distinct settings in a fibre have distinct $q$. Order them so $q<q'$ and write $q=kr$, $q'=ks$ with $r<s$ coprime. Product equality forces $x_j=s u_j$ and $x'_j=r u_j$. Thus $k$ has $\floor{n_0/s}$ choices and $u_j$ has $\floor{n_j/s}$. For each $s$ there are $\varphi(s)$ possible $r$. Reduction of the ratio gives uniqueness. The second equality follows by summing $\sum_{s\mid m}\varphi(s)=m$ with $m=\gcd(y_0,\ldots,y_d)$ and removing $s=1$. \hfill$\square$
+
+For equal sides the same identity is a ratio moment. If $r_n(t)$ counts ordered $(a,b)\in[n]^2$ with $a/b=t$, choosing $d+1$ pairs with the same ratio gives
+\[
+ \sum_{t\in[n]/[n]}r_n(t)^{d+1}= S+2C .
+\]
+Use $q'/q=x_j/x'_j$ for each coordinate. The diagonal gives $S$ and each distinct pair has two orders. The gcd sum is a standard divisor identity [4]. The task specific to the response model is to count every setting with at least one competing explanation exactly once.
+
+\panel{\textbf{The earlier grid.} At $n=8$ the nonzero counts $(B_1,B_2,B_3,B_4)$ are $(350,58,10,4)$. Hence $U=422$, $A=162$ and $C=112$. Doubling $C$ overcounts ambiguous settings by 62.}
+
+\newpage
+\heading{3}{Recovering the whole multiplicity distribution}
+Every positive vector $\boldsymbol{x}$ has a unique representation $g\boldsymbol{u}$ with $g=\gcd(x_1,\ldots,x_d)$ and $\gcd(\boldsymbol{u})=1$. For that direction let $m=\max_j u_j$ and $L=\floor{n/m}$. Then $1\le g\le L$. The output is $qg\boldsymbol{u}$, whose primitive direction is again $\boldsymbol{u}$. Two different directions therefore never share an output.
+
+\sub{Theorem 2. A mixture of rectangular multiplication tables}
+Let $T_k(n,L)$ be the number of distinct integers occurring exactly $k$ times among the $nL$ products $qg$ for $q\in[n]$, $g\in[L]$. Write $\mu$ for the M\"obius function and
+\[
+ V_d(m)=\sum_{j=1}^{m}\mu(j)\floor{m/j}^{d},\qquad V_d(0)=0.
+\]
+The output histogram is given by
+\[
+ B_k=\sum_{L=1}^n W_d(n,L)T_k(n,L),\quad
+ W_d(n,L)=V_d(\floor{n/L})-V_d(\floor{n/(L+1)}). \tag{2}
+\]
+\textit{Proof.} The identity $\sum_{j\mid g}\mu(j)=\mathbf{1}_{\{g=1\}}$ counts the primitive vectors in $[m]^d$ after interchanging sums, giving $V_d(m)$. Taking the difference selects exactly those whose maximum satisfies $n/(L+1)<m\le n/L$. Each such direction contributes the product table just described. Disjointness of directions completes the count. \hfill$\square$
+
+For example, at $n=8$, $\boldsymbol{u}=(1,2)$ has $L=4$. Output $(6,12)$ can use $(q,g)=(6,1),(3,2),(2,3)$. The option $(1,6)$ violates the bound on $g$. The larger table for direction $(1,1)$ admits it. This is the source of the fourth row on page 1.
+
+\sub{Exact counts for the normalized equation}
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr r@{}}
+\toprule
+$n$ & Settings $S$ & Outputs $U$ & Ambiguous $A$ & Pairs $C$ & Max.\ $k$\\
+\midrule
+8 & 512 & 422 & 162 & 112 & 4\\
+64 & 262,144 & 208,057 & 90,890 & 85,692 & 14\\
+256 & 16,777,216 & 13,268,632 & 5,825,488 & 5,951,280 & 30\\
+1,024 & 1,073,741,824 & 849,303,685 & 372,194,463 & 390,203,280 & 60\\
+2,048 & 8,589,934,592 & 6,793,849,785 & 2,977,721,538 & 3,139,865,980 & 82\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{The table is computed by grouping, with no floating-point curve comparisons. At $n=2{,}048$, the fraction $A/S$ is about 34.6652\%. Only $O(\sqrt n)$ different values of $\floor{n/m}$ occur. The second implementation grows one table by rows and saves the histogram whenever a required $L$ is reached.}
+
+\newpage
+\heading{4}{A limiting probability for an ambiguous setting}
+Let $H_L(n)$ count cells $(q,g)$ of the $n$ by $L$ table whose product occurs at least twice. A competitor $s\in[L]$ with $s\ne g$ must have $q'=qg/s\in[n]$. This happens exactly when
+\[
+ \frac{s}{\gcd(s,g)}\ \text{divides }q,\qquad
+ q\le n\min(1,s/g). \tag{3}
+\]
+For fixed $g,L$ take the union over $s$. Each nonempty intersection for a set $J$ of competitors has size $\floor{n c_J/m_J}$, where $c_J$ is the least of the cutoffs $\min(1,s/g)$ and $m_J$ is the least common multiple of the divisors in (3). Finite inclusion-exclusion gives
+\[
+ h_L=\lim_{n\to\infty}\frac{H_L(n)}{n}
+ =\sum_{g=1}^L\ \sum_{\varnothing\ne J\subseteq [L]\setminus\{g\}}
+ (-1)^{|J|+1}\frac{c_J}{m_J}.
+\]
+This quantity is between 0 and $L$. For $L=2$, even values of $q$ work in row 1 and values $q\le n/2$ work in row 2, so $h_2=1$.
+
+\sub{Theorem 3. Convergence for fixed $d\ge2$}
+With $\zeta(d)=\sum_{j\ge1}j^{-d}$ and $w_L=L^{-d}-(L+1)^{-d}$,
+\[
+ \alpha_d=\lim_{n\to\infty}\frac{A}{n^{d+1}}
+ =\frac{1}{\zeta(d)}\sum_{L\ge1}w_L h_L . \tag{4}
+\]
+\textit{Proof.} By (2), $A=\sum_L W_d(n,L)H_L(n)$. Absolute convergence of $\sum j^{-d}$ allows termwise limits in $V_d(m)/m^d$. The result is $\sum_{j\ge1}\mu(j)/j^d=1/\zeta(d)$ by the divisor identity in Theorem 2. For fixed $L$, $W_d(n,L)/n^d$ thus tends to $w_L/\zeta(d)$.
+
+To bound the omitted part uniformly, directions with $L>B$ have maximum $m\le n/(B+1)$. There are at most $m^d-(m-1)^d\le d m^{d-1}$ such vectors of maximum $m$, each contributing at most $n^2/m$ cells. Their combined fraction is at most
+\[
+ d n^{1-d}\sum_{m\le n/(B+1)} m^{d-2}
+ \le \frac{d}{(B+1)^{d-1}} .
+\]
+This tends to zero with $B$ independently of $n$, proving (4). \hfill$\square$
+
+\sub{How adding more products changes the limit}
+Summation by parts gives $\zeta(d)\alpha_d=\sum_{L\ge2}(h_L-h_{L-1})/L^d$. Since $h_1=0$, $h_2=1$, $h_3=11/6$ and $h_4=8/3$, expansion at large integer $d$ yields
+\[
+ \alpha_d=2^{-d}+\tfrac56\,3^{-d}-\tfrac16\,4^{-d}+O(5^{-d}).
+\]
+Indeed the remaining numerator is bounded by $\sum_{L\ge5} L^{1-d}=O(5^{-d})$ for $d\ge3$ by an integral bound. Multiplying by $1/\zeta(d)=1-2^{-d}+O(3^{-d})$ supplies the subtraction at $4^{-d}$. The grid limit is taken first.
+
+\newpage
+\heading{5}{From ambiguity to a test of label reuse}
+\sub{Bounding the infinite sum with finite calculations}
+Since $\sum_{L\ge1}L w_L=\zeta(d)$ by telescoping, the complementary numerator uses $L-h_L$. Write $Z_+=\sum_{j=1}^{512} j^{-d}+512^{1-d}/(d-1)$, an upper bound for $\zeta(d)$ by integration. Truncating both nonnegative sums gives rigorous bounds
+\[
+ \frac{\sum_{L\le24}w_Lh_L}{Z_+}\ \le\ \alpha_d\ \le\
+ 1-\frac{\sum_{L\le24}w_L(L-h_L)}{Z_+}.
+\]
+\begin{center}
+\begin{tabular*}{.9\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Products $d$ & 2 & 3 & 4 & 5 & 8\\
+\midrule
+Lower & 0.308430 & 0.154859 & 0.072765 & 0.034663 & 0.004032\\
+Upper & 0.356586 & 0.156831 & 0.072843 & 0.034667 & 0.004033\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{Rational arithmetic with six-place outward rounding. The limits describe increasingly large uniform grids. The finite fraction 0.346652 at side 2,048 is neither a proved limiting value nor a confidence interval.}
+
+\sub{Proposition 4. Exact ceiling on a deterministic label lookup}
+Suppose each of the $S$ source settings contributes one equally weighted row. A predictor sees only $P$ and must return one $q$. Every key has distinct $q$ labels, since fixing $q$ and $P$ determines every $x_i$. Each key permits one correct row at most. Choosing any observed $q$ for each key attains $U/S$. This is an in-table optimum with access to all source labels. Generalisation to unseen inputs is a separate question.
+
+\sub{Experiment. Preserve the source, then rescore each pass}
+At each key choose its most frequent label, breaking ties toward the smallest. In one branch, append a fresh copy of all source rows each round. In the other, replace each current label with the chosen label. Refit the rule and score it on the current rows and on an untouched copy of the original table. As a control, provide $\eta$ in addition to both products, so $q=a/\eta$.
+
+\begin{center}
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+$n=8$ & Current matches & Original matches & Original rate\\
+\midrule
+Starting table & 422/512 & 422/512 & 82.42\%\\
+Replay, round 4 & 2,110/2,560 & 422/512 & 82.42\%\\
+Replace, round 1 & 512/512 & 422/512 & 82.42\%\\
+Replace, round 4 & 512/512 & 422/512 & 82.42\%\\
+Known $\eta$ control & 512/512 & 512/512 & 100\%\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\panel{\textbf{Interpretation.} Rewriting targets removes disagreement from the score sheet. The original ambiguity survives. Retain source labels and report both scores before using regenerated targets for recursive fine-tuning. No network was trained in this test.}
+
+\newpage
+\heading{6}{Verification and relationship to earlier work}
+\sub{Reproduction and checks}
+Run \texttt{python verify.py}, \texttt{python labels.py} and \texttt{node crosscheck.mjs} in the linked \files{} directory with Python 3.11+ and Node.js 20+. The programs require no external packages. Failure of a table comparison stops the check.
+
+\textbf{Direct checks.} All profiles were built by enumerating settings on 56 small equal-sided grids and checked against (2). The pair counts were also computed using the ratio moment, gcd sum and totient formula. Five unequal boxes test the side lengths in (1). There were 1,800 checks of (3) against explicit product multiplicities.
+
+\textbf{Larger calculations.} Python uses divisor subtraction to count primitive directions by maximum and rebuilds each required product table. JavaScript uses a M\"obius sieve and increments a single product table. Both agreed on all 45 grids and 1,240 nonzero histogram entries. Periodic enumeration checked the first 12 of the 24 limiting blocks separately. A separate interval partition in \texttt{node intervals.mjs} checked all 24 blocks and all 25 numerical bounds.
+
+\textbf{Source labels.} Each of the 422 previous output classes [2] matched exactly, including its list of possible $Q$ values. The label test covers $n=4,8,16,32$ over rounds 0 to 4, with both reuse policies. The data are deterministic mathematical constructions.
+
+\sub{Scope and originality}
+Scaling $q$ up and every factor down leaves the products unchanged [2]. Scaling alone can miss other ambiguities [3], which is why the inverse argument on page 1 matters. Established gcd formulas [4] contain the arithmetic of (1). Counting distinct products in a multiplication table is classical [5]. Equations (2)--(4) assemble rectangular multiplicities for this shared-factor problem. The label experiment tests a specific error in evaluation. Work on learned models and recursively generated data [6] addresses a much wider problem.
+
+A search on 16 December 2026 covered structural identifiability, gcd sums, multiplicative energy, primitive vectors and multiplication-table multiplicities. It located no equivalent calculation of the full distribution and limiting ambiguous fraction for this model. Terminology varies. Priority remains open. The conclusions depend on uniform positive integer settings, exact observations and fixed nuisance terms. In the positive continuous family every triple already has infinitely many rescalings.
+
+{\small\setlength{\parskip}{2.5pt}
+\refrow{1}{S. B. Hussain (2024). \href{https://github.com/ResearchForumOnline/agentzero-the-real-q-strawberry/blob/1e786f0f21bfb8727da7e7d25d7483bbf8dc1962/research-paper-talktoai\#L169}{Agent Zero manuscript, source equation at line 169}, 19 November.}
+\refrow{2}{S. B. Hussain (2026). Can a response curve identify Q in the Quantum Key Equation? \href{https://doi.org/10.5281/zenodo.25245604}{Zenodo record}.}
+\refrow{3}{A. F. Villaverde and G. Massonis (2021). On testing structural identifiability by a simple scaling method: relying on scaling symmetries can be misleading. \doi{10.1371/journal.pcbi.1009032}.}
+\refrow{4}{J. L. Fern\'andez and P. Fern\'andez (2013). Asymptotic normality and greatest common divisors, \S3. \href{https://arxiv.org/abs/1302.2357}{arXiv:1302.2357}.}
+\refrow{5}{R. Brent, C. Pomerance, D. Purdum and J. Webster (2019). Algorithms for the multiplication table problem. \href{https://arxiv.org/abs/1908.04251}{arXiv:1908.04251}.}
+\refrow{6}{I. Shumailov et al. (2024). AI models collapse when trained on recursively generated data. \doi{10.1038/s41586-024-07566-y}.}
+}
+
+\sub{Contributions, context and status}
+{\small
+Hussain supplied the earlier research, directed the follow-up and proposed analysing data for recursive fine-tuning. OpenAI Codex proposed the mathematical extensions, developed the proofs and programs, ran the checks, searched the literature and drafted this text. The two implementations share that origin. Hussain takes responsibility for the record. Independent replication and external peer review remain open.
+
+The author acknowledges earlier discussions with researchers at the University of Nottingham about his wider work, exchanges on AI software safety and information from IonQ support about research access. These contacts imply no institutional affiliation, funding, review or endorsement of this study.\par}
+\end{document}

@@ -14,6 +14,11 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Download the GGUF · 30.13 GB](https://huggingface.co/shafire/SpectraMind-Q/resolve/main/SpectraMind-Q-UD-IQ3_S.gguf?download=true) · [Compare the models](BENCHMARKS.md#spectramind-q) · [Read the preprint](papers/spectramind-q-template-swap-1.0/) · [Request an evaluation](https://huggingface.co/shafire/SpectraMind-Q/discussions/new)
 
+## Mathematics and label checks · 16 December 2026
+
+- **[Zero Boundary Algebra](papers/zba-exchanged-anchors-1.0/)** · Four states can generate eight transformations. A reset that preserves its own verdict rules out eight. [Interactive example](https://talktoai.org/research/zba-exchanged-anchors/#try) · [Zenodo](https://doi.org/10.5281/zenodo.25303238)
+- **[Quantum Key Equation](papers/qke-collisions-1.0/)** · One label lookup scores 512/512 against rewritten targets and 422/512 against the originals. [Interactive example](https://talktoai.org/research/qke-collisions/#try) · [Zenodo](https://doi.org/10.5281/zenodo.25303251)
+
 ## Using the archive
 
 [Reuse rights](LICENSE.md): the author's original manuscripts are CC BY 4.0 and original reproducibility code and maintenance tools are MIT. Third-party material, separately licensed applications and existing notices keep their own terms. The [research catalog](docs/OPEN_RESEARCH.md) distinguishes papers, reference implementations and full applications.
