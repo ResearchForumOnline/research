@@ -10,10 +10,10 @@
     "manuscript": 69,
     "manuscript-companion": 55,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 238,
+    "reproducibility-artifact": 243,
     "source-ledger": 5
   },
-  "file_count": 404,
+  "file_count": 409,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1003,6 +1003,36 @@
       "nearby_notices": [
         "artifacts/research-corpus-claim-risk-1.0/LICENSE"
       ]
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/GSM8K-LICENSE",
+      "category": "reproducibility-artifact",
+      "bytes": 1062,
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/PROTOCOL.md",
+      "category": "reproducibility-artifact",
+      "bytes": 4513,
+      "sha256": "f7f750695484f85ab51d46d53c511c02a26cd19004b8d68180bbfd33b8bf6c56"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/audit.py",
+      "category": "reproducibility-artifact",
+      "bytes": 2797,
+      "sha256": "3b525e75a80274e821a96c14f398aaafa13d7c568bd98e101b0bfe213091a500"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/items.py",
+      "category": "reproducibility-artifact",
+      "bytes": 11570,
+      "sha256": "3ae4cb04783febfef8156f9e119ba40fe576538e5fd0af5e4e2dbe7cdd4a0761"
+    },
+    {
+      "path": "artifacts/spectramind-q-stock-2026-12-16/run.py",
+      "category": "reproducibility-artifact",
+      "bytes": 6995,
+      "sha256": "133b4e4a787987dc480c4df5b3a677f51cc36ae199a91964150025c367ec8dbe"
     },
     {
       "path": "artifacts/spectramind-q-template-swap-1.0/LICENSE-MIT.txt",
