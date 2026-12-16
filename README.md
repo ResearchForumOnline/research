@@ -6,6 +6,8 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 ## SpectraMind Q · flagship research model
 
+**16 December 2026 · [Six rounds of recursive fine-tuning](papers/spectramind-q-recursive-labels-1.0/).** With held-out pairs, keeping the original labels recovered 421 of 512 source rows. Replacing them with Q’s own answers recovered 416. The largest difference was in the probabilities assigned to other valid answers. [Replay the rounds](https://talktoai.org/research/spectramind-q-recursive-labels/#replay) · [Run the tests](artifacts/spectramind-q-recursive-labels-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25304887)
+
 **16 December 2026 · Stock Qwen4 comparison.** SpectraMind Q passed 32 of 64 questions and stock Qwen4 passed 18 under the exact-answer rule. On the same items, Q gained 15 passes and lost 1 relative to stock. The difference was +21.9 percentage points. An exploratory check added after seeing the replies counted clear values in calculations and equivalent fractions. It found 35 matches for Q and 32 for stock. Answer format matters here. This test used short answers on one PC.
 
 [Try the interactive demo](https://talktoai.org/spectramind-q/#comparison) · [3-page benchmark report](artifacts/spectramind-q-stock-2026-12-16/spectramind-q-stock-benchmark.pdf) · [Data and code](artifacts/spectramind-q-stock-2026-12-16/)

@@ -1,0 +1,371 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=23mm,right=23mm,top=25mm,bottom=24mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,graphicx,xcolor,tikz,hyperref,fancyhdr,tabularx}
+\definecolor{replace}{HTML}{B33822}
+\definecolor{original}{HTML}{006E64}
+\definecolor{half}{HTML}{484FA0}
+\definecolor{ink}{HTML}{142943}
+\definecolor{accent}{HTML}{354FAB}
+\definecolor{pale}{HTML}{EDF1FC}
+\definecolor{muted}{HTML}{42566C}
+\definecolor{faint}{HTML}{D8E3EF}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,
+ pdftitle={Six rounds of recursive fine-tuning with SpectraMind Q},pdfauthor={Shafaet Brady Hussain},pdfsubject={Self-training, parameter ambiguity and source label retention}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{ink}TalkToAI\quad\textcolor{accent}{RESEARCH}}
+\fancyhead[R]{\small\sffamily\color{muted}Language models\enspace /\enspace Recursive training}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Shafaet Brady Hussain\quad / \quad Working paper 1.0\quad / \quad 16 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{accent}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{faint}\leaders\hrule height 0.85pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}\renewcommand{\arraystretch}{1.19}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\heading}[2]{\noindent{\sffamily\large\bfseries\textcolor{accent}{#1}\hspace{0.7em}\textcolor{ink}{#2}}\par\nobreak}
+\newcommand{\sub}[1]{\par\smallskip{\color{accent}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\panel}[1]{\par\smallskip{\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-18pt}{\color{ink}\sffamily #1}}}\par\smallskip}
+\newcommand{\note}[1]{{\small\color{muted}#1\par}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi.org/#1}}
+\newcommand{\source}[2]{\href{https://github.com/ResearchForumOnline/research/blob/45a49fa06a347e96ca04359d8f6e7f8618a40db1/#1}{#2}}
+\newcommand{\files}{\href{https://github.com/ResearchForumOnline/research/tree/main/artifacts/spectramind-q-recursive-labels-1.0}{Code and data}}
+\newcommand{\pageurl}{\href{https://talktoai.org/research/spectramind-q-recursive-labels/}{Paper and citation}}
+\newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\refrow}[2]{\par\hangindent=2em\hangafter=1\makebox[2em][l]{\color{accent}\sffamily[#1]}#2\par}
+\raggedbottom
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\fontsize{22}{25}\selectfont Six rounds of recursive fine-tuning\\with SpectraMind Q\par}
+\smallskip
+{\sffamily\bfseries Shafaet Brady Hussain}\quad{\small Independent researcher\quad\href{https://orcid.org/0009-0003-3420-7544}{ORCID 0009-0003-3420-7544}}\par
+{\small\sffamily Working paper\enspace / \enspace 16 December 2026\enspace / \enspace \href{https://doi.org/10.5281/zenodo.25304887}{10.5281/zenodo.25304887}\enspace / \enspace \files\enspace / \enspace \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}\par
+\smallskip
+
+\sub{Abstract}
+A language model can learn to repeat its previous answer while becoming less faithful to the distribution of answers that produced the data. We test this on SpectraMind Q by fine-tuning the eight output rows for digits 1 to 8. The task has 512 labelled settings but only 422 distinct inputs. After a common supervised start we compare six rounds of original labels, an equal mixture and complete replacement by the model's previous choices. Every checkpoint is scored against the original labels. With entire input pairs held out, replacement gets 416 of 512 rows right and original-only training gets 421. The larger difference is in mean negative log probability, 0.778 versus 0.392 nats. In a separate fit on all rows, replacement reaches perfect agreement with its preceding predictions by round two. Its original score remains 422 of 512. Most of the excess log loss reflects concentrating probability on one valid answer. A fixed-teacher control also scores 416 with loss 0.748, so repeated label regeneration alone cannot explain the contrast.
+
+\heading{1}{The same answer can conceal a different prediction}
+Suppose two observed products are both 6. A system has to recover a common factor $Q$ when $Q$ and the two other factors are integers from 1 to 8. Four triples fit equally often in the source table. The model cannot tell which row supplied a particular copy of this input.
+
+\begin{center}
+\begin{tabular*}{.97\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Probability assigned to each valid $Q$ & $1$ & $2$ & $3$ & $6$\\
+\midrule
+Source row frequency & 25.00\% & 25.00\% & 25.00\% & 25.00\%\\
+Shared supervised start & 8.19\% & 4.29\% & 17.89\% & 69.35\%\\
+Original labels, round 6 & 4.70\% & 4.63\% & 18.45\% & 72.14\%\\
+Equal mixture, round 6 & 1.77\% & 2.00\% & 12.41\% & 83.78\%\\
+Replacement, round 6 & 0.02\% & 0.01\% & 0.03\% & 99.94\%\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{Table 1. This pair was withheld from the corresponding fit. Probabilities are conditional on eight digit choices. Four other digits receive the remaining mass. Displayed values are rounded.}
+
+\panel{\textbf{All three runs choose 6.} All three recover one of the four original rows. Only the probabilities reveal how much support the model still gives the other three explanations.}
+
+The example comes from a previously published inverse problem [1,2]. Its known ambiguity makes it possible to separate three questions. Did the model copy its previous choice? Did it recover the original row? Did it preserve uncertainty when several rows could have produced the same input?
+
+\newpage
+\heading{2}{A finite test with an unchanged answer key}
+\sub{Source data and the attainable score}
+In the normalized Quantum Key Equation, the response depends on the products $a=Q\eta$ and $b=Q\theta$. Earlier work [1] establishes that an exact response near zero determines both products. We give them to the model directly. This bypasses numerical curve fitting. We take all triples $(Q,\eta,\theta)\in\{1,\ldots,8\}^3$ with equal weight and use $(a,b)$ as the input. The set of valid answers is
+\[
+ S_{a,b}=\{q\in\{1,\ldots,8\}:q\mid a,\ q\mid b,\ a/q\le8,\ b/q\le8\}.
+\]
+For any given $q$ in this set the other factors are uniquely determined. A deterministic prediction can therefore recover at most one row per input. The source has 350 singleton keys, 58 doubletons, 10 triples and four keys with four labels. These counts give 422 unique inputs and 512 source rows. The ceiling for exact row recovery is $422/512=82.42\%$. Returning any member of $S_{a,b}$ is sufficient to reach this ceiling at that key. All 422 label lists matched the earlier table [1].
+
+\sub{One prompt and two evaluation designs}
+Each pair appears in one user message. The braces denote decimal substitutions. The same SpectraMind Q chat template is applied throughout with thinking disabled.
+\begin{quote}
+\small\ttfamily\raggedright
+Q, eta and theta are integers from 1 to 8. Q times eta and Q times theta are given. Predict Q. If several values fit, choose one. Reply with a single digit.\\
+Products: \{a\}, \{b\}\\
+Q =
+\end{quote}
+The score uses the most likely of the eight candidate tokens at the first reply position, with the smallest digit chosen on ties. Restricting the choice defines a classification task. We also count how often the unconstrained top token matches the source digit.
+
+\textbf{Held-out evaluation.} Sort keys by the SHA-256 digest of \texttt{smq-recursion-v1|a|b}, in UTF-8, substituting the two numbers. Assign the zero-based rank modulo five. Train on four groups and predict the fifth, rotating until each source row has one prediction. No copy of an evaluation key enters its own fit. Individual factors and products can recur. The five test sets have 96, 104, 105, 101 and 106 rows.
+
+\textbf{Whole-table fit.} Train on the complete grid to measure agreement with the labels used during fitting. Evaluate each checkpoint against the original grid as well as its previous choices. Only this separate fit is used to check retention on the model's earlier training and development records.
+
+\sub{Analysis plan}
+The \source{artifacts/spectramind-q-recursive-labels-1.0/PROTOCOL.md}{public protocol} was committed during feature extraction, before the first weight update. It sets the round-six replacement versus original-only held-out difference as primary. The arithmetic ceiling was known. The loss decomposition, extra partitions, mixture and scheduling studies, fixed-teacher control and case analysis are exploratory.
+
+\newpage
+\heading{3}{Which weights changed?}
+\sub{A selective update to the language model}
+The starting point is the released SpectraMind Q UD-IQ3\_S GGUF [3], a Qwen4 35B-A3B derivative. Its final mixer produces a vector $h_i\in\mathbb R^{2048}$ immediately before the vocabulary projection. We capture this vector and the runtime logits $z_i$ for digit tokens 16 through 23. Training changes only these eight rows of the output projection. All earlier computations stay fixed.
+\[
+ \ell_i=z_i+W^\top h_i/s,\qquad
+ s^2=\frac{\sum_{i\in T}n_i\|h_i\|^2}{\sum_{i\in T}n_i},\qquad
+ p_i=\operatorname{softmax}(\ell_i).
+\]
+Here $T$ is the training key set and $n_i=|S_i|$. The $2048\times 8$ matrix $W$ starts at zero. Its 16,384 trainable parameters change next-token scores on the original model. Caching the states is valid because no updated weight contributes to a later input in this single-token task. In the retention check all preceding answer tokens are supplied by the original record.
+
+Let $y_i$ be uniform on $S_i$ and $e_i$ a one-hot vector for the preceding checkpoint's prediction at that key. For an original-label weight $\lambda$, the fixed target within a round is $t_i=\lambda y_i+(1-\lambda)e_i$. The objective and gradient are
+\[
+ L=-\frac1N\sum_{i\in T}n_i\sum_j t_{ij}\log p_{ij},\qquad
+ \nabla_W L=\frac1{Ns}\sum_{i\in T} n_i h_i(p_i-t_i)^\top,\quad N=\sum_{i\in T}n_i .
+\]
+A finite difference checks the gradient. Each input retains its source multiplicity even after replacement. A second implementation trains on 512 explicit rows. At the primary rate it reproduces all 26,624 row choices across both evaluation settings, including the fixed-teacher control.
+
+\sub{Training schedule}
+Use 40 full-batch Adam updates with original labels for round zero. Copy those weights into three arms. At the start of each subsequent round, each arm makes its own predictions. Freeze the resulting targets for 20 updates. Carry the weights forward while restarting the Adam moments at each boundary. The three values of $\lambda$ are 1, $1/2$ and 0. Six rounds give 160 updates on each path including the common start.
+
+The primary learning rate is 0.01, with full repeats at 0.005 and 0.02. Adam uses $(0.9,0.999)$, bias correction, $\epsilon=10^{-8}$ and zero weight decay. NumPy uses double precision for optimization. The evaluation keys do not determine the scale, stopping point, learning rate or any training target.
+
+\panel{\textbf{What this experiment isolates.} The next choice is allowed to become the next label. Inputs, example weights, number of updates and model backbone stay fixed. The intervention does not regenerate prompts or change the hidden layers.}
+
+\newpage
+\heading{4}{Original-label results across all six rounds}
+The released model recovers 411 of 512 rows. The shared supervised start recovers 420 on held-out keys. Continuing with original labels reaches 421. Full replacement ends at 416. All three arms exceed the unadapted score at the primary learning rate.
+
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Original matches out of 512}&\multicolumn{3}{c}{Original log loss in nats}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Round & Original & Half & Replace & Original & Half & Replace\\
+\midrule
+0 & 420 & 420 & 420 & 0.441 & 0.441 & 0.441\\
+1 & 420 & 418 & 417 & 0.412 & 0.445 & 0.484\\
+2 & 421 & 419 & 417 & 0.398 & 0.440 & 0.545\\
+3 & 421 & 420 & 418 & 0.394 & 0.433 & 0.600\\
+4 & 421 & 420 & 416 & 0.391 & 0.432 & 0.659\\
+5 & 421 & 420 & 416 & 0.393 & 0.431 & 0.718\\
+6 & 421 & 420 & 416 & 0.392 & 0.435 & 0.778\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{Table 2. Out-of-fold predictions, primary learning rate. Half gives equal weight to original labels and previous choices. Lower log loss means more probability on the original answers.}
+
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\footnotesize]
+\draw[faint] (0,0.0)--(11.4,0.0);\node[anchor=east,muted] at (-0.08,0.0) {0.3};
+\draw[faint] (0,0.62)--(11.4,0.62);\node[anchor=east,muted] at (-0.08,0.62) {0.4};
+\draw[faint] (0,1.24)--(11.4,1.24);\node[anchor=east,muted] at (-0.08,1.24) {0.5};
+\draw[faint] (0,1.8599999999999999)--(11.4,1.8599999999999999);\node[anchor=east,muted] at (-0.08,1.8599999999999999) {0.6};
+\draw[faint] (0,2.48)--(11.4,2.48);\node[anchor=east,muted] at (-0.08,2.48) {0.7};
+\draw[faint] (0,3.1)--(11.4,3.1);\node[anchor=east,muted] at (-0.08,3.1) {0.8};
+\node[muted] at (0.0,-0.33) {0};
+\node[muted] at (1.9,-0.33) {1};
+\node[muted] at (3.8,-0.33) {2};
+\node[muted] at (5.699999999999999,-0.33) {3};
+\node[muted] at (7.6,-0.33) {4};
+\node[muted] at (9.5,-0.33) {5};
+\node[muted] at (11.399999999999999,-0.33) {6};
+\node[muted] at (5.7,-.77) {Round};\node[anchor=west,muted]at(0,3.5){Mean negative log probability of the source label};
+\draw[original,line width=1.25pt](0.00,0.87277) -- (1.90,0.69465) -- (3.80,0.60846) -- (5.70,0.58305) -- (7.60,0.56476) -- (9.50,0.57835) -- (11.40,0.57189);
+\fill[original](-0.0660,0.80677) rectangle ++(.132,.132);
+\fill[original](1.8340,0.62865) rectangle ++(.132,.132);
+\fill[original](3.7340,0.54246) rectangle ++(.132,.132);
+\fill[original](5.6340,0.51705) rectangle ++(.132,.132);
+\fill[original](7.5340,0.49876) rectangle ++(.132,.132);
+\fill[original](9.4340,0.51235) rectangle ++(.132,.132);
+\fill[original](11.3340,0.50589) rectangle ++(.132,.132);
+\node[original,anchor=west] at (11.52,0.53189) {\textbf{Original}};
+\draw[half,line width=1.25pt](0.00,0.87277) -- (1.90,0.89653) -- (3.80,0.86860) -- (5.70,0.82543) -- (7.60,0.81826) -- (9.50,0.81359) -- (11.40,0.83874);
+\draw[fill=white,half,line width=1.2pt](0.00,0.87277)circle(2pt);
+\draw[fill=white,half,line width=1.2pt](1.90,0.89653)circle(2pt);
+\draw[fill=white,half,line width=1.2pt](3.80,0.86860)circle(2pt);
+\draw[fill=white,half,line width=1.2pt](5.70,0.82543)circle(2pt);
+\draw[fill=white,half,line width=1.2pt](7.60,0.81826)circle(2pt);
+\draw[fill=white,half,line width=1.2pt](9.50,0.81359)circle(2pt);
+\draw[fill=white,half,line width=1.2pt](11.40,0.83874)circle(2pt);
+\node[half,anchor=west] at (11.52,0.89874) {\textbf{Half}};
+\draw[replace,line width=1.25pt](0.00,0.87277) -- (1.90,1.14385) -- (3.80,1.51787) -- (5.70,1.86270) -- (7.60,2.22645) -- (9.50,2.59469) -- (11.40,2.96071);
+\fill[replace](0.00,0.87277) circle(2pt);
+\fill[replace](1.90,1.14385) circle(2pt);
+\fill[replace](3.80,1.51787) circle(2pt);
+\fill[replace](5.70,1.86270) circle(2pt);
+\fill[replace](7.60,2.22645) circle(2pt);
+\fill[replace](9.50,2.59469) circle(2pt);
+\fill[replace](11.40,2.96071) circle(2pt);
+\node[replace,anchor=west] at (11.52,2.96071) {\textbf{Replace}};\end{tikzpicture}\end{center}
+\note{Figure 1. The curves start at the same supervised checkpoint. Under replacement, the geometric mean of the probabilities assigned to the original labels falls at every round.}
+
+\sub{Where the five lost matches came from}
+The primary difference is $-5/512$, or $-0.98$ percentage points. Replacement gains 21 original rows and loses 26 relative to original-only training. Both are correct on 395 rows and both miss 70. On 21 ambiguous keys the models choose different valid answers, swapping one correct row for another. The five remaining differences are singleton keys. The exact products are $(6,16)$, $(14,7)$, $(14,8)$, $(20,40)$ and $(35,7)$. Each fold loses one net match. Removing the eight-choice restriction gives the same round-six match counts at the primary rate.
+
+\sub{The training score answers another question}
+In the whole-table replacement fit, agreement with the previous checkpoint is 504/512 at round one and 512/512 from round two through six. The original-row score stays at 422/512 throughout. Meanwhile its original log loss rises from 0.378 at the supervised start to 0.889 at round six. Original-only training ends at the same 422 matches with log loss 0.283.
+
+\newpage
+\heading{5}{Where did the extra log loss come from?}
+\sub{An exploratory decomposition}
+For key $i$ let $m_i=\sum_{q\in S_i}p_i(q)$ be the probability given to all valid answers. Let $r_i(q)=p_i(q)/m_i$ on $S_i$ be the distribution after conditioning on validity. The source distribution $y_i$ is uniform over the $n_i$ valid digits. Substituting $p_i(q)=m_i r_i(q)$ gives
+\[
+ \underbrace{-\sum_{q\in S_i}y_i(q)\log p_i(q)}_{\text{original log loss}}
+ =\underbrace{\log n_i}_{\text{source ambiguity}}
+ +\underbrace{(-\log m_i)}_{\text{cost of invalid mass}}
+ +\underbrace{\sum_{q\in S_i}y_i(q)\log\frac{y_i(q)}{r_i(q)}}_{\text{cost of skew among valid labels}}.
+\]
+The last term is a Kullback--Leibler divergence. It vanishes for a singleton or for a uniform conditional distribution on valid labels. This standard cross-entropy identity separates changes in the model from ambiguity inherent in the grid. Average using weights $n_i/512$. The first term is fixed at 0.264735 nats for every run.
+
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Held-out results & Source ambiguity & Invalid mass cost & Skew cost & Total\\
+\midrule
+Supervised start & 0.2647 & 0.0929 & 0.0832 & 0.4408\\
+Original, round 6 & 0.2647 & 0.0353 & 0.0922 & 0.3922\\
+Half, round 6 & 0.2647 & 0.0310 & 0.1395 & 0.4353\\
+Replace, round 6 & 0.2647 & 0.0426 & 0.4702 & 0.7775\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{Table 3. Source-weighted loss in nats at the primary step size. Components are rounded individually. The code verifies the identity before rounding.}
+
+\panel{\textbf{98.1\% of the extra held-out log loss} at round six comes from skew among valid labels. This is the difference $0.470174-0.092175$ divided by the total difference $0.777534-0.392240$. The percentage describes the loss gap on this grid.}
+
+\sub{A model can put more weight on valid answers and still do worse}
+From the supervised start through six replacement rounds, mean probability on the set of valid answers rises from 91.85\% to 97.17\%. Over the same interval, original log loss on the 350 singleton rows falls from 0.112 to 0.051. On the 162 rows with ambiguous inputs it rises from 1.151 to 2.347. Both changes are monotone across the six rounds.
+
+For a task that accepts any valid divisor, assigning most mass to one valid answer may be useful. For an inverse problem where the aim is to preserve possible explanations, the distribution over them matters. The source frequencies in this paper follow from sampling triples uniformly. A different prior would change those frequencies and the interpretation of the skew cost.
+
+\sub{Does regenerating labels explain the difference?}
+A further control freezes the supervised checkpoint's choices for all six rounds. We keep the folds, training steps and optimizer restarts unchanged. The first round matches replacement exactly. At round six both approaches recover 416 held-out rows, although seven keys have different choices. Fixed labels give loss 0.748, compared with 0.778 for regenerated labels and 0.392 for original-only training. Most of the observed loss gap therefore appears even with a single round of hard labelling. The main contrast alone cannot attribute the effect to recursion.
+
+\newpage
+\heading{6}{Sensitivity and retention on earlier examples}
+\sub{Planned learning-rate checks}
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Original matches out of 512}&\multicolumn{3}{c}{Original log loss in nats}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Step size & Original & Half & Replace & Original & Half & Replace\\
+\midrule
+0.005 & 421 & 420 & 414 & 0.391 & 0.426 & 0.632\\
+0.010 & 421 & 420 & 416 & 0.392 & 0.435 & 0.778\\
+0.020 & 421 & 420 & 414 & 0.398 & 0.433 & 0.787\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{Table 4. Held-out round-six results for all pre-specified step sizes. The original-only arm has lower source loss and more exact matches at every setting.}
+
+\sub{Extra partitions and mixtures}
+Ten further deterministic five-fold partitions of the same keys each give replacement two to seven fewer matches at the primary step size. In each, replacement also has higher log loss. These runs probe dependence on the split and share the same data. They do not constitute ten new samples.
+
+A separate sweep varies the original-label weight from zero to one in tenths at the primary step size on the initial split. Log loss falls at every step. Original labels at weight 0.1 reduce it from 0.778 to 0.556. Weights from 0.6 through 1.0 all attain 421 matches even as loss falls from 0.424 to 0.392. This comparison was added after the main test. It supplies no general mixing threshold.
+
+\sub{What happened on the model's private source records?}
+The original 370 training and 28 development records are identified by their SHA-256 hashes in the release log [3]. For each whole-table checkpoint we supply the original answer prefix and score the next token across the entire vocabulary. We include the assistant end marker and omit the trailing newline. The table reports token-weighted counts and mean log loss. The archive gives all rounds in aggregate. No private prompts, replies or states are distributed.
+
+\begin{center}\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Original training records}&\multicolumn{2}{c}{Development records}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Checkpoint & Top-1 tokens & Log loss & Top-1 tokens & Log loss\\
+\midrule
+Released & 4,860/7,037 & 1.269 & 262/353 & 0.906\\
+Supervised start & 4,872/7,037 & 1.271 & 263/353 & 0.910\\
+Original, round 6 & 4,839/7,037 & 1.280 & 261/353 & 0.936\\
+Half, round 6 & 4,847/7,037 & 1.278 & 263/353 & 0.929\\
+Replace, round 6 & 4,842/7,037 & 1.286 & 261/353 & 0.939\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{Table 5. Correct next tokens and mean log loss in nats on the earlier data.}
+
+The final arms span eight correct training tokens and two correct development tokens. All three have higher log loss on both splits than the release. Half-original gives the lowest final loss on these earlier records, while original-only gives the lowest loss on the grid. The splits have different purposes. These comparisons measure retention under supplied prefixes and cannot establish a change in general chat ability.
+
+
+
+\newpage
+
+\heading{7}{Does it matter when the original labels return?}
+We ran an exploratory test of every way to interleave three rounds on original labels (\textcolor{original}{\textbf{O}}) and three on the latest model choices (\textcolor{replace}{\textbf{R}}). Each of the $\binom63=20$ schedules has the same supervised start, 60 further updates on original labels and 60 on model choices. All use the primary folds and step size. Each R round takes the predictions of the immediately preceding checkpoint.
+
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\footnotesize]
+\draw[faint] (0,0.0)--(11.1,0.0);\node[anchor=east,muted] at (-0.05,0.0) {0.35};
+\draw[faint] (0,0.5)--(11.1,0.5);\node[anchor=east,muted] at (-0.05,0.5) {0.40};
+\draw[faint] (0,1.0)--(11.1,1.0);\node[anchor=east,muted] at (-0.05,1.0) {0.45};
+\draw[faint] (0,1.5)--(11.1,1.5);\node[anchor=east,muted] at (-0.05,1.5) {0.50};
+\draw[faint] (0,2.0)--(11.1,2.0);\node[anchor=east,muted] at (-0.05,2.0) {0.55};
+\draw[faint] (0,2.5)--(11.1,2.5);\node[anchor=east,muted] at (-0.05,2.5) {0.60};
+\draw[faint] (0,3.0)--(11.1,3.0);\node[anchor=east,muted] at (-0.05,3.0) {0.65};
+\node[muted] at (0.0,-0.30) {0};
+\node[muted] at (1.85,-0.30) {1};
+\node[muted] at (3.7,-0.30) {2};
+\node[muted] at (5.550000000000001,-0.30) {3};
+\node[muted] at (7.4,-0.30) {4};
+\node[muted] at (9.25,-0.30) {5};
+\node[muted] at (11.100000000000001,-0.30) {6};
+\draw[dashed,muted] (5.55,0) -- (5.55,3.08);\node[anchor=west,muted] at (5.60,2.84){Change labels};
+\node[anchor=west,muted]at(0,3.36){Held-out source log loss in nats};\node[muted] at (5.55,-.68){Round};
+\draw[replace,line width=1.15pt](0.0,0.90769) -- (1.85,0.62041) -- (3.7,0.48138) -- (5.550000000000001,0.44041) -- (7.4,0.89552) -- (9.25,1.70877) -- (11.100000000000001,2.28212);
+\fill[replace](0.0,0.90769) circle(2pt);
+\fill[replace](1.85,0.62041) circle(2pt);
+\fill[replace](3.7,0.48138) circle(2pt);
+\fill[replace](5.550000000000001,0.44041) circle(2pt);
+\fill[replace](7.4,0.89552) circle(2pt);
+\fill[replace](9.25,1.70877) circle(2pt);
+\fill[replace](11.100000000000001,2.28212) circle(2pt);
+\node[anchor=west,replace] at (11.19,2.2821179000000003) {\textbf{OOORRR \ 0.578}};
+\draw[original,line width=1.15pt](0.0,0.90769) -- (1.85,1.34492) -- (3.7,1.94817) -- (5.550000000000001,2.50435) -- (7.4,1.37268) -- (9.25,0.81703) -- (11.100000000000001,0.50008);
+\draw[original,fill=white,line width=1pt](-0.064,0.84369) rectangle ++(.128,.128);
+\draw[original,fill=white,line width=1pt](1.786,1.28092) rectangle ++(.128,.128);
+\draw[original,fill=white,line width=1pt](3.636,1.88417) rectangle ++(.128,.128);
+\draw[original,fill=white,line width=1pt](5.486000000000001,2.44035) rectangle ++(.128,.128);
+\draw[original,fill=white,line width=1pt](7.336,1.30868) rectangle ++(.128,.128);
+\draw[original,fill=white,line width=1pt](9.186,0.75303) rectangle ++(.128,.128);
+\draw[original,fill=white,line width=1pt](11.036000000000001,0.43608) rectangle ++(.128,.128);
+\node[anchor=west,original] at (11.19,0.5000785500000005) {\textbf{RRROOO \ 0.400}};
+\end{tikzpicture}\end{center}
+\note{Figure 2. Two orders with one switch. RRROOO reaches 0.600 nats at round three and ends at 0.400. OOORRR reaches 0.394 at round three and ends at 0.578. Both use identical counts of each training action.}
+
+\sub{Every balanced schedule, in execution order from left to right}
+\begin{center}\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrr@{\hspace{1.2cm}}lrr@{}}
+\toprule
+Order & Matches & Log loss & Order & Matches & Log loss\\
+\midrule
+\texttt{\bfseries \textcolor{original}{O}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{replace}{R}} & 415 & 0.578 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}} & 415 & 0.518\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}} & 416 & 0.522 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}} & 420 & 0.450\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}} & 417 & 0.501 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}} & 420 & 0.433\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}} & 418 & 0.469 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}} & 420 & 0.441\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}} & 417 & 0.527 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}} & 420 & 0.418\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}} & 420 & 0.465 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}} & 421 & 0.410\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}} & 419 & 0.435 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}} & 419 & 0.450\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}} & 420 & 0.452 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}} & 421 & 0.414\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}} & 419 & 0.424 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}} & 421 & 0.406\\
+\texttt{\bfseries \textcolor{original}{O}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}} & 420 & 0.416 & \texttt{\bfseries \textcolor{replace}{R}\textcolor{replace}{R}\textcolor{replace}{R}\textcolor{original}{O}\textcolor{original}{O}\textcolor{original}{O}} & 421 & 0.400\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\note{Table 6. Held-out matches out of 512 and mean source log loss in nats at round six. The two columns group schedules by their first action. A second implementation checked every schedule at all six rounds.}
+
+\panel{\textbf{Finishing on original labels partly restored the distribution.} Three replacement rounds followed by three original rounds recovered 421 rows, matching original-only training on this count. Its log loss was still higher, 0.400 versus 0.392. Reversing the order recovered 415.}
+
+Across the ten schedules ending on originals, mean log loss was 0.422. Across the ten ending on replacements it was 0.490. These are descriptive averages over the complete set of orders. The final action also constrains the earlier actions, so this contrast does not isolate a causal effect of the last round. No schedule was selected for deployment.
+
+\newpage
+\heading{8}{Verification, interpretation and reproducibility}
+\sub{Checking that the updates belong to SpectraMind Q}
+The release file has SHA-256 prefix \texttt{714ef140c7618cd8}. The runtime is llama.cpp b12969 [8] with 12 GPU layers on a GeForce RTX 3050. Applying the dequantized Q6\_K digit rows to the captured states reproduces the 3,376 public logits to within $10^{-5}$. Fitting uses the original runtime logits. For the longer private batches the maximum difference from the float reference was 0.2142 on training and 0.1005 on development. Both correlations exceeded 0.999. The trained increment acts on the captured state and is added to the runtime values.
+
+We loaded the 19 whole-table updates as temporary rank-eight adapters. With the release as baseline that gives 20 states on four inputs, $(1,1)$, $(6,6)$, $(6,12)$ and $(64,64)$. With the extraction kernel (\texttt{KHR\_coopmat}), native and cached top choices agree on 80/80 trials. The largest logit gap is 0.0000012.
+
+A first replay with the default GPU kernel (\texttt{NV\_coopmat2}) agreed on 76/80. Its base scores already differed before any update. All four switches were between valid answers for $(6,6)$ or $(6,12)$. We report both runs. The full grid results use the archived extraction. This four-input check cannot establish portability of the five-row difference.
+
+\sub{Context and limits}
+Confirmation bias in pseudo-labelling is well known [4]. Work on recursive generation compares replacement with accumulation of original and generated samples [5,6]. Here the inputs and row weights stay fixed. Only the label distribution changes. Work on self-distillation also studies when useful signal is lost [7]. The contribution here is a controlled measurement on an exactly enumerable inverse problem, with the original answer distribution available throughout.
+
+The results cover one model, prompt and grid. They cannot establish general model collapse. Individual factors can recur across folds. A broader test would vary the model, prompt, prior over triples and task, and evaluate complete generated answers.
+
+\sub{Materials and contributions}
+The \href{https://github.com/ResearchForumOnline/research/tree/main/artifacts/spectramind-q-recursive-labels-1.0}{replication files} include the frozen plan, extraction and training scripts, per-key predictions, loss tables and checks. The Zenodo archive includes the public input matrix for replay without the 30.13 GB model. Private retention scores can be audited independently only with access to the original records. An \href{https://talktoai.org/research/spectramind-q-recursive-labels/}{interactive replay} accompanies the paper.
+
+{\small Shafaet Brady Hussain developed SpectraMind Q from the Qwen model family, originated the QKE research and directed this experiment, including the requirement to test the original data at every round. OpenAI Codex designed the comparison, implemented the training and checks, ran the experiments, analysed the results, searched the literature and drafted the paper. The checks share this origin. External replication and peer review remain open.\par}
+{\raggedright\footnotesize\setlength{\parskip}{2pt}
+\refrow{1}{S. B. Hussain (2026). Can a response curve identify Q in the Quantum Key Equation? \doi{10.5281/zenodo.25245604}.}
+\refrow{2}{S. B. Hussain (2026). Counting collisions and ambiguous parameters in the Quantum Key Equation. \doi{10.5281/zenodo.25303251}.}
+\refrow{3}{S. B. Hussain (2026). \href{https://huggingface.co/shafire/SpectraMind-Q}{SpectraMind Q model} and \href{https://huggingface.co/shafire/SpectraMind-Q/blob/30d891b7a18231cdbafa411f4aecade7e83f4caa/training-result.json}{training record}. Earlier evaluation, \doi{10.5281/zenodo.25257241}.}
+\refrow{4}{E. Arazo et al. (2019). \href{https://arxiv.org/abs/1908.02983}{Pseudo-labeling and confirmation bias in deep semi-supervised learning}.}
+\refrow{5}{I. Shumailov et al. (2024). AI models collapse when trained on recursively generated data. \doi{10.1038/s41586-024-07566-y}.}
+\refrow{6}{M. Gerstgrasser et al. (2024). \href{https://arxiv.org/abs/2404.01413}{Is model collapse inevitable? Breaking the curse of recursion by accumulating real and synthetic data}. COLM.}
+\refrow{7}{M. Wu, A. Y. Yang and Q. Sun (2026). \href{https://proceedings.mlr.press/v306/wu26bs.html}{Why self-distillation helps and hurts: denoising vs. signal forgetting}. ICML.}
+\refrow{8}{G. Gerganov and contributors. \href{https://github.com/ggml-org/llama.cpp/blob/74e7f4465/src/models/qwen4exp.cpp}{llama.cpp, Qwen4Exp graph, revision 74e7f4465}.}
+}
+\end{document}
