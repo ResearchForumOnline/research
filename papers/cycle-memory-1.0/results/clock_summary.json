@@ -1,0 +1,35 @@
+{
+  "count": 7140,
+  "cyclic_mean": 4.757983193277311,
+  "improved": 3516,
+  "improved_weights": 5336,
+  "mesh": 60,
+  "parity": 2509,
+  "peak": 2.7755575615628914e-16,
+  "periods": [
+    null,
+    4,
+    5,
+    6,
+    7,
+    4,
+    7,
+    5,
+    7,
+    4,
+    7,
+    6,
+    5,
+    4,
+    7
+  ],
+  "prime": 132,
+  "rank": {
+    "3": 1804,
+    "4": 5336
+  },
+  "rank_mean": 3.7473389355742297,
+  "unweighted_beats_mesh": 50,
+  "weighted_beats_mesh": 54,
+  "worst": 13
+}

@@ -1,0 +1,180 @@
+\input{style}
+\def\seriesname{Quantum control}\def\shortname{Barrier switching}
+\hypersetup{pdftitle={A binary switch for three-site quantum transfer}}
+\begin{document}
+\pdfbookmark[1]{Abstract and decision}{abstract}
+\titleblock{A binary switch for three-site\\quantum transfer}{An exact pulse sequence, a four-byte controller and two-qubit tests}
+\quoteSBH
+
+\minor{Abstract}
+A middle site connects two endpoints. Its energy is stuck at one of two values, $+J$ or $-J$, while both hopping strengths equal $J$. Can timing the sign changes recover an undistorted signal? For a fixed sign the arrival probability never exceeds $3/4$. Four equal intervals with signs $+,-,+,-$ give a perfect transfer in the ideal model at $JT=2.261499$. Rounding each interval to 36 binary clock ticks of length $1/(64J)$ gives probability $0.999884$. We give an exact family for other barrier strengths, a speed bound and a schedule selector that charges for switches.
+
+The implementation tests the entire unitary. In a historical noise simulation of eight device layouts, the four-pulse circuit averages $82.67\%$ arrival against $62.59\%$ for a fixed barrier at the same duration. Direct compilation of the desired unitary reaches $91.60\%$. All counts are simulations. The test concerns a routing component, with no evidence of a general computing speedup.
+
+\minor{Which design to use}
+\begin{tabular}{@{}p{.365\linewidth}p{.58\linewidth}@{}}
+\toprule
+Constraint & Decision supported by this study\\\midrule
+Binary on-site control only & Try the four intervals on p.~2. Include measured switch delays in the comparison.\\
+Middle energy can be set to zero & Open the path. Its ideal transfer is faster and requires no switching.\\
+Programmable circuit, output only & Use the one-entangling-gate equivalent on p.~4.\\
+Studying the intermediate state & Keep all four blocks and sample their prefixes.\\\bottomrule
+\end{tabular}
+\smallskip
+\result{\textbf{First test.} Run \texttt{python code/wall.py} in the replication folder. The expected destination is the bit string \texttt{01}. The measured register order matters.}
+\ai
+
+\pg{01\quad MODEL AND DERIVATION}{When two fixed barriers both fail}
+Take $\hbar=1$. Use dimensionless time $t=Jt_{\rm physical}$ and basis $L,M,R$. The controllable middle energy in units of $J$ is $s h$, $s\in\{-1,1\}$. Both links remain open. This is a model of time-dependent detuning. No literal change of spatial geometry is assumed.
+\[
+ H_s=\begin{pmatrix}0&1&0\\1&sh&1\\0&1&0\end{pmatrix},\quad
+ B=(L+R)/\sqrt2,\quad D=(L-R)/\sqrt2 .
+\]
+Zero Boundary Algebra (ZBA) separates a return to a boundary from the evidence of a crossing [1]. Here the mirror exchanges the endpoints. The even sector $(B,M)$ evolves, and the odd sector $D$ is fixed. A successful return needs zero middle amplitude \emph{and} a relative minus sign. An ordinary reset of the middle population would lose that distinction. Store the control word classically, without observing the path during transfer.
+
+\minor{Fixed sign at $h=1$}
+For $s=1$ the even block has eigenvalues $2,-1$. Its bright return is $A=(2e^{it}+e^{-2it})/3$. Reversing $s$ conjugates this amplitude. Arrival has amplitude $(A-1)/2$. With $c=\cos t$,
+\[
+ P_R(t)=\frac{(1-c)^2(4c+5)}{9}.
+\]
+Differentiation gives stationary points at $1$ and $-1/2$. Checking both endpoints gives the maximum $3/4$ at $c=-1/2$. This is a ceiling over \emph{all} times for either sign.
+
+\minor{One binary control word}
+Set $\Omega=\sqrt{2+h^2/4}$. In the even subspace with Pauli matrices $X,Z$ the step is
+\[
+ U_s(t)=e^{-isht/2}\left[\cos(\Omega t)I-i\frac{\sin(\Omega t)}{\Omega}
+ \left(\sqrt2 X-\frac{sh}{2}Z\right)\right].
+\]
+A pair $V=U_-U_+$ has determinant one. Multiplication gives
+$\tr(V)/2=1-(4/\Omega^2)\sin^2(\Omega t)$. For $h=1$, choose
+\[
+ \tau=\tfrac23\arcsin(3/4)=0.5653747193\ldots .
+\]
+Now $\tr V=0$. Cayley--Hamilton gives $V^2=-I$. Consequently $L\mapsto-R$, $R\mapsto-L$, $M\mapsto-M$ exactly. A vacuum reference remains unchanged. \proofend
+
+\medskip
+\includegraphics[width=\linewidth]{arrival.pdf}
+\figcap{Site populations from the exact three-site model. The horizontal axis is $Jt_{\rm physical}$, with vertical guides at the switch times. The middle site carries amplitude despite being empty at the end.}
+
+\pg{02\quad TIMING AND CONTROL COST}{How fast can the barrier move a state?}
+\lbl{Speed limit within this model.} Let $a(t),b(t)$ be the amplitudes of $B,M$ starting at $B$. Even for arbitrary real middle detuning, $i\dot a=\sqrt2 b$. For $x=\Re a$,
+\[
+ |\dot x|\le\sqrt2\sqrt{1-|a|^2}\le\sqrt2\sqrt{1-x^2}.
+\]
+Perfect transfer requires $x$ to move from $1$ to $-1$. Integrating on the interior and taking endpoint limits forces $T\ge\pi/\sqrt2=2.221441\ldots$. Zero detuning attains it. The four intervals take $1.803\%$ longer. Adding a direct endpoint coupling or changing either link leaves this proof's model.
+
+\minor{Paying for a change of sign}
+For $m$ identical pairs choose the principal solution
+\[
+ \tau_m=\Omega^{-1}\arcsin\left(\frac{\Omega}{\sqrt2}\sin\frac{\pi}{2m}\right),
+ \qquad T_m=2m\tau_m.
+\]
+Only use pairs for which the argument is at most one. The trace identity gives eigenvalues $e^{\pm i\pi/m}$, hence $V^m=-I$. For $h>0$, $T_m$ decreases to the speed limit. Indeed $f(x)=\arcsin(k\sin x)$ with $k=\Omega/\sqrt2>1$ satisfies
+$f''(x)=k(k^2-1)\sin x/(1-k^2\sin^2 x)^{3/2}>0$ inside the allowed interval. Thus $f(x)/x$ increases with $x$. Taking $x=\pi/(2m)$ proves the claim.
+
+If the entire dynamics freezes for $\ell$ at each switch, charge $T_m+(2m-1)\ell$. This is an explicit scheduling assumption. A finite ramp during which the system keeps evolving needs its own propagator.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Pairs, $h=1$ & 2 & 3 & 4 & 5 & 8 & 16\\\midrule
+Switches &3&5&7&9&15&31\\
+Active time &2.2615&2.2360&2.2291&2.2262&2.2233&2.2219\\
+\bottomrule
+\end{tabular}\end{center}
+\result{At delay $0.01$, three pairs minimize elapsed time among the first 32 choices. At $0.03$, two pairs win. The selector checked 1,281 feasible schedules. It searches the equal-pair family only.}
+\texttt{python code/plan.py --ratio 1 --delay 0.01 --max-pairs 32}
+
+\pg{03\quad DIGITAL IMPLEMENTATION}{Four bytes and two qubits}
+\minor{An unambiguous controller}
+The high bit sets the sign, with one positive. The low seven bits give the unsigned duration in ticks of $1/(64J)$. Read from left to right. These bytes specify a control protocol for the supplied decoder. They are not proprietary processor instructions.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Block &1&2&3&4\\\midrule
+Control & $+$ & $-$ &$+$ &$-$\\
+Bits &\texttt{10100100}&\texttt{00100100}&\texttt{10100100}&\texttt{00100100}\\
+Hexadecimal &\texttt{A4}&\texttt{24}&\texttt{A4}&\texttt{24}\\
+Duration &36/64&36/64&36/64&36/64\\\bottomrule
+\end{tabular}\end{center}
+The binary file \texttt{circuits/control.bin} decodes to $T=2.25$, $P_R=0.99988418$. Its known-phase mean qubit fidelity is $0.99996139$. For an input $\alpha\ket{\rm vac}+\beta\ket L$, let $a=-U_{RL}$ after phase correction. Tracing out the other sites gives an amplitude-damping channel with coherence factor $a$ (up to conjugation). Averaging over uniform $|\beta|^2$ on $[0,1]$ gives $1/2+\Re(a)/3+|a|^2/6$. Population alone cannot certify this fidelity.
+
+\minor{A two-qubit circuit that keeps the trajectory}
+Use $q_1q_0=00,10,01,11$ for $L,M,R,$ spare. A Hadamard on $q_0$ conditional on $q_1=0$ puts $B,D$ at $00,01$. Act on $q_1$ conditional on $q_0=0$. At $h=1$ the nontrivial block is
+\[
+ e^{-is\tau/2}R_y(\beta_s)R_z(3\tau)R_y(-\beta_s),\qquad \cos\beta_s=-s/3 .
+\]
+With $\beta_s\in[0,\pi]$, the two unconditional $y$ rotations cancel on the idle branch. A controlled $z$ rotation uses two CNOTs. Keep the conditional phase and undo the basis change. An early unconditional Hadamard moved the spare level despite passing the arrival test. Comparing all four columns caught this error.
+
+\minor{A cheaper circuit when only the output matters}
+Apply $X$ on $q_0$, $S$ on $q_1$, then controlled $Y$ from $q_1$ to $q_0$. Since $iYX=Z$, the two blocks are $X,Z$. This is the required final operation up to a global minus sign, with one entangling gate. It cannot expose the intermediate populations.
+
+\pg{04\quad TWO INDEPENDENT DESCRIPTIONS}{How much timing precision is useful?}
+The first calculation diagonalizes the real three-site Hamiltonian directly. The binary search uses the two-dimensional even block and a fixed odd reference. A third description replaces each continuous interval by $n$ symmetric discrete steps. With $G=H_0$ denoting the hopping matrix at zero middle energy and $D_M=\ket M\br M$, use
+\[
+ S_s(n)=\left[e^{-iG\tau/(2n)}e^{-isD_M\tau/n}e^{-iG\tau/(2n)}\right]^n .
+\]
+Only the middle phase depends on the bit. This is a discrete quantum walk with a fixed mixer. Its local error is cubic in the step size by expansion, so at fixed duration the operator error is $O(n^{-2})$. It provides an alternative when the controller can program phases but cannot hold a static detuning during hopping.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Substeps per interval &1&2&4&8&16\\\midrule
+Arrival probability &.994664&.999708&.999982&.999999&.99999993\\
+Operator error &.10338&.02418&.00595&.00148&.000370\\\bottomrule
+\end{tabular}\end{center}
+\figcap{The operator error is the spectral norm of the complete four-block product minus the exact signed swap. Small population error can hide a larger operator discrepancy.}
+
+\minor{Exhaustive bit search at a different resolution}
+Take ticks of $1/(8J)$ and allow either sign at every tick. The search propagates all $2^k$ words at each length $1\le k\le19$, or 1,048,574 prefixes. It verifies the best word at each depth using a separate three-site eigensolve. The search cost grows exponentially.
+\begin{center}\small
+\begin{tabular}{@{}rllrr@{}}
+\toprule
+Ticks & One maximizing word & Peak $P_R$ & $\ge.99$ & $\ge.999$\\\midrule
+16 &\texttt{1010101010101010}&.951393&0&0\\
+17 &\texttt{01010101010101010}&.990465&8&0\\
+18 &\texttt{000100110011100000}&.999997&50,040&4,240\\
+19 &\texttt{0000000111110000000}&.997263&156&0\\\bottomrule
+\end{tabular}\end{center}
+\result{At 18 ticks the displayed word reaches $0.99999684$ at the same total time as the four rounded pulses. It needs more changes of sign. A longer word can have a worse best result because a tick cannot be skipped.}
+\note{The mirrored word may tie. Numerical tie selection can vary by machine. The search maximizes arrival and does not penalize switches.}
+
+\pg{05\quad EVIDENCE}{What survives imperfect control?}
+\minor{Perturb the Hamiltonian first}
+Independently choose fractional errors in the two links, the detuning gain and the common duration, and an additive middle offset in units of $J$, each from $\{-0.05,0,0.05\}$. Hold each error fixed for one sequence. The same errors apply to matched controls. Across the $3^5=243$ corners and interior grid points the switch beats the better fixed sign at the same time on all 243. Its median arrival is $0.988989$, its minimum $0.949818$, and 105 cases reach $0.99$. The worst average qubit fidelity is $0.983053$. These are deterministic tests, with no implied manufacturing distribution.
+
+For a separate stress model multiply all site off-diagonals by $e^{-\gamma\tau}$ after each interval. At $\gamma=0.1$ arrival falls to $0.92339$ from unity. At $\gamma=1$ it falls to $0.52203$. The corresponding fixed controls give $0.68507$ and $0.43806$. This discrete dephasing channel omits drift during each pulse.
+
+\minor{Then test what a gate device would have to execute}
+Qiskit 2.6.3 checks each of the three four-block OpenQASM files before and after compilation. Before compilation, the largest absolute matrix-entry discrepancy from the independent evolution is below $1.5\,10^{-15}$. In 8,192 ideal simulated shots each, the fixed, switched and rounded versions deliver 5,962, 8,192 and 8,190 destination readings.
+
+\lbl{Historical noise simulation}\quad Mean destination fraction over eight directed layouts
+\barline{Fixed barrier}{muted}{59.46}{62.59\%}
+\barline{Four intervals}{accent}{78.54}{82.67\%}
+\barline{Binary timing}{accent}{78.62}{82.76\%}
+\barline{Direct gate}{clay}{87.02}{91.60\%}
+\figcap{Four sign intervals, three changes. Each layout contributes 8,192 simulated shots per protocol, with every outcome retained. The 0.09 percentage point difference between the two switching estimates does not establish a timing gain.}
+
+Aer 0.18.4 uses the archived FakeManilaV2 calibration dated 27 May 2024 [6]. Every connected orientation improves over fixed control. The switched range is 75.78--90.10\%. Direct compilation gives 87.57--96.39\%. The four-block circuits use ten CNOTs each and the direct circuit one. This is historical gate noise, separate from both the analog perturbations and the dephasing calculation. No physical processor was run.
+
+\pg{06\quad REPLICATION AND SOURCES}{A test that could overturn the recommendation}
+\minor{From an encoded circuit to a physical link}
+An excitation-conserving realization on three qubits in the one-excitation subspace is
+\[
+ H/J=\tfrac12\sum_{j=1}^2(X_jX_{j+1}+Y_jY_{j+1})+sh(I-Z_2)/2 .
+\]
+The vacuum energy is zero. The encoded two-qubit test implements its one-excitation propagator with a spare level. A native link would need calibrated couplings, addressable middle frequency and measured switch transients. If hardware cannot change the sign, the four-pulse design is inapplicable.
+
+\lbl{Prospective test.} In a single calibration window first estimate both links and the two middle energies. Save them before running the comparison. Interleave both fixed signs, the switched word, the rounded word and zero detuning if available. Use a common duration for the fixed comparison and add a duration scan. Log the actual pulse edges. Sample six input states along $\pm X,\pm Y,\pm Z$ with a vacuum reference. Apply the stated phase correction and measure the corresponding output bases. Count leakage as failure. Test prefixes on fresh preparations. Measuring a prefix in the transfer run changes the evolution.
+
+Use paired calibration blocks as the replication unit. Report differences in delivery, six-state fidelity and elapsed time, including calibration overhead. If either the phase-corrected fidelity gain over fixed control or the time budget fails on the target device, reject that deployment. The direct control is the relevant competitor for an unrestricted gate machine.
+
+\minor{Sources and replay}
+{\small
+\refline{1}{S. B. Hussain. \source{papers/ZBA_368_Boundary_Completion_and_Cycle_Memory.pdf}{Boundary Completion and Cycle Memory in Zero Boundary Algebra} and \source{artifacts/offline-circuit-protocol-1.0/README.md}{Offline Circuit Research Protocol 1.0}. The control word and detuning model extend the research brief.}
+\refline{2}{M. Christandl, N. Datta, A. Ekert and A. J. Landahl. \arx{quant-ph/0309131}{Perfect state transfer in quantum spin networks}.}
+\refline{3}{S. Lorenzo, T. J. G. Apollaro, A. Sindona and F. Plastina. \arx{1301.1774}{Quantum-state transfer via resonant tunnelling through local field induced barriers}.}
+\refline{4}{R. Herrman and T. Humble. \arx{1902.01346}{Continuous-Time Quantum Walks on Dynamic Graphs}.}
+\refline{5}{M.-H. Yung. \arx{quant-ph/0603179}{Quantum Speed Limit for Perfect State Transfer in One Dimension}. The bound on p.~3 uses the present link constraint.}
+\refline{6}{IBM Quantum. \href{https://quantum.cloud.ibm.com/docs/en/api/qiskit-ibm-runtime/fake-provider}{Fake provider} and \href{https://qiskit.github.io/qiskit-aer/tutorials/2_device_noise_simulation}{Aer device noise simulations}. See \texttt{code/snapshot.py} for layout, seeds and compilation.}
+}
+\note{Established transfer and control ideas motivate this specific test. No priority claim is made. The code, simulated tables and circuit definitions are included in the public replication package.}
+\end{document}

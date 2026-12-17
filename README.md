@@ -4,6 +4,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+## Cycle memory and quantum control · 17 December 2026
+
+[Three working papers, calculator and replay files](papers/cycle-memory-1.0/) · [Binary transfer](papers/cycle-memory-1.0/Binary-quantum-transfer.pdf) · [Probability and quantum mechanics](papers/cycle-memory-1.0/Probability-and-quantum-mechanics.pdf) · [Quantum counters](papers/cycle-memory-1.0/Quantum-counters.pdf)
+
+In an ideal three-site model, a fixed middle energy of either sign caps arrival at 75%. Four timed intervals give perfect transfer under the same binary constraint. With historical device noise simulated across eight layouts, switching averages 82.67% arrival against 62.59% for the fixed schedule. A direct circuit gives 91.60% when only the endpoint is required. No physical processor was run.
+
 ## SpectraMind Q · flagship research model
 
 **16 December 2026 · [Six rounds of recursive fine-tuning](papers/spectramind-q-recursive-labels-1.0/).** With held-out pairs, keeping the original labels recovered 421 of 512 source rows. Replacing them with Q’s own answers recovered 416. The largest difference was in the probabilities assigned to other valid answers. [Replay the rounds](https://talktoai.org/research/spectramind-q-recursive-labels/#replay) · [Run the tests](artifacts/spectramind-q-recursive-labels-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25304887)

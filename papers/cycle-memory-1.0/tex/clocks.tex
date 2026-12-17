@@ -1,0 +1,218 @@
+\input{style}
+\def\seriesname{Mathematical physics}\def\shortname{Quantum counters}
+\hypersetup{pdftitle={How many states must a quantum counter have?}}
+\begin{document}
+\pdfbookmark[1]{Abstract and results}{abstract}
+\titleblock{How many states must a\\quantum counter have?}{Exact and approximate records of three return counts}
+\minor{Abstract}
+Suppose a device applies the same unitary each time a trajectory crosses a boundary. Only the counts $0,a,b$ need to be distinguished. How large must its memory be? Three orthogonal records need at least three dimensions. Yet for $\{0,1,3\}$, three dimensions cannot suffice. Four do. Imposing a period of seven raises the minimum to seven, while period eight brings it back to four.
+
+The equality case in the rank bound follows from an established three-point spectral-set criterion. We give an explicit four-mode completion for every failed triple and prove that the best remaining overlap in three dimensions is of order $1/B$, where $B=b/\gcd(a,b)$. For prime clock periods an uncertainty principle fixes the exact dimension for arbitrary finite supports. These statements concern the memory needed to record the specified counts, with no assumptions about the probability of encountering them.
+
+\minor{Three decisions for one device}
+\begin{tabular}{@{}p{.32\linewidth}p{.63\linewidth}@{}}
+\toprule
+Question & Answer for counts $\{0,21,120\}$\\\midrule
+How many uniform cyclic positions? & Thirteen. Every smaller positive modulus identifies at least two counts.\\
+How many populated eigenmodes? & Four. Use phases $0,\pi/3,\pi/120,\pi/3+\pi/120$ with equal initial weights.\\
+What if only three modes fit? & A specified state gives maximum amplitude overlap $0.03023$. A lower bound prevents zero.\\\bottomrule
+\end{tabular}
+\result{\textbf{Engineering consequence.} State dimension, exact period and phase precision are different resources. An inexpensive memory can demand a fine phase reference.}
+\note{Keywords\quad Unitary orbits, finite spectral sets, positive trigonometric moments, which-path information, Zero Boundary Algebra.}
+\ai
+
+\pg{01\quad FROM CYCLE MEMORY TO A MEASUREMENT}{A counter that cannot read its own history}
+In Zero Boundary Algebra a formal variable can mark completed crossings [1]. Setting it to one forgets that history. Here replace the variable by a unitary $U$ acting on a normalized marker $\psi$. A history of count $n$ leaves $\psi_n=U^n\psi$. It incurs the same update on every crossing, with no classical lookup indexed by elapsed time. Only the final counts in $S$ are promised. Intermediate overlaps may be large.
+
+\minor{Why distinguishability is an operational constraint}
+A measurement that identifies two pure states with certainty has an effect that acts as identity on the first and zero on the second. Self-adjointness forces orthogonality. Conversely measure the orthogonal projectors. Thus a counter is exact precisely when
+\[
+ f(k)=\langle\psi,U^k\psi\rangle=\sum_{j=1}^d p_jz_j^k=0
+ \quad(k\in\Delta),\qquad
+ \Delta=\{n-m:n,m\in S,\ n>m\}.
+\]
+Here $|z_j|=1$, the $z_j$ are distinct, $p_j>0$ and $\sum p_j=1$. The spectral theorem gives these data by collecting equal eigenvalues. Conversely take $U=\operatorname{diag}(z_j)$ and $\psi_j=\sqrt{p_j}$. The span of the orbit has dimension $d$ by the Vandermonde determinant. We charge this dimension, excluding unpopulated directions. Translation of $S$ changes nothing. Dividing all differences by a common divisor preserves the unrestricted optimum by taking powers or roots of $U$.
+
+\minor{Three related objectives}
+Write $d(S)$ for minimum exact dimension. Write $d_P(S)$ if $U^P=I$ is imposed on the populated space. A shorter actual period dividing $P$ is allowed. For a dimension cap $r$, minimize
+\[
+ \epsilon_r(S)=\min_{d\le r}\max_{k\in\Delta}|f(k)|.
+\]
+Compactness follows by allowing zero weights and coincident eigenvalues in the $r$-point parameter space. This is amplitude overlap. It is neither an error probability nor the trace distance between the resulting states.
+
+\result{For two interfering branches with amplitudes $u,v$, dropping their marker changes the cross term relative to full dephasing by at most $2|uv|\epsilon_r$ when the design attains that overlap. Orthogonal records remove the cross term.}
+\note{The budget does not include an arbitrary unitary synthesizer, calibration precision, a reset procedure, or storage for intermediate classical readout.}
+
+\pg{02\quad EXACT COMPLETION}{Three modes or four}
+Let $0<a<b$, $g=\gcd(a,b)$, $A=a/g$, $B=b/g$ and $S=\{0,a,b\}$. Normalize first to $\{0,A,B\}$. The following equality test is the three-point spectral-set condition of Dutkay and Haussermann [2, Corollary 1.19] in counter language. A direct proof also sets up the stability question.
+\result{\textbf{Theorem 1.} The minimum dimension is three if $0,A,B$ represent three distinct residues modulo three. Otherwise the minimum is four. In the latter case two binary phase choices suffice.}
+\minor{Necessity in dimension three}
+The weighted matrix $W_{jn}=\sqrt{p_j}z_j^n$ with columns $n=0,A,B$ has orthonormal columns. In dimension three its rows are orthonormal too, so $3p_j=1$. For any ratio $x$ of two distinct row phases we have
+\[
+ 1+x^A+x^B=0 .
+\]
+Two unit complex numbers summing to $-1$ must be the two nontrivial cube roots $\omega,\bar\omega$. Thus $x^{3A}=x^{3B}=1$. Coprimality gives $x^3=1$, and the residues must differ as claimed. Fewer than three dimensions are impossible by rank. With the residue condition, use equal weights on $1,\omega,\bar\omega$.
+
+\minor{A completion that always works}
+Of $A,B,B-A$ exactly one is even, denoted by $t$. For normalized counts take the uniform distribution on phases
+\[
+ 0,\quad\pi,\quad\pi/t,\quad\pi+\pi/t.
+\]
+Its moment is $f(k)=(1+(-1)^k)(1+e^{i\pi k/t})/4$. All odd gaps vanish by the first factor. The even gap vanishes by the second. Divide each phase by $g$ for the original counts. This proves sufficiency and the dimension claim. \proofend
+
+\minor{An unbounded ratio under a restricted comparison}
+The ordinary cyclic shift from one basis state needs the smallest $P$ for which the three counts are distinct modulo $P$. Choose $a=1$ and $b=\operatorname{lcm}(1,\dots,M)$ with $M\ge3$. Every $P\le M$ merges $0$ with $b$. The four-mode construction still works. Its phases now require resolution on the scale $1/b$. This comparison charges dimensions alone.
+
+\pg{03\quad STABILITY}{A lower bound on the price of one missing mode}
+Suppose the residue test fails. Set $\epsilon=\epsilon_3(S)$. The limit below applies to arbitrary choices of three eigenphases and preparation weights. It does not require a symmetric ansatz.
+\result{\textbf{Theorem 2.} For a failed triple,
+\[
+ \frac{1}{12(A+B)+2}\le\epsilon_3(S)\le
+ \frac{\sqrt3\sin(2\pi/(3B))}{2+\cos(2\pi/(3B))}.
+\]
+Thus the optimal order is $1/B$ uniformly in the smaller normalized count. The constants are not claimed sharp.}
+\minor{Step 1. From small overlaps to almost equal weights}
+It suffices to consider $\epsilon<1/2$. Pad to three rows if needed. The Gram error $W^*W-I$ has zero diagonal and absolute row sums at most $2\epsilon$, so its operator norm is at most $2\epsilon$. By singular values the same holds for $WW^*-I$. Diagonal and off-diagonal entries give
+\[
+ 3p_j\ge 1-2\epsilon,\qquad
+ \delta=|1+x^A+x^B|\le \frac{6\epsilon}{1-2\epsilon}
+\]
+for a ratio $x$ of two row phases. In particular no padded row can remain zero.
+
+\minor{Step 2. From a nearly closed triangle to residues}
+Put $u=x^A,v=x^B$. Since $||1+u|-1|\le\delta$,
+\[
+ |u-\omega|\,|u-\bar\omega|=|1+2\Re u|\le 3\delta .
+\]
+One factor is at least $\sqrt3/2$, so $u$ is within $2\sqrt3\delta$ of a nontrivial cube root $\alpha$. Likewise choose $\beta$ for $v$. If $\alpha=\beta$, then $\sqrt3\le(1+4\sqrt3)\delta$. This gives $\delta\ge1/[2(A+B)]$ since $A+B\ge3$.
+
+If the roots differ, $\alpha^B\ne\beta^A$. Equality would give $A+B=0\bmod 3$ and coprimality would force the successful residues. Since $u^B=v^A$, telescoping the powers gives
+\[
+ \sqrt3=|\alpha^B-\beta^A|\le 2\sqrt3(A+B)\delta .
+\]
+Combining either case with Step 1 proves the lower bound. \proofend
+
+\medskip
+\includegraphics[width=\linewidth]{overlap.pdf}
+\figcap{Normalized span $B$ on the horizontal axis and amplitude overlap on the vertical axis, both logarithmic. Substitution of $A=B-1$ gives a common lower bound for all failed triples.}
+
+\pg{04\quad CONSTRUCTION}{Choosing the three phases and their weights}
+The upper bound is constructive. Write the roots in turns, so a phase $u$ represents $e^{2\pi i u}$. When the residue test fails, $2A-B$ is nonzero modulo three. Choose $s\in\{-1,1\}$ congruent to it. As $A$ is invertible modulo $B$, choose $j$ satisfying
+\[
+ Aj\equiv (B+s-2A)/3\pmod B,\qquad u=(2+3j)/(3Bg).
+\]
+Thus $bu=2/3\bmod 1$ and $au=1/3+s/(3B)\bmod 1$. Use three phases $0,u,2u$ with weights $w,1-2w,w$. Their moment magnitude at $k$ is
+\[
+ |1-2w c_k|,\qquad c_k=1-\cos(2\pi ku).
+\]
+For $\theta=2\pi/(3B)$, the smallest and largest $c_k$ on the three gaps are
+\[
+ c_{\pm}=1+\tfrac12\cos\theta\ \pm\tfrac{\sqrt3}{2}\sin\theta .
+\]
+The value $3/2$ for $k=b$ lies between these extremes. The largest absolute residual of this affine function of $c_k$ occurs at an endpoint. Equalizing opposite endpoint residuals gives
+\[
+ w=\frac{1}{c_-+c_+}=\frac{1}{2+\cos\theta}.
+\]
+This is feasible since $B\ge3$. The residual is $(c_+-c_-)/(c_++c_-)$, proving the upper bound. For these phases symmetric weights suffice even if nonsymmetric weights are allowed. Symmetrizing about $u$ removes the imaginary part of the centered moment at every gap. \proofend
+
+\minor{Where exact retrieval becomes fragile}
+\begin{center}\small\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$(a,b)$ & Lower bound & Equal weights & Balanced & Coarse search\\\midrule
+$(1,3)$ & .020000 & .449099 & .402503 & .354536\\
+$(1,6)$ & .011628 & .217567 & .201516 & .227254\\
+$(1,10)$& .007463 & .127322 & .120919 & .114867\\
+$(1,120)$& .000688 & .010127 & .010077 & ---\\\bottomrule
+\end{tabular}\end{center}
+\figcap{The construction can lose to a small numerical search. Its guarantee concerns scaling. Changing any phase by at most $\eta$ radians per step perturbs every moment by at most $b\eta$ by telescoping. For large $b$, a small design error can be dominated by the calibration budget.}
+
+\pg{05\quad PERIOD CONSTRAINTS}{A prime period can cost more than four modes}
+For arbitrary finite $S$, let $D_P$ be the set of nonzero signed differences reduced modulo $P$. If distinct counts coincide modulo $P$, exact reading is impossible. Otherwise all $P$ equally weighted roots work. The following formula counts only modes with positive mass.
+\result{\textbf{Theorem 3.} If $S$ is injective modulo $P$, then $d_P(S)\le 1+|D_P|$. For prime $P$ there is equality.}
+\minor{Proof}
+Put weights on the $P$ roots. Keep one real normalization constraint, a cosine and a sine constraint for each pair of opposite gaps, and just one real constraint for the order-two gap if present. This gives $1+|D_P|$ real equations on nonnegative weights. If a feasible solution uses more entries, a real linear dependence of its occupied columns supplies a nonzero null vector. The normalization row forces both signs. Move along it until a weight first hits zero. Repeat. This is the finite positive quadrature argument [3].
+
+For prime $P$, Tao's cyclic uncertainty principle [4] gives
+\[
+ |\operatorname{supp}p|+|\operatorname{supp}\widehat p|\ge P+1 .
+\]
+The Fourier transform of the nonzero weight vector vanishes at $D_P$, leaving at most $P-|D_P|$ nonzero coordinates. The claimed lower bound follows. \proofend
+
+\minor{A quantitative obstruction for a prescribed phase grid}
+Form the complex Fourier submatrix $F$ with rows $D_P$ and columns a proposed support $K$ of $q\le |D_P|$ distinct phases. On that support, positivity and unit mass imply $\norm p_2\ge1/\sqrt q$. Hence
+\[
+ \max_{d\in D_P}|\widehat p(d)|\ge
+ \frac{\sigma_{\min}(F)}{\sqrt{q\,|D_P|}} .
+\]
+For prime $P$ this singular value is positive by the same uncertainty principle. Take the unnormalized Fourier matrix. For $S=\{0,1,3\}$ and $P=7$ all six nonzero frequencies are forbidden. Parseval gives the stronger bound $\max|\widehat p(d)|\ge\sqrt{(7/q-1)/6}$. In particular four modes at period seven leave overlap at least $1/\sqrt8$.
+\result{At period eight, phases $0,\pi/2,\pi,3\pi/2$ give zero overlap. The device can use four occupied modes because a period dividing eight is allowed.}
+
+\pg{06\quad BEYOND THREE COUNTS}{How to build a counter for a larger set}
+For a positive integer $k$, let $\nu_2(k)$ be the exponent of two dividing $k$. Collect the distinct values in $V=\{\nu_2(k):k\in\Delta\}$. Use a binary phase choice $0,\pi/2^v$ for each $v\in V$, independently and with equal probability. The product rule is
+\[
+ f(k)=\prod_{v\in V}\frac{1+e^{i\pi k/2^v}}2 .
+\]
+Every required gap has a vanishing factor. The $2^{|V|}$ phase sums are distinct by binary expansion. This has a circuit interpretation. Prepare $|V|$ qubits in equal superposition. At each crossing apply the phase gate $\operatorname{diag}(1,e^{i\pi/2^v})$ to bit $v$. Two candidate counts give orthogonal products because at least one bit has opposite phase. Reading arbitrary promised counts may require a joint basis change.
+
+\minor{A bound on the number of binary choices}
+Partition $S$ by equality modulo $2^k$, starting at $k=0$. A strict refinement at $k+1$ occurs exactly when some pair has valuation $k$. Each such step increases the class count by at least one, so $|V|\le|S|-1$. The bound can be poor. With many distinct valuations, use the positive elimination argument of Theorem 3 on the resulting phase distribution, without a fixed period, keeping at most $1+2|\Delta|$ atoms.
+
+\minor{How to couple the marker without monitoring the path}
+If a crossing is indicated coherently by a projector $P$, the unitary
+\[
+ (I-P)\otimes I+P\otimes U
+\]
+increments the marker without reading it. For path class operators $K_n$ and initial system state $\rho$, the reduced state after tracing out the record is
+\[
+ \sum_{n,m} f(n-m)K_n\rho K_m^* .
+\]
+Exact marking kills inter-count terms on the promised set while retaining within-count interference. If $A_n=K_n\sqrt\rho$, the trace norm of the deviation from perfect marking is at most
+$\epsilon\sum_{n\ne m}\norm{A_n}_F\norm{A_m}_F$ by the Schatten product inequality. A small pairwise overlap can accumulate across many alternatives.
+\result{The promise matters. Adding count $4$ to $\{0,1,3\}$ defeats its four-position cyclic shift immediately. Counts zero and four then leave identical markers.}
+
+\pg{07\quad NUMERICAL CHECKS}{What was tested, and what can still fail}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+All triples $0<a<b\le120$ & Count & Fraction\\\midrule
+Three modes suffice &1,804&25.27\%\\
+Four modes needed &5,336&74.73\%\\
+Fewer modes than the smallest cyclic shift &3,516&49.24\%\\
+Same dimension as that shift &3,624&50.76\%\\\bottomrule
+\end{tabular}\end{center}
+The mean exact dimension is 3.7473 against 4.7580 for the smallest uniform cyclic shift. The largest cyclic dimension in this sweep is 13. For all 7,140 triples the largest numerical residual of the exact construction was below $3\,10^{-16}$. An additional check avoids floating point. For $b\le200$ it verified 59,600 distinct within-triple gap tests by rational half turns or third turns. The binary construction passed 2,509 sets containing zero with two through seven elements drawn from $0,\dots,12$.
+
+\minor{Search controls}
+For 60 coprime failed triples with $b\le16$ fix the first phase to zero. Search two distinct remaining phases among $1/49,\dots,48/49$ turns and strictly positive weights in twelfths summing to one. Balanced weights beat the grid minimum on 54 cases by more than $10^{-12}$. This exploratory comparison uses a finite grid. It cannot establish the continuous optimum. Equal weights on the same analytic phases lose to balanced weights on all 5,336 failed triples in the main sweep.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrrrrrrrrr@{}}
+\toprule
+$P$ &4&5&6&7&8&9&10&11&12&13&14&15&16&17\\\midrule
+$d_P$ estimate &4&5&6&7&4&7&5&7&4&7&6&5&4&7\\\bottomrule
+\end{tabular}\end{center}
+\figcap{Counts $0,1,3$. For each support size enumerate phase subsets including zero, justified by translating the phases. Solve the real moment equations by least squares. Require residual below $10^{-10}$ and all occupied weights above $10^{-10}$. Composite entries without a matching proof remain numerical. Period three is impossible.}
+Prime periods $5,7,11,13$ gave agreement on all 132 triples tested. The minimal feasible support has independent columns by the elimination argument, so the exact algorithm would find it without searching an affine solution space. Finite precision still warrants caution.
+
+\pg{08\quad READING AND REPRODUCTION}{A concrete falsification test}
+\minor{A two-qubit counter for three counts}
+Start with $\ket{+}\ket{+}$. On every crossing apply $Z$ to the first qubit and $\operatorname{diag}(1,i)$ to the second. For counts $0,1,3$ the first bit in the $X$ basis separates zero from the odd counts. On an odd outcome the second bit in the $Y$ basis separates one from three. This realizes the four-mode solution with local measurements. If the two odd records cannot be told apart after calibration, this particular realization has failed even though the dimension theorem is exact.
+
+The supplied Qiskit test uses 4,096 ideal samples for each of $0,1,3,4$. Every promised input decoded correctly. Count four always decoded as zero, as predicted. The four circuits and counts accompany \texttt{code/marker.py}.
+
+A stronger check prepares a coherent superposition of two branches, applies a different promised count on each arm, and interferes the arms without reading the marker. Ideal visibility is $|f(k)|$ for balanced arms with gap $k$. Repeat without the marker to estimate contrast loss. A missing fringe alone is ambiguous because ordinary noise can erase it. Collect both direct record discrimination and controlled interference data.
+
+\minor{What remains open}
+The constants in Theorem 2 leave room for better designs. The order estimate does not solve each three-mode optimum. The composite-period table suggests testing divisibility conditions for supports of size five and six. Counting the gates for a physical readout is a separate optimization. These are proposed investigations.
+
+\minor{Sources and executable evidence}
+{\small
+\refline{1}{S. B. Hussain. \source{papers/ZBA_368_Boundary_Completion_and_Cycle_Memory.pdf}{Boundary Completion and Cycle Memory in Zero Boundary Algebra}. 2026. The return-count variable motivates the orbit constraint.}
+\refline{2}{D. E. Dutkay and J. Haussermann. \arx{1210.8340}{Tiling properties of spectra of measures}, Theorem 1.18 and Corollary 1.19.}
+\refline{3}{C. Bayer and J. Teichmann. \arx{math/0502473}{The proof of Tchakaloff's Theorem}. Positive quadrature background.}
+\refline{4}{T. Tao. \arx{math/0308286}{An uncertainty principle for cyclic groups of prime order}. The prime-period result is a consequence of the support inequality.}
+\refline{5}{N. Margolus. \arx{2111.00297}{The maximum distinctness of physical systems}. Context for orthogonal states along unitary evolution.}
+\refline{6}{S. Gudder. \arx{1011.1694}{Hilbert Space Representations of Decoherence Functionals and Quantum Measures}. Context for the interpretation of overlaps.}
+}
+\result{\texttt{python code/clocks.py} regenerates the design table. The supplementary script \texttt{code/challenges.py} checks rational cancellations after the main suite. The literature comparison is targeted. No claim of historical priority or physical validation is made.}
+\end{document}

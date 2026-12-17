@@ -1,0 +1,4 @@
+numpy==2.3.5
+qiskit==2.6.3
+qiskit-aer==0.18.4
+qiskit-ibm-runtime==0.52.1

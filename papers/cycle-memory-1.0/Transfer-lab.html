@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Binary transfer lab · Shafaet Brady Hussain</title>
+<style>
+*{box-sizing:border-box}html{font:16px/1.5 system-ui;color:#163347;background:#f6f5f0}body{margin:0 auto;max-width:1130px;padding:22px 26px 40px}header,footer,.label,.card,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:1px solid #b8c6c5;padding-bottom:17px}h1{font:500 clamp(35px,4vw,56px)/1.1 Georgia;margin:24px 0 9px;letter-spacing:-1.2px}h2{font-size:20px;margin:0 0 14px}small,.muted,footer{color:#516574;font-size:14px}header b,.accent,a{color:#006c65}header b{letter-spacing:1.2px;font-size:13px}p{margin:7px 0 18px}main{display:grid;grid-template-columns:310px 1fr;gap:24px;margin:23px 0}article,aside{border:1px solid #ccdad7;background:white;padding:23px;border-radius:12px;min-width:0}aside{align-self:start}.label{font-weight:600;font-size:15px}output{color:#006c65;font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:#00786c;margin:13px 0 19px}button,select{font:inherit;font-size:14px;border-radius:6px;border:1px solid #b2c5c2;background:white;padding:8px 11px;color:#15384a;cursor:pointer}button:hover{background:#f0f4f3}select{width:100%;margin:6px 0 17px}.card{flex:1;flex-direction:column;align-items:flex-start;gap:2px}nav{margin:7px 0 10px}strong{font-size:clamp(19px,2.3vw,30px);letter-spacing:-.6px;font-weight:580;font-variant-numeric:tabular-nums}#word{display:flex;gap:2px;margin:10px 0;overflow:auto}#word i{flex:1;text-align:center;background:#006f67;color:white;font:600 14px/32px monospace;border-radius:3px}#word i:nth-child(even){background:#34526e}svg{width:100%;display:block;margin:4px 0 8px}svg text{font:12px system-ui;fill:#405865}.key{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}.key b:before{content:"";display:inline-block;width:19px;border-top:3px solid;vertical-align:middle;margin-right:5px}.key b:nth-child(2):before{border-top-style:dashed}.key b:nth-child(3):before{border-top-style:dotted}#decision{background:#edf6f2;border-left:4px solid #007767;padding:13px 16px;margin:16px 0 12px}details{border-top:1px solid #ddd;padding:13px 0}summary{cursor:pointer;font-weight:600}footer{margin-top:22px}code{color:#154c58;overflow-wrap:anywhere}#save{background:#006c65;color:white;width:100%}#save:disabled{background:#617981}#check{font-size:13px}label{cursor:pointer}@media(max-width:810px){main{grid-template-columns:1fr;gap:13px}article,aside{padding:16px}body{padding:18px 14px}header,footer{flex-wrap:wrap}.card small{font-size:12px}nav{align-items:flex-start}.label{font-size:14px}}
+</style>
+<header><b>RESEARCHFORUMONLINE &nbsp; / &nbsp; QUANTUM CONTROL</b><small>Shafaet Brady Hussain · 17 December 2026</small></header>
+<h1>Binary transfer lab</h1>
+<p>Move an excitation through three sites. The middle energy can switch sign. Compare the transfer with a fixed barrier over exactly the same active time.</p>
+<main><aside><div class="label"><h2>Control settings</h2><button id="reset">Reset</button></div>
+<label class="label" for="h">Middle energy |Δ| / J <output id="oh"></output></label><input id="h" type="range" min="0.25" max="4" step=".05" value="1">
+<label class="label" for="delay">Switch delay × J <output id="od"></output></label><input id="delay" type="range" min="0" max=".05" step=".001" value=".01">
+<label class="label" for="pairs">Pulse pairs <output id="op"></output></label><input id="pairs" type="range" min="1" max="16" value="2">
+<label for="rounding" class="label">Timing</label><select id="rounding"><option value="0">Exact continuous intervals</option><option value="64">Round to 1/64 of 1/J</option></select>
+<button id="pick" style="width:100%">Use fastest exact schedule</button>
+<p class="muted" id="best"></p><button id="save">Save four control bytes</button><p class="muted" id="check"></p></aside>
+<article><nav aria-live="polite">
+<div class="card"><small>Switched arrival</small><strong class="accent" id="ps"></strong></div>
+<div class="card"><small>Fixed arrival</small><strong id="pf" style="color:#a34e2c"></strong></div>
+<div class="card"><small>Total time × J</small><strong id="tm"></strong></div></nav>
+<div id="word" aria-label="Binary control sequence"></div><small id="explain"></small>
+<svg id="plot" viewBox="0 0 600 274" role="img" aria-label="Probabilities for the middle and right sites over active time"></svg>
+<div class="key"><b style="color:#007268">Right, switched</b><b style="color:#a34e2c">Right, fixed</b><b style="color:#315779">Middle, switched</b></div>
+<div id="decision"></div>
+<small>Ideal three-site model. Switching delay freezes the dynamics. No measurements or hardware jobs are performed. The open path takes π/√2 ≈ 2.22144 in units of 1/J.</small>
+</article></main>
+<details><summary>How to read the calculation</summary><p>The links have equal strength J. The middle energy alternates between +hJ and −hJ. The odd combination of the endpoints is stationary. The even combination couples to the middle with strength √2 J. Each point on the graph uses an exact two-dimensional complex propagation with the odd amplitude restored. The planner minimizes elapsed time over feasible equal-pair schedules with at most 16 pairs. It cannot optimize arbitrary controls.</p><p>One pulse lasts arcsin(Ω sin(π/(2m))/√2)/Ω in units of 1/J, where Ω = √(2+h²/4) and m is the number of pairs. A chosen pair count is raised to the smallest feasible one if needed. Digital timing rounds this duration. Compare elapsed time only at a common fidelity target.</p></details>
+<details><summary>What the bytes mean</summary><p>Read one byte per interval. The high bit sets the sign. One means positive. The low seven bits encode a duration in ticks of 1/(64J). Record the chosen energy magnitude separately. These are parameters for the paper's simulator and a possible controller, not machine instructions for a commercial quantum computer.</p><p>The four-byte reference uses h = 1 and two pairs. Select rounded timing to inspect the exact values. A programmable gate processor can implement the ideal endpoint operation with one entangling gate when intermediate dynamics are irrelevant.</p></details>
+<footer><span>“theory is good but non actionable theory is close to useless”<br>Shafaet Brady Hussain</span><a href="https://github.com/ResearchForumOnline/research/tree/main/papers/cycle-memory-1.0">Papers and replication files ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id), fmt=x=>(100*x).toFixed(4)+'%';
+const mult=([a,b],[c,d])=>[a*c-b*d,a*d+b*c],add=([a,b],[c,d])=>[a+c,b+d],norm=([a,b])=>a*a+b*b;
+function advance([a,b],s,h,t){
+ const v=s*h/2,w=Math.sqrt(2+v*v),z=Math.sin(t*w)/w,k=Math.cos(w*t),link=[0,-Math.SQRT2*z],f=[Math.cos(v*t),-Math.sin(v*t)];
+ return [mult(f,add(mult([k,v*z],a),mult(link,b))),mult(f,add(mult([k,-v*z],b),mult(link,a)))];
+}
+function model(h,delay,m,ticks){
+ let w=Math.sqrt(2+h*h/4),opts=[];
+ for(let j=1;j<=16;j++){let a=w/Math.SQRT2*Math.sin(Math.PI/(2*j));if(a>1+1e-14)continue;
+ let dt=Math.asin(Math.min(1,a))/w;opts.push({m:j,dt,cost:2*j*dt+(2*j-1)*delay})}
+ let best=opts.reduce((x,y)=>x.cost<=y.cost?x:y),choice=opts.find(x=>x.m>=m)||opts[0];m=choice.m;
+ let dt=ticks?Math.round(choice.dt*ticks)/ticks:choice.dt,T=2*m*dt,state=[[1,0],[0,0]],points=[];
+ const steps=16;
+ for(let i=0;i<2*m;i++){const sign=i%2?-1:1;for(let j=0;j<=steps;j++){
+ let t=dt*(i+j/steps),[a,b]=advance(state,sign,h,dt*j/steps),[c]=advance([[1,0],[0,0]],1,h,t);
+ points.push([t,norm(add(a,[-1,0]))/4,norm(add(c,[-1,0]))/4,norm(b)/2])}
+ state=advance(state,sign,h,dt)}
+ return {best,m,dt,T,elapsed:T+(2*m-1)*delay,points,bytes:Array.from({length:2*m},(_,i)=>(i%2?0:128)+Math.round(dt*64))}
+}
+function show(){
+ let h=+el('h').value,d=+el('delay').value,requested=+el('pairs').value,ticks=+el('rounding').value;
+ let {m,dt,T,elapsed,best,points,bytes}=model(h,d,requested,ticks),p=points.at(-1);
+ el('pairs').value=m;el('op').textContent=m;el('oh').textContent=h.toFixed(2);el('od').textContent=d.toFixed(3);
+ el('pf').textContent=fmt(p[2]);el('ps').textContent=fmt(p[1]);el('tm').textContent=elapsed.toFixed(4);
+ el('explain').textContent='1 is positive, 0 is negative. Each interval lasts '+dt.toFixed(6)+' / J. Active time is '+T.toFixed(5)+' / J.';
+ el('word').innerHTML=bytes.map(b=>'<i>'+(b>>7)+'</i>').join('');
+ el('pick').onclick=()=>{el('pairs').value=best.m;el('rounding').value=0;show()};
+ el('best').textContent='Fastest exact choice up to 16 pairs: '+best.m+' pairs in '+best.cost.toFixed(5)+' / J.'+(m!==requested?' Pair count adjusted for feasibility.':'');
+ let ok=ticks&&Math.round(dt*64)>0&&Math.round(dt*64)<=127;
+ el('save').disabled=!ok;el('save').textContent=ok?'Save '+bytes.length+' control bytes':'Select rounded timing to export';
+ el('check').textContent=ok?'Hex bytes · '+bytes.map(b=>b.toString(16).padStart(2,'0').toUpperCase()).join(' '):'Continuous timing has no exact byte encoding.';
+ el('save').onclick=()=>{if(!ok)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([Uint8Array.from(bytes)]));a.download='barrier-h'+h.toFixed(2)+'-'+m+'pairs.bin';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+ el('decision').textContent='The sign changes '+(p[1]>=p[2]?'gain ':'lose ')+Math.abs(100*(p[1]-p[2])).toFixed(2)+' percentage points of arrival probability at this active time. '+(ticks?'Rounded timing can reduce accuracy.':'Zero detuning would reach unit transfer sooner.');
+ let svg='';for(let i=0;i<=4;i++){let y=232-53*i,x=46+133*i;svg+='<path d="M46 '+y+' H578" stroke="#d4dede"/><text x="38" y="'+(y+4)+'" text-anchor="end">'+25*i+'%</text><text x="'+x+'" y="251" text-anchor="middle">'+(i*T/4).toFixed(2)+'</text>'}
+ for(let i=1;i<2*m;i++)svg+='<path d="M'+(46+532*i/(2*m))+' 20 V232" stroke="#d6dfdf" stroke-dasharray="2 4"/>';
+ for(let k of [3,2,1])svg+='<polyline fill="none" stroke="'+['','#007268','#a34e2c','#315779'][k]+'" stroke-width="2.8" stroke-dasharray="'+['','none','7 4','2 4'][k]+'" points="'+points.map(v=>(46+532*v[0]/T).toFixed(3)+','+(232-212*v[k]).toFixed(3)).join(' ')+'"/>';
+ el('plot').innerHTML=svg+'<text x="312" y="272" text-anchor="middle">Active time × J</text>';
+}
+for(let i of ['h','delay','pairs','rounding'])el(i).oninput=show;
+el('reset').onclick=()=>{for(let [i,x] of [['h',1],['pairs',2],['delay',.01],['rounding',0]])el(i).value=x;show()};show();
+</script></html>

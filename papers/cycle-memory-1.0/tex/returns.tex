@@ -1,0 +1,352 @@
+\input{style}
+\def\seriesname{Probability and computation}\def\shortname{Cycle memory}
+\hypersetup{pdftitle={Probability and quantum mechanics with cycle memory}}
+\begin{document}
+\pdfbookmark[1]{Abstract and research map}{opening}
+\titleblock{Probability and quantum mechanics\\with cycle memory}{A finite reformulation and five mathematical systems for decisions under limited information}
+\quoteSBH
+\minor{Abstract}
+A trajectory can cross a boundary repeatedly and still end where it started. Which predictions change when a record of those crossings survives? We give two finite descriptions in the language of Zero Boundary Algebra (ZBA). One accumulates nonnegative mass. The other propagates amplitudes and specifies how a physical record changes interference. The usual probability and Born rules remain in force. A polynomial factorization gives a converse for lossless binary tagging.
+
+Five systems turn this distinction into decisions. They bound counter overflows, choose interference measurements, size an additional observation on a nonidentifiable response curve, enclose a recursive Gaussian tail and price repairs to shared transitions. Each system specifies its inputs, composition or decision rule, guarantee, comparison and failure condition. The evidence combines proofs, exhaustive finite checks, synthetic sensitivity tests and a replay of published SpectraMind Q predictions. No new physical interaction is assumed.
+
+\minor{What can a reader actually change?}
+\begin{tabular}{@{}p{.425\linewidth}p{.45\linewidth}r@{}}
+\toprule
+Decision & Method & Page\\\midrule
+What does the record mean? & Finite probability and amplitudes & 2--4\\
+How uncertain is overflow? & Residues and quotient moments & 5--6\\
+Which readings can be lost? & Three-path phase measurements & 7--8\\
+How much extra input is enough? & Candidate-dependent intervention & 9--10\\
+How much of a tail is unresolved? & Four-moment quadrature & 11--12\\
+Which shared operation to edit? & Rectangles and cuts & 13--14\\
+What can be checked? & Evidence, limits and sources & 15--16\\\bottomrule
+\end{tabular}
+\smallskip
+\result{For a physical control example see \emph{A binary switch for three-site quantum transfer}. For dimension and precision limits see \emph{How many states must a quantum counter have?} Both companions include executable tests.}
+\ai
+
+\pg{FOUNDATIONS\quad 1 / 3}{Probability before and after a return}
+\lbl{Example.} A process starts in phase 0. Each tick either stays put or moves around $0\to1\to2\to0$ with equal probabilities. After three ticks the endpoint is zero with probability $2/8$. Conditional on zero, the process made a complete turn with probability $1/2$. Removing either of the two histories would change that answer without changing the list of possible endpoints.
+
+\minor{State, composition and observations}
+Let $X$ be a finite set of states and $K_k(y,x)$ the probability of moving from $x$ to $y$ while adding $k$ nonnegative integer crossings. Require finite support, nonnegative entries and $\sum_{k,y}K_k(y,x)=1$. A rejected guard can be represented by an explicit blocked state. Discarding blocked histories without renormalizing would give a different experiment.
+
+For a column distribution $\mu$, form the polynomial $K(z)=\sum_k K_kz^k$. If a second transition $L$ depends only on the present recorded state, then
+\[
+ [z^n]L(z)K(z)=\sum_{k=0}^n L_{n-k}K_k .
+\]
+This is ordinary total probability on $(x,n)$. If a guard depends on earlier events, enlarge $X$ until this conditional independence is valid. Given $F(z)=K_T(z)\cdots K_1(z)\mu$ and terminal evidence of likelihood $\ell_y$ depending only on $y$, Bayes' rule gives
+\[
+ \Pr(N=n\mid e)=\frac{\ell^\top[z^n]F(z)}{\ell^\top F(1)}
+\]
+whenever the denominator is positive. In the opening example $F_0(z)=(1+z)/8$. Setting $z=1$ preserves the endpoint and erases the turn.
+
+\minor{Exactly which predictions survive compression?}
+Let a deterministic record $r(h)$ compress a finite history $h$. The expectation of a real statistic $g(h)$ is determined by the record distribution for every history law if and only if $g$ is constant on each fiber of $r$. Sufficiency follows by grouping terms. Necessity follows from two point masses with identical records but different $g$. With one fixed record law the exact range is the sum over fibers of their masses times their respective minima and maxima. Each endpoint is attained by choosing extremizers independently. \proofend
+
+\result{This restates finite probability in operational terms. ZBA supplies the distinction between boundary state and preserved history [1,2]. Independent records can be combined by tensor products. Dependence requires a joint law.}
+
+\pg{FOUNDATIONS\quad 2 / 3}{Amplitude histories and physical records}
+A quantum record can change a later measurement. In a finite Hilbert space let $\rho$ be positive with trace one. Let a step consist of a unitary $V_j$ followed by a controlled tag $I-P_j+zP_j$ for a projector $P_j$. For $|z|=1$ this is unitary. A fixed Hamiltonian yields $V_j=e^{-iH_jt_j/\hbar}$ from the Schr\"odinger equation. Assemble the ordered product, latest step on the left,
+\[
+ A(z)=\prod_{j=T,\ldots,1} (I-P_j+zP_j)V_j=\sum_n A_n z^n .
+\]
+The coefficients add amplitudes of histories with equal counts. The identity $A(z)^*A(z)=I$ on the circle forces $\sum_n A_n^*A_n=I$ by integration, and $\sum_n A_n^*A_{n+k}=0$ for each $k>0$. One coefficient need not be unitary.
+
+\minor{Three measurements on one polynomial}
+For a final effect $0\le E\le I$ set $D_{nm}=\tr(E A_n\rho A_m^*)$. This is a positive semidefinite Gram matrix up to the conventional order of conjugation. It is the coarse history form familiar from quantum measure theory [7,8].
+\[
+ \begin{array}{ll}
+ \text{Coherent phase }z=e^{i\phi} & p_\phi=\sum_{n,m} e^{i(n-m)\phi}D_{nm},\\
+ \text{Exact count and outcome} & p(n,E)=D_{nn},\\
+ \text{Unread exact counter} & \overline p=\sum_n D_{nn}=\int p_\phi\,d\phi/(2\pi).
+ \end{array}
+\]
+The integral covers one turn. To implement a count, shift a marker on each tagged branch. Starting it at zero with more positions than the polynomial degree makes the final count states orthogonal. Conditional on count $n$, the system state is $A_n\rho A_n^*/\tr(A_n\rho A_n^*)$ when defined. A later instrument with operators $B_j$ composes by $B_jA_n$. Probabilities of mutually exclusive recorded outcomes add.
+
+\minor{Why measuring every step can differ}
+Start a qubit at zero. Apply three Hadamard gates, tagging the one branch after each of the first two. For final zero the count amplitudes are $(1,2,-1)/(2\sqrt2)$. No tag gives $1/2$, an unread total count gives $3/4$, and separate step records give $4/8$. The middle amplitude combines paths $01,10$. A record distinguishing them removes their interference. These probabilities use different apparatus.
+
+\pg{FOUNDATIONS\quad 3 / 3}{Can every such polynomial be built?}
+\lbl{Factorization.} Suppose $A(z)=\sum_{j=0}^d A_jz^j$ is square and unitary on the unit circle, with $A_d\ne0$. It is a product of $d$ binary projector tags and a constant unitary. No smaller number of these degree-one tags implements the same polynomial matrix. This is a lossless polynomial factorization, related to standard unitary signal-processing decompositions [9].
+
+\minor{Proof and reconstruction algorithm}
+For $d>0$ choose $P$ as the orthogonal projector onto the range of $A_d$. The top Fourier coefficient of $A^*A$ gives $A_0^*A_d=0$. Thus $PA_0=0$. Then
+\[
+ B(z)=(I-P+z^{-1}P)A(z),\qquad B_j=(I-P)A_j+P A_{j+1}
+\]
+has neither a negative power nor a degree-$d$ term. It remains unitary on the circle and $A=(I-P+zP)B$. Iterate to a constant unitary. A product of $k$ tags has degree at most $k$, proving the lower bound and equality. \proofend
+
+The statement concerns the exact matrix polynomial. If an overall $z$-dependent phase is immaterial, a common delay can be removed. For instance complementary tags multiply to $zI$. Two nominal steps reduce to one tag with $P=I$, or to zero observable steps if a global phase is ignored.
+
+\minor{Independent checks}
+For 200 three-level sequences of length two through nine, a recurrence agreed with enumeration of 738,000 paths to maximum entry error $1.6\,10^{-15}$ or less. Direct phase propagation, Fourier averaging and a joint counter register agreed with their corresponding polynomial calculations to within $2\,10^{-15}$. Separately, 480 products across dimensions two through five and degrees one through six were reconstructed from coefficients alone. The largest coefficient discrepancy was $2.28\,10^{-11}$ or less with singular-value cutoff $10^{-9}$. Near rank loss, that cutoff can change the degree.
+
+\minor{Scope of the reformulation}
+A single phase scan only identifies sums along diagonals of $D$. Reversing a hidden phase can change interference while leaving the measured counts unchanged. This is not a classical hidden-history model. Entangled inputs require joint density matrices, observables on different factors act by tensor product, and incompatible local settings cannot be assigned a joint law by the count formula. Nothing here derives the Born rule or changes quantum predictions.
+
+\pg{SYSTEM 1\quad CLASSICAL RECORDS}{A small counter with a sharp overflow interval}
+A device reports $R=N\bmod m$. Write $N=mK+R$, $0\le N\le H$. The desired query is whether at least one full wrap occurred. If this is the only known query, a single overflow flag answers it exactly. The following system is for reusable compressed records that retain moments for further compositions. It specializes expectation semirings [10] and discrete moment bounds [11,12].
+
+\minor{A composition rule with carry}
+At each residue store $(a,b,c)=\E[\mathbf1_{\{R=r\}}(1,K,K^2)]$. For another independent block with tuple $(d,e,f)$ at residue $s$, set $h=\lfloor(r+s)/m\rfloor$. Accumulate at $r+s-hm$ the tuple
+\[
+ (ad,\ bd+ae+had,\ cd+2be+af+2h(bd+ae)+h^2ad).
+\]
+Expansion of $(K_1+K_2+h)^2$ proves the rule. Addition is componentwise. Associativity on realizable tuples follows by applying the rule to three ordinary convolutions. In a Markov product keep endpoint indices until the intermediate state has been summed. The stored scalar count is $3m$ per state instead of $H+1$ coefficients. This need not save space at short horizons.
+
+\minor{The sharp interval}
+At residue $r$ put $J=\lfloor(H-r)/m\rfloor$. Empty residues and $b=0$ contribute zero. Otherwise let $k=\lfloor c/b\rfloor$. Then the mass $q_r=\Pr(R=r,K>0)$ satisfies
+\[
+ \boxed{\quad\frac{(2k+1)b-c}{k(k+1)}\ \le q_r\le\
+ \min\{a,((J+1)b-c)/J\}.\quad}
+\]
+Sum the bounds over residues. They are attainable given these moments and support alone. A known transition graph might further restrict admissible laws.
+
+\minor{Proof}
+For positive integer $i$ define $w_i=i\Pr(K=i,R=r)/b$. These weights sum to one with mean $c/b$. Then $q_r=b\sum w_i/i$. The lower convex envelope on the integer grid interpolates at adjacent points $k,k+1$. If $k=J$, take the point mass at $J$. The upper chord joins $1,J$. At $J=1$ both give $b$. These extremizers and their mixtures cover the entire interval. Restrict to $q_r\le a$ and fill remaining mass at zero. The interval stays nonempty because the original law is feasible. \proofend
+
+\pg{SYSTEM 1\quad TEST}{What the extra record buys}
+Consider $m=2,H=6$. With probability half the count is zero and with probability half it is five. For residue one, $(a,b,c)=(1/2,1,2)$ and $J=2$. Both bounds equal $1/2$. The other residue contributes zero. If one pools over residues, the upper endpoint becomes $2/3$. A spare overflow flag would be sufficient here, but would not determine the first two quotient moments.
+
+\minor{Comparators and design}
+The pooled comparator uses the same sharp formula after summing the three statistics and taking $J=\lfloor H/m\rfloor$. The second comparator retains the same per-residue moments and replaces the lower endpoint by $b^2/c$ for $c>0$. Cauchy--Schwarz proves this lower bound. The discrete envelope dominates it by convexity. The pooled feasible set contains every distribution consistent with all residues.
+
+Take horizons $12,24,48,96$, moduli $2,3,5,7$, two seeds and twelve repetitions per combination. The ring advances or waits in each of three phases with independent advance probabilities sampled from tenths $0.1$ to $0.9$ per state. Count the wrap from two to zero. The marked model draws each three-way transition row from two cut points in the same tenths grid and attaches independent fair binary increments to its edges. Start at zero. Use the actual transition law, not samples of trajectories.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Mean interval width & Cases & Pooled & Cauchy & Sharp & Point intervals\\\midrule
+Ring &384&.011610&.018922&.007621&192\\
+Marked &384&.034166&.042727&.028535&50\\
+Combined &768&.022888&.030824&.018078&242\\\bottomrule
+\end{tabular}\end{center}
+\result{The sharp interval narrowed 375 pooled intervals and 621 Cauchy intervals. All remaining comparisons tied. The largest source of advantage over pooling is information retained by the record itself.}
+
+Integer propagation checked 34,560 steps against full polynomials. Two thousand random products checked both convolution and associativity. A separate enumeration of basic feasible supports of size at most three checked 9,837 histograms with entries zero through two and $J=1,\ldots,7$. The bounds matched the linear-program extrema exactly. This is a closed form for the stated moment problem. It cannot improve on the exact optimum.
+
+\pg{SYSTEM 2\quad QUANTUM READOUT}{A phase schedule that tolerates a lost reading}
+Three independently addressable alternatives reach a common output. Let $R$ be their positive semidefinite coherence matrix, with $\tr R\le1$ allowing unknown throughput. At phases $\phi_j$ write $v_j=e^{i\phi_j}$ and measure $p=v^*Rv/3$. All phases have the same magnitude. Consequently only the sum of the diagonal entries is identifiable. There are seven real coefficients including that sum. If the trace is known, the dimension changes.
+
+For each $i<j$ append the pair $(\sqrt2\cos(\phi_j-\phi_i),-\sqrt2\sin(\phi_j-\phi_i))$ to a leading one to form a row $x$. Then $p=x\beta$, with $\beta$ equal to $\tr R/3$ followed by $\sqrt2(\Re R_{ij},\Im R_{ij})/3$. This is a three-input specialization of phase-shift interferometry [13]. Beam intensities and phase-readout calibration remain separate tasks.
+
+\minor{A frequency choice with no pair collision}
+Use $N\ge7$ rows, $\phi(k)=2\pi k(0,1,3)/N$, $0\le k<N$. The seven frequencies $0,\pm1,\pm2,\pm3$ are distinct. Fourier orthogonality gives $X^\top X=NI_7$. Multiplying the Fourier rows by a unit phase shifts the frequencies to $0,\dots,6$. Any seven distinct rows are a Vandermonde matrix up to invertible coordinate changes. Thus any $N-7$ missing readings can be tolerated in exact arithmetic [14]. Ordinary equally spaced path labels $(0,1,2)$ merge two pair differences and give rank five for $N=8$. The new labels require independent path control.
+
+\minor{A worst-case noise guarantee}
+For equal, independent additive errors of common variance, the total least-squares variance in these coordinates is proportional to $\tr S^{-1}$ for $S=X^\top X$. Every row has squared norm seven. For full rank, the arithmetic--harmonic mean inequality implies $\tr S^{-1}\ge7/N$. For $N>7$ the maximum after one erasure is at least
+\[
+ \frac7N\left(1+\frac{1}{N-7}\right).
+\]
+Indeed set $h_i=x_i S^{-1}x_i^\top$. A singular deletion gives infinite loss. Otherwise the rank-one inverse formula adds $x_i S^{-2}x_i^\top/(1-h_i)$ to the trace. The weighted average of these increments with weights $1-h_i$ is $\tr S^{-1}/(N-7)$. The proposed design makes all increments equal and reaches both bounds. \proofend
+
+\pg{SYSTEM 2\quad TEST}{Equal shot budgets and missed settings}
+For eight rows the intact trace is $0.875$, rising to $1.75$ after any single erasure. A full $3\times3$ Cartesian grid of relative phases is a strong nine-setting control. It ties the nine-row design before and after one worst erasure. Its first eight rows in lexicographic order lose rank for two of the eight possible further deletions.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Design & Intact trace & Worst one lost & Worst two lost\\\midrule
+Cyclic 8 & .8750 &1.7500& singular\\
+Cartesian 8 &1.1667& singular&singular\\
+Cyclic 9 &.7778&1.1667&9.1042\\
+Cartesian 9 &.7778&1.1667&singular\\\bottomrule
+\end{tabular}\end{center}
+Among 1,000 independent uniform random eight-row phase schedules, the median intact trace was $9.393$. The smallest was $1.265$. This is a control for unstructured design. It does not represent all optimized schedules.
+
+\minor{Binomial observations}
+Draw 500 complex $3\times3$ matrices with independent standard normal real and imaginary parts. Scale $RR^*$ to a random trace uniform between 0.55 and 1. Each protocol gets 5,040 trials split equally across its rows. Use ordinary least squares without positivity projection. The jitter case adds independent Gaussian phase offsets with standard deviation 0.03 radians per setting and path. Estimation uses nominal phases. Lost-row experiments discard row zero after allocating the original budget.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Median squared error $\times10^6$ & Intact & Jitter & Lost & Both\\\midrule
+Cyclic 8 &218&229&351&379\\
+Cartesian 8 &261&284&428&409\\
+Linear labels 8 &3,288&3,280&3,349&3,298\\
+Random 8 &1,326&1,564&5,375&5,075\\
+Cyclic 9 &204&228&---&---\\
+Cartesian 9 &217&222&---&---\\\bottomrule
+\end{tabular}\end{center}
+\figcap{An exploratory paired bootstrap with 3,000 resamples gave a 95\% percentile range of $[25.6,70.9]$ in the displayed units for the intact eight-row median paired improvement. With loss and jitter it spanned $[-19.4,58.1]$. The nine-row jitter result favored the grid in the marginal medians.}
+\result{Use the cyclic schedule to guarantee algebraic recovery after missing readings. It does not minimize every noisy estimation loss. A poorly conditioned surviving matrix can still have full rank.}
+
+\pg{SYSTEM 3\quad INVERSE PROBABILITY}{Which missing value can a curve identify?}
+The normalized Quantum Key Equation (QKE) in [3,4] is a mathematical response model. Its name supplies no claim about a physical key or a quantum measurement. With $q,\eta,\theta$ in the integer box $1,\ldots,n$, the curve is
+\[
+ F(x)=\log(1+ax)\,[x+e^{-bx^2}],\qquad (a,b)=(q\eta,q\theta).
+\]
+Given these products, form the candidate set
+\[
+ C(a,b)=\{q\in[1,n]\cap\mathbb Z:q\mid a,\ q\mid b,\ \max(a,b)\le nq\}.
+\]
+Each candidate gives one setting. Under a uniform grid law, assign equal probability to its candidates and zero elsewhere. This uses the known forward model and box. It requires no training. It can fail immediately if the input products are rounded.
+
+\minor{What a scoring system can legitimately promise}
+For a cell of size $k$ the best deterministic guess recovers one of its $k$ settings. The smallest possible conditional mean log loss under the specified prior is $\log k$, since the excess is a nonnegative relative entropy. The uniform distribution also minimizes the worst single-candidate log loss on this set. Indeed some probability is at most $1/k$. This is the finite equal-support case of robust log scoring [15].
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Original 512 rows at $n=8$ & Correct & Mean loss in nats\\\midrule
+Released SpectraMind Q &411&.552625\\
+Original labels, round six &421&.392240\\
+Half mixture, round six &420&.435281\\
+Renewed choices, round six &416&.777534\\
+Exact candidate law &422&.264735\\\bottomrule
+\end{tabular}\end{center}
+\figcap{The first four lines are from [5], held-out product pairs at learning rate 0.01. We recomputed the top-choice counts for all 60 held-out table rows. The archived log losses are transcribed from the hash-checked table. There was no model retraining or recovery of unavailable logits.}
+There are 350 singleton, 58 double, ten triple and four quadruple cells. The exact rule ties the known lookup ceiling. Tilting the grid weights in proportion to $q$ changes the appropriate law. Uniform prediction then incurs $.23524$ nats versus $.21448$ with the correct conditional weights. A candidate set and its probabilities are different information.
+
+\pg{SYSTEM 3\quad ACTIVE TEST}{The cheapest separating observation}
+Assume a known shift $d\ge0$ can be added to $q$ while holding $\eta$ fixed. With the original products exact, a measured slope ratio is $1+d/q$ times an unknown factor in $[1-e,1+e]$. The error bound applies to the \emph{ratio}. Separate noisy estimates of both slopes would require a different budget. The cost is $d$ in increments of 0.01. The target is guaranteed identification in one observation.
+
+\minor{A strict separation test}
+Adjacent candidates $i<j$ in sorted order are separated if and only if
+\[
+ (1-e)(1+d/i)>(1+e)(1+d/j).
+\]
+Their intervals are ordered, so all adjacent tests suffice. With $D=(1-e)j-(1+e)i$, a nonpositive $D$ makes separation impossible. Otherwise require $d>2eij/D$. For a nonsingleton take the largest threshold $t$ and buy $(\lfloor100t\rfloor+1)/100$. For a singleton buy nothing. This is pointwise minimal under the stated action set. If the intervals touch, the common reading has two explanations. A change in scale alone, $q\mapsto cq$, gives ratio $c$ for every candidate.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Side & Ratio error & Fixed & Only ambiguous & By size & By pair\\\midrule
+8&1\%&1.32&.4177&.3305&.05945\\
+8&3\%&6.11&1.9332&1.4954&.20645\\
+8&5\%&22.41&7.0907&5.3013&.45537\\
+12&1\%&3.43&1.1910&.8887&.10657\\
+16&1\%&6.96&2.5080&1.8381&.14601\\
+24&1\%&20.84&7.1502&5.0205&.22648\\\bottomrule
+\end{tabular}\end{center}
+\figcap{Mean added shift per original grid row. Each coarser policy pays the worst requirement within its group. All displayed policies guarantee separation in the same model. Pair-specific means use the observed products before purchasing the extra observation.}
+
+For $(a,b)=(6,6)$ at $n=8$, $C=\{1,2,3,6\}$. At $e=.01$ compare the candidate pairs $(3,6)$ and $(2,3)$. Direct substitution gives thresholds $0.12371$ and $0.12632$ respectively. The remaining pair $(1,2)$ requires only $d>4/97$, so $d=.13$.
+\result{At 7\% error the grid already has two rows with no finite solution. With the shift chosen for 1\% and actual error doubled, all 162 rows in ambiguous cells lose the worst-case guarantee. This is a design calculation, not a measured instrument response.}
+
+\pg{SYSTEM 4\quad RECURSIVE ANALYSIS}{Summing a continuum of scales with four moments}
+Consider the recursive Gaussian equation from [6], with forcing amplitude one,
+\[
+ F(x)=e^{-a x^2}+\sum_i g_i F(r_i x),\qquad
+ g_i\ge0,\quad G=\sum_i g_i<1,\quad |r_i|\le1,\quad a>0 .
+\]
+The sup-norm contraction gives a unique bounded solution. Write $t=ax^2$, and $h$ for the number of resolved depths. A word of length $k\ge h$ contributes a positive mass $\prod g_i$ at the point $y=t\prod r_i^2$, with products along the word. These masses define a finite measure $\nu$ on $[0,L]$, $L=t\max |r_i|^{2h}$. The unresolved sum is $\int e^{-y}d\nu(y)$.
+
+\minor{The moment state}
+Let $A_j=\sum_i g_i r_i^{2j}$. Summing first over words of one length and then over all remaining depths gives
+\[
+ m_j=\int y^j d\nu=\frac{t^j A_j^h}{1-A_j}\quad(0\le j\le3).
+\]
+Use the empty-power convention at zero. Thus the state can be assembled directly from branch data. Composing one further generation multiplies moment $j$ by $A_j$. With $m_0=0$ the answer is zero. With zero variance, use the point mass at $m_1/m_0$.
+
+\minor{Lower and upper rules}
+Write $a_0,b,c,d=m_0,m_1,m_2,m_3$ in order, and $H=a_0c-b^2>0$. For the lower rule take the ordered roots $u<v$ of
+\[
+ y^2-\frac{a_0d-bc}{H}y+\frac{bd-c^2}{H}=0.
+\]
+Put mass $(a_0v-b)/(v-u)$ at $u$ and the rest at $v$. For the upper rule take $0,z,L$ with
+\[
+ z=\frac{Lc-d}{Lb-c},\qquad
+ w_z=\frac{Lb-c}{z(L-z)},\qquad w_L=\frac{c-zb}{L(L-z)} .
+\]
+Place the rest at zero. If $Lb=c$, the measure lives on $\{0,L\}$ and its endpoint masses are determined by $m_0,m_1$. Evaluate $e^{-y}$ under each rule. The next page proves that no interval using these four moments and the support alone can be narrower in general.
+
+\pg{SYSTEM 4\quad PROOF AND COMPARISON}{When a positive tail beats Taylor closure}
+The quadratic defining $u,v$ is orthogonal to $1,y$ by substitution. Unless supported on exactly two points, it must change sign twice inside the convex hull of the support. Otherwise multiplication by a polynomial of degree at most one matching its sign changes gives a nonzero integral of constant sign. For two points it vanishes at both. Division by this quadratic proves exactness through degree three for the lower rule. Integrating squared linear cardinal polynomials proves its weights are nonnegative.
+
+For the upper rule $z$ is the mean under weight $y(L-y)$. Its formulas reproduce all four moments. The endpoint weights are nonnegative by testing $(L-y)(y-z)^2$ and $y(y-z)^2$. The interior weight is positive. For the cubic Hermite interpolant at $u,v$ with both derivatives, the error has sign $(y-u)^2(y-v)^2$. For the interpolant at $0,z,z,L$ the sign is that of $y(y-z)^2(y-L)$. This follows from the positive fourth derivative of $e^{-y}$. Integration gives the two bounds [16]. Each discrete rule is itself feasible, proving sharpness over the moment class. \proofend
+
+\minor{An independent check of the numerical scale}
+Use $G=.5,.85,.97$, first-branch fractions $.25,.5$, contractions from $\{.2,.5\}\times\{.6,.8\}$, $t=.25,1,4,16,64$ and $h=0,2,5$. A separate 86-digit decimal calculation sums 32 further depths by binomial multiplicity and brackets the remainder by degree-five and degree-six Taylor polynomials. Every reference bracket lies within the new interval up to the $10^{-55}$ check tolerance. This checks implementations without claiming directed rounding.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Baseline width divided by quadrature width & $h=0$ & $h=2$ & $h=5$\\\midrule
+Cubic Taylor with $m_4\le Lm_3$ &25.50&20.22&13.83\\
+Taylor with actual $m_4$ &24.40&19.55&12.65\\
+Cubic Chebyshev interpolation &6.24&7.59&8.97\\\bottomrule
+\end{tabular}\end{center}
+\figcap{Medians over 120 cases per column. Every comparison was strict on this grid. For Taylor use the cubic lower sum and add the indicated fourth-moment bound divided by 24, intersecting with the quadratic upper rule. Chebyshev uses four mapped roots and error radius $m_0L^4/3072$. Both baselines intersect the support range.}
+\result{At $g=-1/2,r=1/2,t=1,h=0$, $m_1=8/9$ exceeds $m_0=2/3$ on $[0,1]$. The positive-measure argument fails. Keep a signed-tail bound in that regime.}
+
+\pg{SYSTEM 5\quad GUARDED TRANSITIONS}{Which shared operation should be disabled?}
+A ZBA guard may occur at more than one state. The earlier prefix problem [6] charges for disabling a transition or editing an unsafe reset. Here a single change can affect many edges. Represent the allowed histories by a finite directed graph with source $s$ and failure sink $t$. Entering an incorrect verdict leads to $t$. When two starts require different correct answers, take a separate copy of each state per starting verdict. Tie together copies of a physical edit by giving their edges the same label.
+
+Label $j$ controls a relation $E_j$ and has nonnegative deletion cost $c_j$. Deleting the label removes every edge in that relation. The goal is the minimum cost that breaks every $s$--$t$ path. This is an instance of label cut [17]. The distinction that matters is which copies may be safely joined.
+
+\minor{When is one switch an exact representation?}
+Let $A_j$ and $B_j$ be the projections of $E_j$ onto its tails and heads. Call the relation rectangular if $E_j=A_j\times B_j$. Introduce two new vertices $u_j,v_j$, one edge $u_j\to v_j$ of cost $c_j$, and protected edges from every tail to $u_j$ and from $v_j$ to every head. Their capacity is $H=1+\sum c_j$. Use fresh vertices per label.
+\[
+ A_j\ \longrightarrow\ u_j\ \xrightarrow{\ \ c_j\ \ }\ v_j\
+ \longrightarrow\ B_j .
+\]
+If the central edge is kept, every route through this gadget projects to an actual edge precisely in the rectangular case. Conversely every original edge has such a route. Deleting the center removes exactly those choices. A singleton can use its original arc directly.
+
+\minor{Why an apparent shortcut can cost arbitrarily much}
+Let one label of cost $K$ control $s\to u$ and $v\to t$, with no link from $u$ to $v$. A different label of cost one controls $s\to t$. The correct repair costs one. Forcing a shared switch for the first label inserts an $s\to t$ route and raises the cost to $K+1$. All capacities are positive and the ratio is unbounded.
+\result{A shared name does not license a shared route. Check the whole tail--head relation before combining occurrences. If an individual edge needs two independent conditions, represent the two checks in series first.}
+
+\pg{SYSTEM 5\quad ALGORITHM AND TEST}{Branch only on ambiguous sharing}
+Let $r$ be the count of nonrectangular labels. Enumerate their $2^r$ keep-or-delete assignments. In a branch, remove deleted relations and charge their prices once. Give every edge of a kept irregular relation capacity $H$. Replace rectangular relations by their exact switches. Compute an ordinary minimum directed cut. Reject a branch if its cut capacity is at least $H$. Return the lowest remaining sum of branch cost and cut cost.
+
+\minor{Proof}
+Deleting every label is feasible and costs less than $H$, so an optimal repair never requires a protected cut. Every feasible repair appears in the branch that fixes its irregular decisions. The gadget preserves every remaining path and charges once for each remaining deleted label. Conversely the reachable side of a finite cut identifies which central edges or singletons were paid for. Disabling these labels breaks every original failure path in that branch. Minimizing proves equality. With a polynomial ordinary flow routine this costs $2^r$ times a polynomial in the input size. In the worst case every label is irregular. \proofend
+
+\minor{Exact controls}
+Test all ordered pairs of nonempty loopless edge relations on a directed triangle, with prices $(1,1)$ or $(1,3)$. That gives $63^2\cdot2=7,938$ tests. In a second family use two fixed paths from 0 to 1 with five individually priced edges and five further labels on eight vertices. Each further label connects two random tails and two disjoint heads, either as all four edges or as a matching. Prices range from 1 to 12. Exhaustively enumerate all 1,024 label subsets on each instance.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Irregular labels & 0 & 1 & 2 & 3 & 4 & 5\\\midrule
+Exact cuts per graph &1&2&4&8&16&32\\
+Branch on all repeated labels &32&32&32&32&32&32\\
+Forced sharing overcharges out of 100 &0&15&21&30&31&44\\\bottomrule
+\end{tabular}\end{center}
+The procedure matched every brute-force optimum. On 600 graphs it required 6,300 branch cuts versus 19,200 for branching on all repeated labels. The comparison counts branches, not CPU seconds. The forced construction overcharged 141 times by 676 units in total. A further 1,000 graphs allowed loops, zero prices and disconnected cases. All matched exhaustive search.
+\result{A low cut price has meaning only under the assigned costs. Model lost functionality explicitly. If enabling an edge can restore safety, monotone deletion may describe the wrong decision.}
+
+\pg{SYNTHESIS\quad EVIDENCE AND LIMITS}{What can be carried into practice?}
+\minor{One running example}
+A three-phase controller reaches its starting state for two reasons. It may have waited, or it may have completed a cycle. On classical logs, a wrap flag settles this particular question. If a stream must be combined later with a different stream, the residue and quotient formulas preserve additional useful information. On a coherent device, attaching a distinguishable counter changes interference. A terminal population cannot certify that the original amplitude survived.
+
+That is the practical connection among the systems. Each starts with an equivalence class created by a limited record. Choose a statistic constant on it, bound the missing quantity over it, or change the measurement to split it. An extra assumption can shrink the class incorrectly. Each row below includes a way to challenge the result.
+\begin{center}\small
+\begin{tabular}{@{}p{.205\linewidth}p{.355\linewidth}p{.36\linewidth}@{}}
+\toprule
+System & Demonstrated advantage & Stronger control or failure\\\midrule
+Overflow & Narrower intervals on 375 of 768 pooled comparisons & A flag answers a known overflow query exactly.\\
+Phase & Any seven cyclic rows suffice & The intact nine-point grid ties the information bound.\\
+Inverse & Smaller guaranteed shift when the pair is known & A misspecified noise radius removes the guarantee.\\
+Gaussian & Smaller width in 360 positive examples & Signed mass breaks the construction.\\
+Shared edits & Fewer branch calls with rectangular labels & All-irregular inputs retain exponential cost.\\\bottomrule
+\end{tabular}\end{center}
+\minor{Reproduction and validity}
+Run \texttt{python run.py} in the replication folder. The tests use a fixed grid or explicit seeds. Separate scripts check path enumeration, coefficient recovery, moment vertices, discrete costs and interval separation. Additional tests in \texttt{challenges.py} followed the first runs. On a nearly atomic positive distribution with mass $10^{-20}$ at $1/2$ and the rest at 1, binary64 rounds the variance to zero. Use high precision when the moment determinant is small.
+
+The earlier papers and public measurements predate this work. The proposed systems specialize established mathematics. The numerical studies are internal checks and descriptive comparisons. They establish neither a new physical law nor superiority across all algorithms. No time advantage follows from a smaller analytic interval. The five tasks use different cost units, and averaging their improvements would have no operational meaning.
+
+\pg{SOURCES\quad AND PRIOR WORK}{Sources and intellectual lineage}
+{\small
+\refline{1}{S. B. Hussain. \href{https://doi.org/10.5281/zenodo.21987913}{Zero Boundary Algebra 1.1}. Distinct states, guarded transitions and records.}
+\refline{2}{S. B. Hussain. \source{papers/ZBA_368_Boundary_Completion_and_Cycle_Memory.pdf}{Boundary Completion and Cycle Memory in Zero Boundary Algebra}. In particular the crossing variable and endpoint projection. See also \href{https://doi.org/10.5281/zenodo.25303238}{Reset transformations with exchanged anchors}.}
+\refline{3}{S. B. Hussain. \href{https://doi.org/10.5281/zenodo.25245604}{Can a response curve identify Q in the Quantum Key Equation?} Products and additive intervention.}
+\refline{4}{S. B. Hussain. \href{https://doi.org/10.5281/zenodo.25303251}{Counting collisions and ambiguous parameters in the Quantum Key Equation}.}
+\refline{5}{S. B. Hussain. \href{https://doi.org/10.5281/zenodo.25304887}{Six rounds of recursive fine-tuning with SpectraMind Q}. \source{artifacts/spectramind-q-recursive-labels-1.0/results/predictions.csv}{Predictions} and \source{artifacts/spectramind-q-recursive-labels-1.0/results/curves.csv}{scores}.}
+\refline{6}{S. B. Hussain. \source{papers/evidence-and-computation-2026/README.md}{Evidence and Computation}, papers 02 and 05, on recursive Gaussian sums and guarded resets respectively.}
+\refline{7}{R. D. Sorkin. \arx{gr-qc/9401003}{Quantum Mechanics as Quantum Measure Theory}.}
+\refline{8}{S. Gudder. \arx{1011.1694}{Hilbert Space Representations of Decoherence Functionals and Quantum Measures}. See also T. Benoist et al., \arx{1607.00162}{On entropy production of repeated quantum measurements I}.}
+\refline{9}{J. Haah. \arx{1806.10236}{Product Decomposition of Periodic Functions in Quantum Signal Processing}. Related Laurent-polynomial setting. The square polynomial calculation on p.~4 is given directly.}
+\refline{10}{Z. Li and J. Eisner. \href{https://aclanthology.org/D09-1005/}{First- and Second-Order Expectation Semirings with Applications to Minimum-Risk Training on Translation Forests}.}
+\refline{11}{E. Boros and A. Pr\'ekopa. \href{https://doi.org/10.1287/moor.14.2.317}{Closed Form Two-Sided Bounds for Probabilities that At Least r and Exactly r Out of n Events Occur}.}
+\refline{12}{J. Yang, F. Alajaji and G. Takahara. \arx{1401.5543}{Lower Bounds on the Probability of a Finite Union of Events}. The lower envelope in System 1 is the classical Dawson--Sankoff form by residue.}
+\refline{13}{P. Hyland, B. Follin and E. F. Bunn. \arx{0808.2403}{Phase Shift Sequences for an Adding Interferometer}.}
+\refline{14}{B. Alexeev, J. Cahill and D. G. Mixon. \arx{1110.3548}{Full Spark Frames}.}
+\refline{15}{P. D. Gr\"unwald and A. P. Dawid. \arx{math/0410076}{Game theory, maximum entropy, minimum discrepancy and robust Bayesian decision theory}.}
+\refline{16}{T. Rajba and S. W\k{a}sowicz. \arx{1407.3620}{Extremal measures with prescribed moments}.}
+\refline{17}{P. Zhang, L. Tang, W. Zhao, J.-Y. Cai and A. Li. \href{https://pages.cs.wisc.edu/~jyc/papers/label-cut.pdf}{Approximation and Hardness Results for Label Cut and Related Problems}.}
+}
+\note{The linked archive records identify the starting material. Literature checks were targeted. No historical priority or independent validation is claimed.}
+\end{document}

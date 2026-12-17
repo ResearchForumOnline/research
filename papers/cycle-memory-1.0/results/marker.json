@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "0": {
+      "00": 2042,
+      "10": 2054
+    },
+    "1": {
+      "01": 4096
+    },
+    "3": {
+      "11": 4096
+    },
+    "4": {
+      "00": 2111,
+      "10": 1985
+    }
+  },
+  "decoding": "Return zero if low bit is zero. Otherwise 01 -> 1, 11 -> 3. Extra count four aliases to zero."
+}

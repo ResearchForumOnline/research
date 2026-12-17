@@ -1,0 +1,54 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=24mm,bottom=24mm,left=24mm,right=24mm,headheight=15pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,graphicx,xcolor,fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,bookmarksnumbered=true]{hyperref}
+\definecolor{ink}{HTML}{152D40}
+\definecolor{accent}{HTML}{006D69}
+\definecolor{clay}{HTML}{924526}
+\definecolor{muted}{HTML}{485E70}
+\definecolor{wash}{HTML}{EAF4F2}
+\hypersetup{pdfauthor={Shafaet Brady Hussain},urlcolor=accent,linkcolor=accent,citecolor=accent}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancyhead[L]{\sffamily\bfseries\small\color{accent}RESEARCHFORUMONLINE\enspace/\enspace \seriesname}
+\fancyhead[R]{\sffamily\small\color{muted}WORKING PAPER\quad 1.0}
+\fancyfoot[L]{\sffamily\small\color{muted}Shafaet Brady Hussain\quad $\cdot$\quad 17 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\small\color{accent}\shortname\quad/\quad\thepage}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\parskip}{5.4pt plus 0.8pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\raggedbottom
+\newcommand{\titleblock}[2]{\phantomsection
+{\sffamily\bfseries\fontsize{27}{30}\selectfont\color{ink}#1\par}
+\vspace{3pt}{\large\sffamily\color{accent}#2\par}
+\vspace{6pt}{\sffamily\bfseries Shafaet Brady Hussain}\quad
+{\small\href{https://orcid.org/0009-0003-3420-7544}{ORCID 0009-0003-3420-7544}\quad$\cdot$\quad Independent research}\par
+{\color{accent}\hrule height 1pt}\vspace{5pt}}
+\newcommand{\pg}[2]{\clearpage\phantomsection\pdfbookmark[1]{#2}{p\thepage}
+{\sffamily\bfseries\small\color{accent}#1\par}
+{\sffamily\bfseries\fontsize{19}{22}\selectfont\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\minor}[1]{\par\vspace{3.5pt}{\large\bfseries\sffamily\color{ink}#1\par}\nopagebreak}
+\newcommand{\result}[1]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{9pt}\colorbox{wash}{\parbox{\dimexpr\linewidth-18pt}{\sffamily\color{ink}#1}}\endgroup\par\smallskip}
+\newcommand{\proofend}{\hfill$\square$}
+\newcommand{\lbl}[1]{\textbf{\color{accent}#1}}
+\newcommand{\note}[1]{{\small\color{muted}#1\par}}
+\newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\source}[2]{\href{https://github.com/ResearchForumOnline/research/blob/a39e9eabdfb2b7f8d9c96edde8985d3db0dde3d3/#1}{#2}}
+\newcommand{\home}{\href{https://github.com/ResearchForumOnline/research/tree/main/papers/cycle-memory-1.0}{Code, source files and numerical tables}}
+\newcommand{\lic}{\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}
+\newcommand{\quoteSBH}{{\large\itshape \textquotedblleft theory is good but non actionable theory is close to useless\textquotedblright}\par
+{\small\sffamily\color{muted}Shafaet Brady Hussain, research brief, 17 December 2026\par}}
+\newcommand{\ai}{\note{\textbf{Research record.} This working paper develops Shafaet Brady Hussain's prior work and research brief. OpenAI Codex assisted with literature searches, mathematical proposals, derivations, code, tests and drafting. The results have not had independent peer review. \lic.\quad\home.}}
+\newcommand{\refline}[2]{\par\hangindent=2em\noindent\makebox[2em][l]{\lbl{#1}}#2\par}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\br}[1]{\langle #1\rvert}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\figcap}[1]{\par{\small\color{muted}#1\par}}
+\newcommand{\barline}[4]{\par\noindent{\sffamily\small\makebox[35mm][l]{#1}\textcolor{#2}{\rule{#3mm}{6.5pt}}\hspace{4pt}#4}\par}
+
