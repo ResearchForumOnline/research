@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 72,
-    "manuscript-companion": 64,
+    "manuscript": 83,
+    "manuscript-companion": 179,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 315,
     "source-ledger": 5
   },
-  "file_count": 493,
+  "file_count": 619,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -2600,6 +2600,690 @@
       "license": "CC BY 4.0"
     },
     {
+      "path": "papers/cycle-memory-1.0/Binary-quantum-transfer.pdf",
+      "category": "manuscript-companion",
+      "bytes": 93285,
+      "sha256": "0e0c6bc80834d78fa208791f9b9fcde3e537406ecc79b394e4c7925e33176102",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1619,
+      "sha256": "9ffb021ee2e90f758f6d0311df3c709fcf8ca3ecc0b9e239fd07de2ce1ec4e7a",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/PROTOCOL.md",
+      "category": "manuscript",
+      "bytes": 3800,
+      "sha256": "00a11af8eba7bc1618576ccc15cf7fea2271d51522c6310adbfd9610373f8e36",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/Probability-and-quantum-mechanics.pdf",
+      "category": "manuscript-companion",
+      "bytes": 121246,
+      "sha256": "c90a45e3cf41a930fb2edd5b7da517e3cc13187e35e414129f61333098a21363",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/Quantum-counters.pdf",
+      "category": "manuscript-companion",
+      "bytes": 88374,
+      "sha256": "555581d990becad5794c8c0b395e51a55f449962bf80f44283e23d717e7113bc",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 5999,
+      "sha256": "d24702f4ca6bcf9f2d3d2faaf129da49d5a82f6885e54604fdf255f4b6d4ed53",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/SHA256SUMS",
+      "category": "manuscript-companion",
+      "bytes": 6125,
+      "sha256": "0ab7acba9fdcc743c77688f4e2799f80f1f8311032df9451d90dca7499044274",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/SOURCES.md",
+      "category": "manuscript",
+      "bytes": 4673,
+      "sha256": "18e8241ec0d45b1f6dcf0d7ce104ecc5c2afdd50eafbfc8b1609b6206b1127ce",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/Transfer-lab.html",
+      "category": "manuscript-companion",
+      "bytes": 10513,
+      "sha256": "4858725d240a48d1accf28d7166137e86ec85a3e3c2b8986754c8069a72d9a78",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/control.bin",
+      "category": "manuscript-companion",
+      "bytes": 4,
+      "sha256": "cc13e37d2daef213b8e750f3f65b8c0d41ac67481c838e4eefaa1e2a792c76b0",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/control.txt",
+      "category": "manuscript-companion",
+      "bytes": 36,
+      "sha256": "aae20b34b4057558c6275180c5b52a1f145d22c69624df41842672a0bc6af8b1",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/direct.qasm",
+      "category": "manuscript-companion",
+      "bytes": 176,
+      "sha256": "b48a76449cadf8d10da2cac53c84d1439e3894dcb11d1d678ae0d644dc95dd6f",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/fixed.qasm",
+      "category": "manuscript-companion",
+      "bytes": 1154,
+      "sha256": "907810663df38f60da91fa7c6de326c8e6c6b17b0a1f1121bca8713f771e0188",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/marker0.qasm",
+      "category": "manuscript-companion",
+      "bytes": 144,
+      "sha256": "34949befb31ba534127e3f6a978a0cf7d8450e5824862a7be3e6d767cb2266d9",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/marker1.qasm",
+      "category": "manuscript-companion",
+      "bytes": 160,
+      "sha256": "f1510cb0a2ebca052141db1298a219d44bbc160fb0c88d79377560b39aaeecaf",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/marker3.qasm",
+      "category": "manuscript-companion",
+      "bytes": 192,
+      "sha256": "b2c15b73d90467961992712407b9ec268f80f253aa15ae47c735680a042fe15c",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/marker4.qasm",
+      "category": "manuscript-companion",
+      "bytes": 208,
+      "sha256": "ca4816ab5365ff4d241aa62cdbbe4adf277f5441b14c787d2ad14ebfc775f662",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/switch.qasm",
+      "category": "manuscript-companion",
+      "bytes": 1152,
+      "sha256": "0d9aa2b68591ab68734b3c2e9530c07ff00930de9b7fb167fb1d267d6939617a",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/circuits/ticks.qasm",
+      "category": "manuscript-companion",
+      "bytes": 1152,
+      "sha256": "1883e09ba640589cfd78229e8d8a6c248958228deb04373afb1b007734043d88",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/challenges.py",
+      "category": "manuscript-companion",
+      "bytes": 3377,
+      "sha256": "5dd1240d7b00ede3a15949269ddc2f39a3cdb10e387b0d49336bf991a53b2e91",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/check-lab.cjs",
+      "category": "manuscript-companion",
+      "bytes": 1349,
+      "sha256": "3c5528ba929b580684c01637146214044d5d06def415206dda394baf0cba062e",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/clocks.py",
+      "category": "manuscript-companion",
+      "bytes": 5111,
+      "sha256": "95549a4ba15f12a241d1406191d2c9c2d9561b95887a1746cc4a1d96d50281bc",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/core.py",
+      "category": "manuscript-companion",
+      "bytes": 747,
+      "sha256": "9953978fe875e987597446d6e4c68e3f91e85dddea0e14a9f71ffe90f2adadfd",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/figure.py",
+      "category": "manuscript-companion",
+      "bytes": 2288,
+      "sha256": "c05998bd1ce4ad266425d9a6d3dfd4b8de4b0066dbd2471abd246c00feeb186e",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/gaussian.py",
+      "category": "manuscript-companion",
+      "bytes": 3960,
+      "sha256": "bf1a16157511eaea5cbc79813139959ff5833ed3e223f1f4b931a7d1b8e27e7a",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/guards.py",
+      "category": "manuscript-companion",
+      "bytes": 3836,
+      "sha256": "0a9c57581857022514287160d4cfabead6b6105cd54d50b2048abb501709b80c",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/inverse.py",
+      "category": "manuscript-companion",
+      "bytes": 3872,
+      "sha256": "9ba99b9dc517455906412b748b2bea64f10fb8b88bd6b66e9b88f843a9216b59",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/marker.py",
+      "category": "manuscript-companion",
+      "bytes": 1154,
+      "sha256": "d7196e272e0b245bc023adfe1c76fbce18e39118d53c720ae63177b1d50c198f",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/plan.py",
+      "category": "manuscript-companion",
+      "bytes": 2294,
+      "sha256": "9ba24f0c92d15401af420a046999176926047b3ace4be0219bd4c3f333d924d6",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/qasm_check.py",
+      "category": "manuscript-companion",
+      "bytes": 1332,
+      "sha256": "7d9ed67f7072bfc8c7e78b3657a82a99c971d98b176c07bd53650aaca8056f3e",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/quantum.py",
+      "category": "manuscript-companion",
+      "bytes": 5345,
+      "sha256": "13e2e3fe9980430bf496b04c016c4b1d64369b7e8a39ea2657aa737a57b16680",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/snapshot.py",
+      "category": "manuscript-companion",
+      "bytes": 2385,
+      "sha256": "01ce397f71f2f4ffc97cd72e5d2b56cfda1fadbc30cb9557fff2118d1aa1de32",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/synthesis.py",
+      "category": "manuscript-companion",
+      "bytes": 1650,
+      "sha256": "b5f6d0e844c1461f2e72c93cc1d4f7b72b0f72354ee0b324a7f7be68e730cd94",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/wall.py",
+      "category": "manuscript-companion",
+      "bytes": 5751,
+      "sha256": "c648ea78a5184a776318671959138bedb7a50ab86796c94f2901f740922454fd",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/code/wraps.py",
+      "category": "manuscript-companion",
+      "bytes": 4474,
+      "sha256": "20894e805f8a67bcd5b7efe45f40002f8ca7aea130de5e35554d9ec186631182",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/inputs/NOTICE.txt",
+      "category": "manuscript-companion",
+      "bytes": 1373,
+      "sha256": "027773a78d9ed00b3e95c6cdd8e8ba3983a0ad8dadf89361eae3971d504c8879",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/inputs/curves.csv",
+      "category": "manuscript-companion",
+      "bytes": 7197,
+      "sha256": "411cc619d93450ddd3073b4a3c53673dfdc90121e219e67d85063ee2e6c9d912",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/inputs/predictions.csv",
+      "category": "manuscript-companion",
+      "bytes": 155763,
+      "sha256": "28e204b671bd80e22c2ea500c2a65bac7547f405cae67609dbcc13d8c69d9e8b",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/requirements-sdk.txt",
+      "category": "manuscript-companion",
+      "bytes": 74,
+      "sha256": "14ccccee9158851f372f9c902a168f97163c7ad6a3ea62d8581aafbbd037424e",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/archive.csv",
+      "category": "manuscript-companion",
+      "bytes": 2591,
+      "sha256": "00706536c59a2342cdc4e028a40810dce433220f966bd8153e29c732ea8aef33",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/clock.csv",
+      "category": "manuscript-companion",
+      "bytes": 571060,
+      "sha256": "e114752a385c048a20fd0f4849505b54256b14fbfc8695b061153dee19f27664",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/clock_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 469,
+      "sha256": "e4a4f1b0aa100c35ba20e866d7ff0db0eb37ba98c2583380f0e4ee9b8000d824",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/design.csv",
+      "category": "manuscript-companion",
+      "bytes": 1149,
+      "sha256": "a0a645edf8b2739c711b82b35d371ff06062a91e6812ab20e7ee0fe4d31158c8",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/erasures.csv",
+      "category": "manuscript-companion",
+      "bytes": 449,
+      "sha256": "b02a0aba54dfce8abc6e69c8aefd11792aa9bc19099f3265faa69dd9c94ea225",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/extra.json",
+      "category": "manuscript-companion",
+      "bytes": 135,
+      "sha256": "8fb7dab397416d4b1f5b982955e7a581f5006a5e0fc3990cd776678592f6c45f",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/gaussian.csv",
+      "category": "manuscript-companion",
+      "bytes": 69011,
+      "sha256": "a04699883e84e4dfd1cb2a3ec821065433cfafac35cf65955e7041dc54e367d9",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/gaussian_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 597,
+      "sha256": "65e70c62856dd4ebeded890618ff6c9bb296970d2dbc2873dd2861a27ca79474",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/guard.csv",
+      "category": "manuscript-companion",
+      "bytes": 12597,
+      "sha256": "d7fc5668ca4993d84c585d04562f5d97403f8f9b5e691964509152a2a43d1049",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/guard_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 299,
+      "sha256": "923a9759565d63aa3427e48575f04c975422b6e0d58d022d0fcbc76854fb5e41",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/inverse_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 305,
+      "sha256": "6620909a53b4ecbffd2bfdca8305a6879f367604e991b2116a3cc84c13764c12",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/marker.json",
+      "category": "manuscript-companion",
+      "bytes": 308,
+      "sha256": "ddcb511661eee477f2aede595fdb30e9c02d18de56a0ec8fb5b0a388f0a50c37",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/noise_snapshot.csv",
+      "category": "manuscript-companion",
+      "bytes": 1727,
+      "sha256": "ee9a21d92ae0eb422fe7e144b8e41c573e8714414ec76e6044f86af15ec388ff",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/paired.csv",
+      "category": "manuscript-companion",
+      "bytes": 509,
+      "sha256": "fd43268b6a480348cbdc6e92339aa7d1be63e7484a914ec7723a84237178b189",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/period.csv",
+      "category": "manuscript-companion",
+      "bytes": 84,
+      "sha256": "5b4859a185860034a0ad7cb0aba31fda3faced1e4666e57632da300e5409e2bf",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/phase.csv",
+      "category": "manuscript-companion",
+      "bytes": 670053,
+      "sha256": "e7d1489a77c5ca00aa473626ea9c17a717a4b5ce6d730d7bf7fea567b548f137",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/planner.csv",
+      "category": "manuscript-companion",
+      "bytes": 109710,
+      "sha256": "208a01825f722ecca350baf96bff87435d0ea59250d4b0ddbf521696522860a3",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/planner_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 269,
+      "sha256": "a33dce46f382396b083c982970c7a405b5cbbefc76c4c1c337f7d6a4d66d1e4f",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/qasm_check.json",
+      "category": "manuscript-companion",
+      "bytes": 1020,
+      "sha256": "02a14a8e64a51d4d469b7dfd67498f7b2ff508045da28f74d2724d16e91bc941",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/quantum_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 1519,
+      "sha256": "b7a69545eaea64985cd5b4b669c888955fc3cf0403fc05046d46af85ad7eb5a2",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/snapshot_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 539,
+      "sha256": "62e39abd4f4813a641c4dab02401fc17b37231006fa786cfd4454e3816130910",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/split.csv",
+      "category": "manuscript-companion",
+      "bytes": 265,
+      "sha256": "29947bd07ae7c11962f1424c72df21e0f1de93e47557189891f4f6c1e2b866d0",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/synthesis.json",
+      "category": "manuscript-companion",
+      "bytes": 94,
+      "sha256": "b398a768c1f2384a503c3c006a1025711a7a9a303cd3a66caccebd273bfe9f51",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/wall_grid.csv",
+      "category": "manuscript-companion",
+      "bytes": 24494,
+      "sha256": "96f222391ea44b4a45e36039750287e6f808bbd553ee30b6166a913fdbcf2e18",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/wall_noise.csv",
+      "category": "manuscript-companion",
+      "bytes": 632,
+      "sha256": "ef04617e53dd6b22e18bce8c6c6fbf61a2b1f5bab3f831142ba2beb99ec6425a",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/wall_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 398,
+      "sha256": "655245848f8872d14d4b73b9e2515fe68dc01cd908ed879a0f1694919b7492a0",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/words.csv",
+      "category": "manuscript-companion",
+      "bytes": 1220,
+      "sha256": "a26a8b418bf102c7f23d59b0843fad59f7c50bb1deccd3dfb93bbfd2e61e5ef6",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/wrap_summary.json",
+      "category": "manuscript-companion",
+      "bytes": 460,
+      "sha256": "21b71cfba14f75d96f59501ad925b13e22a0bb329cc3dd0fe3a28acf0d27914f",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/results/wraps.csv",
+      "category": "manuscript-companion",
+      "bytes": 87975,
+      "sha256": "93b1cb1501574ea4e366cd78fe36c9c119f245affcd6004cecdc1ede61387a9d",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/run.py",
+      "category": "manuscript-companion",
+      "bytes": 1336,
+      "sha256": "5d30b0b7831d0524aa023c3e2d08ae8b7cf7b693b5b48721dffab9387d4bc86f",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/tex/arrival.pdf",
+      "category": "manuscript-companion",
+      "bytes": 9613,
+      "sha256": "5c2aa468bcd94385c22f4c9f54aba75ccec77445ff152e68ff465b5e2bb8e5f4",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/tex/clocks.tex",
+      "category": "manuscript-companion",
+      "bytes": 19783,
+      "sha256": "9f58bf717a41e719a54a2ebfad72cdb861b7dbcc52e2c1a74b7e915c691605d5",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/tex/overlap.pdf",
+      "category": "manuscript-companion",
+      "bytes": 4265,
+      "sha256": "9c62b70373002459aebf188def2435e192652b006950ec5979d953df0844e7c3",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/tex/returns.tex",
+      "category": "manuscript-companion",
+      "bytes": 37563,
+      "sha256": "b83a20a497b0392d920f9dc6e73ce17608683f3f6ec584ed12084391d4cf103e",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/tex/style.tex",
+      "category": "manuscript-companion",
+      "bytes": 3690,
+      "sha256": "2c13bc974bdad0788a5dd2fed4da78957e8f0db943378c45c17c2550011f7018",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/tex/wall.tex",
+      "category": "manuscript-companion",
+      "bytes": 15974,
+      "sha256": "194024ba354e11aa0c7ee8c2c750c76df4ef38de8b2770b7719e8120f63bd00f",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/cycle-memory-1.0/verify.py",
+      "category": "manuscript-companion",
+      "bytes": 888,
+      "sha256": "70f319be296594cc483d8f4c3d0082cf84fcf8081c02d17565223654a0e175e8",
+      "nearby_notices": [
+        "papers/cycle-memory-1.0/LICENSE.md"
+      ]
+    },
+    {
       "path": "papers/cymatics-zero-platform-evaluation-1.0.md",
       "category": "manuscript",
       "bytes": 13248,
@@ -3625,6 +4309,456 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-09-27",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/ARCHIVE.sha256",
+      "category": "manuscript-companion",
+      "bytes": 89,
+      "sha256": "2360fe281db4573adfdb66f68e0b278c4d8931c9f4aacd4a8894b08a4c15c713",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/BALANCE.md",
+      "category": "manuscript",
+      "bytes": 1021,
+      "sha256": "6b682249e4257ab79a2f6162148db1bd5f3e56889fc9da53df03f3d92ebbeed1",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/DIAGNOSTICS.md",
+      "category": "manuscript",
+      "bytes": 2869,
+      "sha256": "14c26e4581d1dbcb4ac61d4ffd20a46380d6c408e738a1127c8bcd1f3fccd17e",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/ISOLATED.md",
+      "category": "manuscript",
+      "bytes": 1962,
+      "sha256": "34083a330fa070cd4590b07534adbedb94c53e2b83051dd8f2ec6ac4094f61d6",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1658,
+      "sha256": "fa87fb07e2282c067b602f2944649d2fe3bb3b8aa824af633a4bac4f69b5fc53",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/PILOT.md",
+      "category": "manuscript",
+      "bytes": 1029,
+      "sha256": "2b0f1e92177cfbe2cecf4310f113e574d1799e876d3212399cefc265081fa77e",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/PROTOCOL.md",
+      "category": "manuscript",
+      "bytes": 3850,
+      "sha256": "8c99c719dccc38abb4e3052f0e6cc59dcc96497c9dd0847d02e018dc2956d848",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 6795,
+      "sha256": "4048b58bde8d927f8599df37b437f656df9f9aca1bdd38b337ed36bead8bbbfa",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/Tuna-9-explorer.html",
+      "category": "manuscript-companion",
+      "bytes": 18565,
+      "sha256": "eb72ffd094581ee6a386bb0480923767bfd64361bb6d457b0862c75bd435c948",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/Tuna-9-replication.zip",
+      "category": "manuscript-companion",
+      "bytes": 456585,
+      "sha256": "f6f5c64b2a41bdcd8cef0b00be9b1a4ba8843a156e98c8e277aedd764302e899",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/Tuna-9-transfer.pdf",
+      "category": "manuscript-companion",
+      "bytes": 98458,
+      "sha256": "f60204c915143efee0ab31c63ae45201148cedeff1de971fccee90c356724493",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/analyze.py",
+      "category": "manuscript-companion",
+      "bytes": 9425,
+      "sha256": "917ecccad593c3cd067f72484b42c309d36eb848a46d4731547ae9d88288f94b",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/balance.py",
+      "category": "manuscript-companion",
+      "bytes": 859,
+      "sha256": "ff1566e006e47e63aa3cdbcc60f8607f47b3e9d7736f35d80738f206cd9a27f9",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/basis.json",
+      "category": "manuscript-companion",
+      "bytes": 752,
+      "sha256": "ea680123e6112c65a26cca3998ae565a6f5e6be549b5ffb7ab7f57557c3a0697",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/basis.py",
+      "category": "manuscript-companion",
+      "bytes": 965,
+      "sha256": "5c1a3379472aed23f728e2f45bc20f4b9d2666db8163ff487cdadc7446daf565",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/batch.py",
+      "category": "manuscript-companion",
+      "bytes": 3812,
+      "sha256": "74d3f6839e990061213ebc8fce7ce2cb7a8c630d4aa1bde39c48e90ca7827840",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/check-view.cjs",
+      "category": "manuscript-companion",
+      "bytes": 1542,
+      "sha256": "d8a7482e2a7baa96d211c3ebbd3463824a6531cfbc53053176fa7d1a00ae9a49",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/check_circuits.py",
+      "category": "manuscript-companion",
+      "bytes": 2461,
+      "sha256": "cc09bc800262eb1c63c63d669b8417247d0b6e540ba5091fbfbf4d4016284b84",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/check_cut.py",
+      "category": "manuscript-companion",
+      "bytes": 2476,
+      "sha256": "79084b87ce0dc1320f0594f0560fbb31bfc5ffbcf18fa96dfab041fd9249bf1c",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/collect.py",
+      "category": "manuscript-companion",
+      "bytes": 1736,
+      "sha256": "c0c074402bb2696017cc80107c56d79424a91cfc05bf315497196751c393d281",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/data/provenance.json",
+      "category": "manuscript-companion",
+      "bytes": 42378,
+      "sha256": "7de1270b3af2f4e83613692a6708873f955c41f2c8d4482b0b244023f04c708a",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/design.py",
+      "category": "manuscript-companion",
+      "bytes": 7020,
+      "sha256": "b3a810c0885e0158e68c21af0eba23a8b8e8be855bc971a1ce373f662a395dc5",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/diagnostics.py",
+      "category": "manuscript-companion",
+      "bytes": 1179,
+      "sha256": "549f4b1375d6259a0abaddcd4c35dbe154523dcbf14513338195ccd02d7df5b7",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/figures.py",
+      "category": "manuscript-companion",
+      "bytes": 2770,
+      "sha256": "d75f0c0dcbdc0ef92f7240f339e026b7a6fd03bf24b726f78cdab05c83ba3396",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/ideal.json",
+      "category": "manuscript-companion",
+      "bytes": 6279,
+      "sha256": "a9076c643bacbfd8c28b93928c726564c5d9dc0f2d72de342bcb1c413b933d78",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/isolated.json",
+      "category": "manuscript-companion",
+      "bytes": 11125,
+      "sha256": "95ae8f5d50cda34136ef6ec9f02f8d6e790a28d495e76d95debb692873e3d6f7",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/isolated.py",
+      "category": "manuscript-companion",
+      "bytes": 1561,
+      "sha256": "e3e231557b9ffca22ec968035c46994eaa5e02525859d38e05a4aba71d204880",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/manifest.json",
+      "category": "manuscript-companion",
+      "bytes": 17941,
+      "sha256": "1869c63c2be9e039fe7a7127ff17b93c0eb78f651795d9f696b2ab7aa8eba9ea",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/primary-manifest.json",
+      "category": "manuscript-companion",
+      "bytes": 3333,
+      "sha256": "ca4bf019365bc53fa6117b441f3879162811ee66ce68906d59e928a5490f3017",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/provenance.py",
+      "category": "manuscript-companion",
+      "bytes": 2080,
+      "sha256": "4011b6862d8a1c6ee540a2eb6b26da8937167e6c324df6aa01cedf77d3b4c5bb",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/requirements.txt",
+      "category": "manuscript-companion",
+      "bytes": 195,
+      "sha256": "101817db97d911a344a0a93b7f5f7e51ab3e88a374f71eb196b26f9576d22326",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/submit.py",
+      "category": "manuscript-companion",
+      "bytes": 2522,
+      "sha256": "6616824ca0d123b564ddfcf891ab51f0a3527577a294c811ede0ac64d834e674",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/axis.csv",
+      "category": "manuscript-companion",
+      "bytes": 243,
+      "sha256": "f5bf2a4cdc256d8d882c831df0df248df73911707f822610d69bee80e0aea314",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/basis.csv",
+      "category": "manuscript-companion",
+      "bytes": 1367,
+      "sha256": "a6704caf18ab4296bdc424f07afeb4b5f0fe1efd44eeb04e58183344eb8dae07",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/blocks.csv",
+      "category": "manuscript-companion",
+      "bytes": 575,
+      "sha256": "cefca2dcd529c84caa1de038a949e557d9ae71e676f0fb267bab611a59b7da2f",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/contrasts.csv",
+      "category": "manuscript-companion",
+      "bytes": 916,
+      "sha256": "4998f7c6689d9a177940671ffd1843b5e352f36316eb5e72c87ee07f8c640f1d",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/edges.csv",
+      "category": "manuscript-companion",
+      "bytes": 12899,
+      "sha256": "6909165f42bece0229536e960f8a214851b66629d9f4a8e46acba7f64cde2f7b",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/isolated.csv",
+      "category": "manuscript-companion",
+      "bytes": 249,
+      "sha256": "a9415d55b295a1c1f9528e2048268e482358d8be6ec0a8b70dca939deeceffa9",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/isolated_differences.csv",
+      "category": "manuscript-companion",
+      "bytes": 618,
+      "sha256": "9c52faa2e26e83964310b2efc1f10742db61ac3dfabe5ec166e04f3e2bbd8fff",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/jobs.csv",
+      "category": "manuscript-companion",
+      "bytes": 9347,
+      "sha256": "c51bf724a924d75d80d2fae97de5fe3b4c24837e37a2b8c2382c110e1abfdc15",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/prefixes.csv",
+      "category": "manuscript-companion",
+      "bytes": 288,
+      "sha256": "13cc5935ccbfd8095ae00b0e8b8de9c7815346f62acd78685bc247003ed05b29",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/primary.csv",
+      "category": "manuscript-companion",
+      "bytes": 232,
+      "sha256": "09941b4beb5f35bac01bab496886b2d131854358b89032dd77b397fc02c1e147",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/probes.csv",
+      "category": "manuscript-companion",
+      "bytes": 491,
+      "sha256": "9b134a408f64b706bb11cd977e1a15637ffbf939b71a957162a46c26c8f77120",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/probes_complement.csv",
+      "category": "manuscript-companion",
+      "bytes": 462,
+      "sha256": "7165fcdf8c0c247e98505ea0656e3342c478d36006e8a2f13aec2cb2709a6373",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/probes_initial.csv",
+      "category": "manuscript-companion",
+      "bytes": 459,
+      "sha256": "ddcb51d312d60d2204291ecdf71ac8476699d8d36105574926c955a8d5171a6b",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/ranks.csv",
+      "category": "manuscript-companion",
+      "bytes": 19352,
+      "sha256": "5a1236b50776837c18f171b24faa0edd3dc021d7c9719c4914ccb9607be65853",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/tables/sensitivity.csv",
+      "category": "manuscript-companion",
+      "bytes": 732,
+      "sha256": "82e9b3f21f97f39edfcc40551c461068ed10a1b3865378b9ae8c7431cee55a90",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/verify.py",
+      "category": "manuscript-companion",
+      "bytes": 4813,
+      "sha256": "a39513c07c018328b295f487fb6d879abe9b4facf9914f4fda9956f854ad27f2",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/viewer.py",
+      "category": "manuscript-companion",
+      "bytes": 792,
+      "sha256": "e666053d2db59659fdc15d27be31a250951f36263110835db105bd9f47475909",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-transfer-1.0/viewer.template",
+      "category": "manuscript-companion",
+      "bytes": 9859,
+      "sha256": "efce1c69a490f7ebc820b7b682188c473520a3b1a1193fba44f693e48e2453f9",
+      "nearby_notices": [
+        "papers/tuna9-transfer-1.0/LICENSE.md"
+      ]
     },
     {
       "path": "papers/two-wrapping-keys-and-srtp-1.0.md",
