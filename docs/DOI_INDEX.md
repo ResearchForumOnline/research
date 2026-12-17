@@ -1,8 +1,14 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty-one works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
+
+## Quantum hardware experiments
+
+| Working paper | Replication files | Archived version |
+| --- | --- | --- |
+| [Testing a ZBA changing wall on Tuna-9](../papers/tuna9-transfer-1.0/) | [Counts and scripts](../papers/tuna9-transfer-1.0/Tuna-9-replication.zip) · [Tables](../papers/tuna9-transfer-1.0/tables/) | 17 Dec 2026 · [10.5281/zenodo.25349630](https://doi.org/10.5281/zenodo.25349630) |
 
 ## Probability and quantum control
 

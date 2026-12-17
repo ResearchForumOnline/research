@@ -6,7 +6,7 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 ## Quantum hardware · 17 December 2026
 
-[Testing a ZBA changing wall on Tuna-9](papers/tuna9-transfer-1.0/) · [Paper](papers/tuna9-transfer-1.0/Tuna-9-transfer.pdf) · [Replication archive](papers/tuna9-transfer-1.0/Tuna-9-replication.zip)
+[Testing a ZBA changing wall on Tuna-9](papers/tuna9-transfer-1.0/) · [Paper](papers/tuna9-transfer-1.0/Tuna-9-transfer.pdf) · [Replication archive](papers/tuna9-transfer-1.0/Tuna-9-replication.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25349630) · [Academia.edu](https://www.academia.edu/184248976/Testing_a_ZBA_changing_wall_on_Tuna_9)
 
 On QuTech’s nine-qubit processor, the version with four CZ gates retained a midpoint and delivered 56.89% of the time in the concurrent test. The four-interval wall reached 48.43%, the fixed barrier 42.51% and the direct circuit 72.29%. The paper also compares five implementations on two selected connections. These are gate-encoded experiments. The earlier simulation appears below.
 
