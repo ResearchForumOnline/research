@@ -1,8 +1,14 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all nineteen works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
+
+## Probability and quantum control
+
+| Collection | Replication files | Archived version |
+| --- | --- | --- |
+| [Cycle memory in probability, quantum mechanics and control](../papers/cycle-memory-1.0/) gathers three papers on probability, binary transfer and quantum counters. | [Circuits](../papers/cycle-memory-1.0/circuits/) · [Tests](../papers/cycle-memory-1.0/code/) · [Results](../papers/cycle-memory-1.0/results/) | 17 Dec 2026 · [10.5281/zenodo.25341807](https://doi.org/10.5281/zenodo.25341807) |
 
 ## Language model evaluation
 

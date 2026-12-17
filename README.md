@@ -6,7 +6,7 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 ## Cycle memory and quantum control · 17 December 2026
 
-[Three working papers, calculator and replay files](papers/cycle-memory-1.0/) · [Binary transfer](papers/cycle-memory-1.0/Binary-quantum-transfer.pdf) · [Probability and quantum mechanics](papers/cycle-memory-1.0/Probability-and-quantum-mechanics.pdf) · [Quantum counters](papers/cycle-memory-1.0/Quantum-counters.pdf)
+[Three working papers, calculator and replay files](papers/cycle-memory-1.0/) · [Binary transfer](papers/cycle-memory-1.0/Binary-quantum-transfer.pdf) · [Probability and quantum mechanics](papers/cycle-memory-1.0/Probability-and-quantum-mechanics.pdf) · [Quantum counters](papers/cycle-memory-1.0/Quantum-counters.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25341807)
 
 In an ideal three-site model, a fixed middle energy of either sign caps arrival at 75%. Four timed intervals give perfect transfer under the same binary constraint. With historical device noise simulated across eight layouts, switching averages 82.67% arrival against 62.59% for the fixed schedule. A direct circuit gives 91.60% when only the endpoint is required. No physical processor was run.
 
