@@ -1,0 +1,5 @@
+# Completing the phase-probe grid
+
+After examining c, d and e the unequal placement of signed states was consequential. In those jobs the pilot-selected edges 0-1 and 2-5 carried only +Z, -X and -Y. The other two edges carried -Z, +X and +Y. Within each edge and state the methods were balanced, but state sign and placement were confounded.
+
+Before running any complementary job we fixed the following additional check. Use new batches g, h and j with the same arm locations and input axes as c, d and e respectively. Reverse only the sign of the input and update the analyzer accordingly. Use the same 2048 shots per job. Preserve the original and supplementary results separately. Also combine both phases with equal weights, so each exact state occurs on every physical edge with every method. This removes the imbalance in hardware location. The new observations occur later in time, so phase and temporal drift remain possible confounders. All phase scores are diagnostic. They cannot change the primary win rule.

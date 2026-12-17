@@ -1,0 +1,8 @@
+numpy==2.3.5
+scipy==1.18.1
+qiskit==2.6.3
+opensquirrel==1.0.0
+libqasm==1.7.0
+reportlab==4.4.9
+# Optional. Needed only by online job submission, collection and provenance.
+# quantuminspire==4.2.0

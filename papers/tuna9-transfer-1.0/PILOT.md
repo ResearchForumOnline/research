@@ -1,0 +1,5 @@
+# Pilot-driven sensitivity checks
+
+Added after job 1876701 and before examining treatment measurements. Under the documented MSB-first convention, the X pattern on bits 0,2,3,7 produced 2/2048 ones on bit 3. Bit 8 read one 714 times when prepared zero. Only directed assignments on the two perimeter connections (0,1) and (2,5) had less than ten percent error on both tested bits. The pilot checked only a single input per bit. These are selected diagnostic connections, never a replacement for the all-edge results. Check both directions together on these two edges and also remove each edge in turn. No readout correction.
+
+Run a follow-up group of four independent 2048-shot jobs: empty, all excited, 0/3/5/8 excited, and the complement. Report marginal one rates and balanced preparations with the other qubits in different states. These measurements cannot separate preparation, X gate, thermal and assignment errors. Do not infer why a qubit responded poorly. Any association with time or neighbor context is exploratory.

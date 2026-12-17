@@ -1,0 +1,43 @@
+{
+  "r0": {
+    "excite": [],
+    "shots": 2048,
+    "sha256": "64a3cda83c7df81843fe32db2be5cebee66ae3c02a2b1d8bf4379e872db2a0ec"
+  },
+  "r1": {
+    "excite": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "shots": 2048,
+    "sha256": "4217ae42f26e3def48f4f7b09729387cec97d6bfad6ca1b53b6b23050d953304"
+  },
+  "r2": {
+    "excite": [
+      0,
+      3,
+      5,
+      8
+    ],
+    "shots": 2048,
+    "sha256": "81f6989b04b3bd4afb15b17cabb1f63a9dccfae98cc5fe7161cbd06b1386f41c"
+  },
+  "r3": {
+    "excite": [
+      1,
+      2,
+      4,
+      6,
+      7
+    ],
+    "shots": 2048,
+    "sha256": "fb8cbfcc96b1aa668e701d5ba8501f665ab503c5a7aaaa9bf4a616ef3de31d98"
+  }
+}

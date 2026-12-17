@@ -4,6 +4,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+## Quantum hardware · 17 December 2026
+
+[Testing a ZBA changing wall on Tuna-9](papers/tuna9-transfer-1.0/) · [Paper](papers/tuna9-transfer-1.0/Tuna-9-transfer.pdf) · [Replication archive](papers/tuna9-transfer-1.0/Tuna-9-replication.zip)
+
+On QuTech’s nine-qubit processor, the version with four CZ gates retained a midpoint and delivered 56.89% of the time in the concurrent test. The four-interval wall reached 48.43%, the fixed barrier 42.51% and the direct circuit 72.29%. The paper also compares five implementations on two selected connections. These are gate-encoded experiments. The earlier simulation appears below.
+
 ## Cycle memory and quantum control · 17 December 2026
 
 [Three working papers, calculator and replay files](papers/cycle-memory-1.0/) · [Binary transfer](papers/cycle-memory-1.0/Binary-quantum-transfer.pdf) · [Probability and quantum mechanics](papers/cycle-memory-1.0/Probability-and-quantum-mechanics.pdf) · [Quantum counters](papers/cycle-memory-1.0/Quantum-counters.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25341807)

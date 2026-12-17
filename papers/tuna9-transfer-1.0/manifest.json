@@ -1,0 +1,1282 @@
+{
+  "a0": {
+    "arms": [
+      "wall",
+      "direct",
+      "fixed+",
+      "pair"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "1803975cc3e307eba2dae92714c3ea128114f9c4f8805686cc9b453fe55adc25"
+  },
+  "a1": {
+    "arms": [
+      "direct",
+      "pair",
+      "wall",
+      "fixed+"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "d99c557c522c06cf83102c775b9b3d980ba9e9ecff1d86cad0f4cab13239d2e2"
+  },
+  "a2": {
+    "arms": [
+      "pair",
+      "fixed+",
+      "direct",
+      "wall"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "c84ee76cd7ff4509bb684eefa5afb85434ac9eccdf05301eecee4a32fbb8a34e"
+  },
+  "a3": {
+    "arms": [
+      "fixed+",
+      "wall",
+      "pair",
+      "direct"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "90fbf3bfaabacdd02c735ecbecd1c10f00db1090e92ca87cc970e62f645700ac"
+  },
+  "b0": {
+    "arms": [
+      "pair",
+      "fixed-",
+      "direct",
+      "wall"
+    ],
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "4d8f967ea0ad7d37546fea29a5b196957712cd73dab7387209b4691c58398e9d"
+  },
+  "b1": {
+    "arms": [
+      "fixed-",
+      "wall",
+      "pair",
+      "direct"
+    ],
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "d07764e72a980c7d02412c9d330e34fa71f80f0f42bd4ab92c5745859a46d3b7"
+  },
+  "b2": {
+    "arms": [
+      "wall",
+      "direct",
+      "fixed-",
+      "pair"
+    ],
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "fb6145db60a30a9a560c304d6c2f1a8337969374282dfd6efafd5eddc29b8a23"
+  },
+  "b3": {
+    "arms": [
+      "direct",
+      "pair",
+      "wall",
+      "fixed-"
+    ],
+    "edges": [
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "state": "z+",
+    "shots": 4096,
+    "sha256": "76f00d9cac2c55eb24b5d5f8f5b39fb5adedfe5a2b79e0f279ef61067698fb4d"
+  },
+  "c0": {
+    "arms": [
+      "pair",
+      "direct",
+      "peak+",
+      "wall"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z+",
+      "z-",
+      "x+",
+      "x-"
+    ],
+    "shots": 2048,
+    "sha256": "e50d99e322bbb60f4738ed58e14363bc363ece5e234a7cd1dca29b3a56e3bb30"
+  },
+  "c1": {
+    "arms": [
+      "direct",
+      "wall",
+      "pair",
+      "peak+"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z+",
+      "z-",
+      "x+",
+      "x-"
+    ],
+    "shots": 2048,
+    "sha256": "94e1b11d0fbbf41cd6542a773abe7fcc9979d49fefd7b613146fb089e4c3d213"
+  },
+  "c2": {
+    "arms": [
+      "wall",
+      "peak+",
+      "direct",
+      "pair"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z+",
+      "z-",
+      "x+",
+      "x-"
+    ],
+    "shots": 2048,
+    "sha256": "ebc8a9b6f5974d6a98d2f72fd6c32766178874856062ccb102ecfbfbb232ac17"
+  },
+  "c3": {
+    "arms": [
+      "peak+",
+      "pair",
+      "wall",
+      "direct"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z+",
+      "z-",
+      "x+",
+      "x-"
+    ],
+    "shots": 2048,
+    "sha256": "d9025f448f5244b8bef2a6ffe5d4a10b6012e22c4f8c199d072c0fe23facf15e"
+  },
+  "d0": {
+    "arms": [
+      "direct",
+      "wall",
+      "pair",
+      "peak+"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x-",
+      "x+",
+      "y+",
+      "y-"
+    ],
+    "shots": 2048,
+    "sha256": "d234f45400fb740b7bada2524bc3d8944ef4ba35adc3945699bfb36129841c30"
+  },
+  "d1": {
+    "arms": [
+      "wall",
+      "peak+",
+      "direct",
+      "pair"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x-",
+      "x+",
+      "y+",
+      "y-"
+    ],
+    "shots": 2048,
+    "sha256": "e96e36fddf975ff0d1e1f0eeec618dff131dda08f08f8c5f89a85e0429a07d3f"
+  },
+  "d2": {
+    "arms": [
+      "peak+",
+      "pair",
+      "wall",
+      "direct"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x-",
+      "x+",
+      "y+",
+      "y-"
+    ],
+    "shots": 2048,
+    "sha256": "27f794795f002767d2c23eb2e624a7f0a766584602e9bd8bed6ff9b6dd933ca5"
+  },
+  "d3": {
+    "arms": [
+      "pair",
+      "direct",
+      "peak+",
+      "wall"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x-",
+      "x+",
+      "y+",
+      "y-"
+    ],
+    "shots": 2048,
+    "sha256": "d72d4ce2b5774b2b17505c3ae5f5b4dc2e421ba29011af24b093a4f498a1bd59"
+  },
+  "e0": {
+    "arms": [
+      "wall",
+      "peak+",
+      "direct",
+      "pair"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y-",
+      "y+",
+      "z-",
+      "z+"
+    ],
+    "shots": 2048,
+    "sha256": "13bdc3c59df15890b46afbd143ccdea3a4b0b33e549b6e91a7a3c22809930eb6"
+  },
+  "e1": {
+    "arms": [
+      "peak+",
+      "pair",
+      "wall",
+      "direct"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y-",
+      "y+",
+      "z-",
+      "z+"
+    ],
+    "shots": 2048,
+    "sha256": "3e4456bd7be2a7299773faf95cd76291ab2de0e1f9a91c8271f7c7c6729104db"
+  },
+  "e2": {
+    "arms": [
+      "pair",
+      "direct",
+      "peak+",
+      "wall"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y-",
+      "y+",
+      "z-",
+      "z+"
+    ],
+    "shots": 2048,
+    "sha256": "635df1ee0b6bd60241a3bb853bb08bd4856c70d5bfa31dfb262a5ba293ab343c"
+  },
+  "e3": {
+    "arms": [
+      "direct",
+      "wall",
+      "pair",
+      "peak+"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y-",
+      "y+",
+      "z-",
+      "z+"
+    ],
+    "shots": 2048,
+    "sha256": "dd7e62b7465d0c29d34e389f982cb6dbc8a66df78ec1ce02676425a49e867f91"
+  },
+  "p0": {
+    "arms": [
+      "one",
+      "mid",
+      "two",
+      "three"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "9b35c6187d3491b0c6d42d59f22862a32bea709113d39a837cbce4f66cf34b3e"
+  },
+  "p1": {
+    "arms": [
+      "mid",
+      "three",
+      "one",
+      "two"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "5e207d79773f08cef19a1a21fc62eec0391ecafc78e3f7be477b543b51f35c76"
+  },
+  "p2": {
+    "arms": [
+      "three",
+      "two",
+      "mid",
+      "one"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "91214d8c2fb076bc8268bbb0c5868af8ae5823e91c9755bb3d3318886092233b"
+  },
+  "p3": {
+    "arms": [
+      "two",
+      "one",
+      "three",
+      "mid"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "0457f5a8b034a043ff52d805212126cf91266daf9d90be6056a7759c832df654"
+  },
+  "f0": {
+    "arms": [
+      "same20",
+      "same110",
+      "diff180",
+      "diff90"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "dfda10c99b69137a301057d9a4e5e2f80a560862c74e3ff29f96404136204f27"
+  },
+  "f1": {
+    "arms": [
+      "same110",
+      "diff90",
+      "same20",
+      "diff180"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "5c4ffcb8e2291062922969ebb016d214eb1e31fd67fe02ed52c8dbcfa7e2c895"
+  },
+  "f2": {
+    "arms": [
+      "diff90",
+      "diff180",
+      "same110",
+      "same20"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "7267d077736931c6d236529ed462d7063d4d7e0c605df3348d4fe16b6344c144"
+  },
+  "f3": {
+    "arms": [
+      "diff180",
+      "same20",
+      "diff90",
+      "same110"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": "z+",
+    "shots": 2048,
+    "sha256": "ef0cfc689928ac2cd7494ab20b5487def62ccab0966865bb168e6e20ed5224c6"
+  },
+  "g0": {
+    "arms": [
+      "pair",
+      "direct",
+      "peak+",
+      "wall"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z-",
+      "z+",
+      "x-",
+      "x+"
+    ],
+    "shots": 2048,
+    "sha256": "f7af7407bdc35d506adc73d9742e72675f7c7efefa5b6f2a94b132005cd92668"
+  },
+  "g1": {
+    "arms": [
+      "direct",
+      "wall",
+      "pair",
+      "peak+"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z-",
+      "z+",
+      "x-",
+      "x+"
+    ],
+    "shots": 2048,
+    "sha256": "46d72a6cf89995004cda2982d6a1b2f7326138e706a5964a9aa5ac2bafd87bae"
+  },
+  "g2": {
+    "arms": [
+      "wall",
+      "peak+",
+      "direct",
+      "pair"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z-",
+      "z+",
+      "x-",
+      "x+"
+    ],
+    "shots": 2048,
+    "sha256": "c2c002f10248324afa82bac29fb89524d588c91593eac5387a82c48a68ace3e0"
+  },
+  "g3": {
+    "arms": [
+      "peak+",
+      "pair",
+      "wall",
+      "direct"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "z-",
+      "z+",
+      "x-",
+      "x+"
+    ],
+    "shots": 2048,
+    "sha256": "5d750d028090a48520985e0c7ab6579333c07eb475e982a204461027c8284aa4"
+  },
+  "h0": {
+    "arms": [
+      "direct",
+      "wall",
+      "pair",
+      "peak+"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x+",
+      "x-",
+      "y-",
+      "y+"
+    ],
+    "shots": 2048,
+    "sha256": "37174a5129a6ef2bf09f3cfec05b00984bedbeddce054513fea1cc1f8db6cfb6"
+  },
+  "h1": {
+    "arms": [
+      "wall",
+      "peak+",
+      "direct",
+      "pair"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x+",
+      "x-",
+      "y-",
+      "y+"
+    ],
+    "shots": 2048,
+    "sha256": "09b815d9774d2124d95f960f995dabc02befecd7466ad61b01df983eb266b842"
+  },
+  "h2": {
+    "arms": [
+      "peak+",
+      "pair",
+      "wall",
+      "direct"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x+",
+      "x-",
+      "y-",
+      "y+"
+    ],
+    "shots": 2048,
+    "sha256": "2ffdc2966a0ee6b80230807b3dee6ff8ac8d5573b2e7b20b126dab38488cf7b6"
+  },
+  "h3": {
+    "arms": [
+      "pair",
+      "direct",
+      "peak+",
+      "wall"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "x+",
+      "x-",
+      "y-",
+      "y+"
+    ],
+    "shots": 2048,
+    "sha256": "b7b889008fa7da52208cb841dc5464c873de401f5d929c4770c1bdc7e03a0b38"
+  },
+  "j0": {
+    "arms": [
+      "wall",
+      "peak+",
+      "direct",
+      "pair"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y+",
+      "y-",
+      "z+",
+      "z-"
+    ],
+    "shots": 2048,
+    "sha256": "a40f62a0017633d411546cecfabf700eb35aefe645ac34c472527e5f499d278f"
+  },
+  "j1": {
+    "arms": [
+      "peak+",
+      "pair",
+      "wall",
+      "direct"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y+",
+      "y-",
+      "z+",
+      "z-"
+    ],
+    "shots": 2048,
+    "sha256": "c9af2f8385d105bcf2ff100b041b6ecaea32f38712f25888c924c7314d98beb4"
+  },
+  "j2": {
+    "arms": [
+      "pair",
+      "direct",
+      "peak+",
+      "wall"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y+",
+      "y-",
+      "z+",
+      "z-"
+    ],
+    "shots": 2048,
+    "sha256": "6c419095e48a17711dfc7cf4b7764386d1a5fa5f769338a32425911f48d17ada"
+  },
+  "j3": {
+    "arms": [
+      "direct",
+      "wall",
+      "pair",
+      "peak+"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "state": [
+      "y+",
+      "y-",
+      "z+",
+      "z-"
+    ],
+    "shots": 2048,
+    "sha256": "1dd5f73470e31dcc56f6f6a81bfa22f5d110418d731a977948aac9827c62a4ec"
+  }
+}
