@@ -18,6 +18,8 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 ## Language model evaluation
 
+[ZBA working papers with BibTeX](../papers/zba-language-models-1.0/) · [Mobile and 1.7B](../papers/zba-language-models-1.0/zero-boundary-algebra-small-language-models.pdf) · [ZBA Large](../papers/zba-language-models-1.0/zba-large-evaluation.pdf). These two papers have no individual DOI.
+
 | Preprint | Replication files | Archived version |
 | --- | --- | --- |
 | [Six rounds of recursive fine-tuning with SpectraMind Q](../papers/spectramind-q-recursive-labels-1.0/) | [Training, round scores and checks](../artifacts/spectramind-q-recursive-labels-1.0/) | 16 Dec 2026 · [10.5281/zenodo.25304887](https://doi.org/10.5281/zenodo.25304887) |

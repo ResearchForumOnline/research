@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 83,
-    "manuscript-companion": 179,
+    "manuscript": 84,
+    "manuscript-companion": 183,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 315,
     "source-ledger": 5
   },
-  "file_count": 619,
+  "file_count": 624,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -4805,6 +4805,36 @@
       "category": "manuscript-companion",
       "bytes": 17103,
       "sha256": "24bf9ba659160c8c8cf9bdaf026366196caa8642626ae4879781c6ac43265da2"
+    },
+    {
+      "path": "papers/zba-language-models-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2010,
+      "sha256": "ff7ab2dee704afd94c30a1bfb8ce4e8bb2ee8cac48cec90e335b5a6fedd32fcb"
+    },
+    {
+      "path": "papers/zba-language-models-1.0/zba-large-evaluation.pdf",
+      "category": "manuscript-companion",
+      "bytes": 60348,
+      "sha256": "f3abf92a39915344286fca0f763379ce970af253719850de2f482fd357feb76c"
+    },
+    {
+      "path": "papers/zba-language-models-1.0/zba-large.bib",
+      "category": "manuscript-companion",
+      "bytes": 262,
+      "sha256": "94a80ac190ba61c130f01b3cdf659b987572ab349e97be2cc85f15d5d6b30427"
+    },
+    {
+      "path": "papers/zba-language-models-1.0/zba-small-models.bib",
+      "category": "manuscript-companion",
+      "bytes": 306,
+      "sha256": "5bd471b3957681a2f77596dddf24e2653a56702d9226f2d4e714f1ef4e9c1d1c"
+    },
+    {
+      "path": "papers/zba-language-models-1.0/zero-boundary-algebra-small-language-models.pdf",
+      "category": "manuscript-companion",
+      "bytes": 88862,
+      "sha256": "806cd2e61bf35cae528d92acc775631bdb2149c4fd4c5ae91cb6a1ef9feae682"
     },
     {
       "path": "papers/zba-phase-reset-0.1.md",

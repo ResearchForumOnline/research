@@ -4,6 +4,8 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+[Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
+
 ## Quantum hardware · 17 December 2026
 
 [Testing a ZBA changing wall on Tuna-9](papers/tuna9-transfer-1.0/) · [Paper](papers/tuna9-transfer-1.0/Tuna-9-transfer.pdf) · [Replication archive](papers/tuna9-transfer-1.0/Tuna-9-replication.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25349630) · [Academia.edu](https://www.academia.edu/184248976/Testing_a_ZBA_changing_wall_on_Tuna_9)
@@ -15,6 +17,13 @@ On QuTech’s nine-qubit processor, the version with four CZ gates retained a mi
 [Three working papers, calculator and replay files](papers/cycle-memory-1.0/) · [Binary transfer](papers/cycle-memory-1.0/Binary-quantum-transfer.pdf) · [Probability and quantum mechanics](papers/cycle-memory-1.0/Probability-and-quantum-mechanics.pdf) · [Quantum counters](papers/cycle-memory-1.0/Quantum-counters.pdf) · [Zenodo](https://doi.org/10.5281/zenodo.25341807)
 
 In an ideal three-site model, a fixed middle energy of either sign caps arrival at 75%. Four timed intervals give perfect transfer under the same binary constraint. With historical device noise simulated across eight layouts, switching averages 82.67% arrival against 62.59% for the fixed schedule. A direct circuit gives 91.60% when only the endpoint is required. No physical processor was run.
+
+## ZBA language models · 16 December 2026
+
+**ZBA = Zero Boundary Algebra.** [Two working papers and citations](papers/zba-language-models-1.0/) cover deployment tests on small and large models.
+
+- [Mobile and 1.7B](papers/zba-language-models-1.0/zero-boundary-algebra-small-language-models.pdf) · Mobile Q4 answered 280 of 280 short prompts correctly and 150 of 280 after rewording.
+- [ZBA Large](papers/zba-language-models-1.0/zba-large-evaluation.pdf) · Validation loss fell 11.42%. On a separate set of 30 prompts, ZBA Large Q3 met six exact requirements, stock Qwen4 met five and SpectraMind Q met sixteen.
 
 ## SpectraMind Q · flagship research model
 
