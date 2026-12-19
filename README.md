@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## ZBA Hive · 19 December 2026
+
+[Three local reviewers, one disagreement bit each](papers/zba-hive-1.0/) · [Lab note](papers/zba-hive-1.0/hive-note.pdf) · [Measurements and replay](papers/zba-hive-1.0/hive.zip) · [Zenodo · 10.5281/zenodo.25432843](https://doi.org/10.5281/zenodo.25432843) · [Academia.edu](https://www.academia.edu/184408897/ZBA_Hive_Three_local_reviewers_one_disagreement_bit_each) · [TalkToAI](https://talktoai.org/research/zba-hive/)
+
+On balanced inputs the GHZ circuit scored 83.14% against a 75% classical limit for isolated players. Weighting the same results by Muse Q disagreements reversed the ranking. A single classical message bit solved every eligible case.
+
 ## Quantum memory and the changing wall · 19 December 2026
 
 [Five working papers](papers/quantum-foundations-1.0/) · [Illustrated collection](papers/quantum-foundations-1.0/volume.pdf) · [Code and 67,584 shots](papers/quantum-foundations-1.0/foundations.zip) · [Zenodo · 10.5281/zenodo.25432499](https://doi.org/10.5281/zenodo.25432499) · [Academia.edu](https://www.academia.edu/184408614/Quantum_memory_and_the_changing_wall)

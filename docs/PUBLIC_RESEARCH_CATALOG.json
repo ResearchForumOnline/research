@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 88,
-    "manuscript-companion": 196,
+    "manuscript": 91,
+    "manuscript-companion": 202,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 333,
     "source-ledger": 5
   },
-  "file_count": 659,
+  "file_count": 668,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -5108,6 +5108,87 @@
       "category": "manuscript-companion",
       "bytes": 17103,
       "sha256": "24bf9ba659160c8c8cf9bdaf026366196caa8642626ae4879781c6ac43265da2"
+    },
+    {
+      "path": "papers/zba-hive-1.0/HIVE-PLAN.md",
+      "category": "manuscript",
+      "bytes": 569,
+      "sha256": "bc383643a16d114e30ad7b34719f018d04352930de0b395fd0a188e439e9b54b",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1658,
+      "sha256": "fa87fb07e2282c067b602f2944649d2fe3bb3b8aa824af633a4bac4f69b5fc53",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 3361,
+      "sha256": "c6f60821245b68c0da6d8b23831f86eab1a6e88f752fbd1055aa5e41f4bbe662",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 373,
+      "sha256": "9b58129d9010c6cdcc00faa07660553ec969bea033f94823da2690def2a47587",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/hive-counts.csv",
+      "category": "manuscript-companion",
+      "bytes": 632,
+      "sha256": "813f2e9685bf754317203966681a431e2227ac9cb05323d440a839651a9bdd24",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/hive-note.pdf",
+      "category": "manuscript-companion",
+      "bytes": 63042,
+      "sha256": "50dd2e8ae1be7e0d08b41910c5dfb11a27f8ae338b2c7b22660dfd5291c800b7",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/hive.zip",
+      "category": "manuscript-companion",
+      "bytes": 125165,
+      "sha256": "132590e066af1c113f467b8fad14c92edc81dfc0eb27e381750d5e166f65c665",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/panels.csv",
+      "category": "manuscript-companion",
+      "bytes": 4070,
+      "sha256": "ea4d1fc7a4fd307a2ce69ef05849745948db91c431419a7ae9e909340017cfee",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/zba-hive-1.0/routing.csv",
+      "category": "manuscript-companion",
+      "bytes": 9293,
+      "sha256": "78180b33440807477fe5f047d074f32d3df7c48e9c6427589ae24064ee48a484",
+      "nearby_notices": [
+        "papers/zba-hive-1.0/LICENSE.md"
+      ]
     },
     {
       "path": "papers/zba-language-models-1.0/README.md",

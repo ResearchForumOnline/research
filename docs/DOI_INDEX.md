@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty-three works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty-four works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -8,6 +8,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Working paper | Replication files | Archived version |
 | --- | --- | --- |
+| [ZBA Hive](../papers/zba-hive-1.0/) | [Eight Tuna-9 jobs and three local workers](../papers/zba-hive-1.0/hive.zip) | 19 Dec 2026 · [10.5281/zenodo.25432843](https://doi.org/10.5281/zenodo.25432843) |
 | [Quantum memory and the changing wall](../papers/quantum-foundations-1.0/) | [Replication archive](../papers/quantum-foundations-1.0/foundations.zip) | 19 Dec 2026 · [10.5281/zenodo.25432499](https://doi.org/10.5281/zenodo.25432499) |
 | [Testing a ZBA changing wall on Tuna-9](../papers/tuna9-transfer-1.0/) | [Counts and scripts](../papers/tuna9-transfer-1.0/Tuna-9-replication.zip) · [Tables](../papers/tuna9-transfer-1.0/tables/) | 17 Dec 2026 · [10.5281/zenodo.25349630](https://doi.org/10.5281/zenodo.25349630) |
 
