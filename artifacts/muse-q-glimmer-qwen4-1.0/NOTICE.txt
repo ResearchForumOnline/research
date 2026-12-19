@@ -1,0 +1,16 @@
+Muse Q | SpectraMind Q - Muse Glimmer 1.5 30B
+Shafaet Brady Hussain · TalkToAI Research / ResearchForumOnline
+
+This independent text-model adaptation uses Meta Superintelligence Labs' Muse Glimmer 1.5 30B, released in December 2026 under Apache License 2.0. The parent revision is 4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa. The BF16 GGUF comes from ggml-org/Muse-Glimmer-1.5-30B-GGUF at revision 4d7120d7c9272fb8b6a99856c30d1a551dcbc2aa. See LICENSE and the included upstream usage policy. Upstream rights remain with their owners. No endorsement is implied.
+
+Changes include rank-eight attention updates in layers 40 through 51, updated metadata, conditional reference definitions, and three mixed-precision GGUF conversions with the 48 adapted matrices in F16. Neither the Qwen4 weights nor an earlier Qwen4 adapter is included. All three files run independently. Visual inputs require separate artifacts and have not been tested here.
+
+The private training set draws on the author's SpectraMind Q curriculum and the ResearchForumOnline and OpenZero original research examples, including material on QKE, Zero Boundary Algebra and Probability of Goodness. Credit to the OpenZero Original Research Curriculum v1 contributors, CC BY 4.0, and to Paul Röttger and colleagues for XSTest as credited in the earlier curriculum. This adaptation revises model-specific text and adds 36 examples. Training and development files are excluded from this release.
+https://github.com/ResearchForumOnline/research-datasets/blob/main/cards/openzero-original-research-v1.md
+https://doi.org/10.5281/zenodo.25245604
+https://creativecommons.org/licenses/by/4.0/
+
+The comparison reuses the author’s December 16, 2026 archive, including a selected OpenAI GSM8K test subset. The source questions and usage terms are available through the linked archive.
+https://github.com/ResearchForumOnline/research/tree/main/artifacts/spectramind-q-stock-2026-12-16
+
+OpenAI Codex assisted with curriculum adaptation, implementation, evaluation and manuscript preparation. The cover uses OpenAI image generation.
