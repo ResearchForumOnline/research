@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Muse Q · 19 December 2026
+
+[**Muse Q vs SpectraMind Q on Qwen4**](papers/muse-q-glimmer-qwen4-1.0/) · [Paper](papers/muse-q-glimmer-qwen4-1.0/SpectraMind-Q-Glimmer-1.5-study.pdf) · [Data and code](artifacts/muse-q-glimmer-qwen4-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25402902) · [Academia.edu](https://www.academia.edu/184338316/Muse_Q_vs_SpectraMind_Q_on_Qwen4_Muse_Glimmer_1_5_30B_Q4_and_Q5_GGUF_versus_Qwen4_35B_A3B) · [GGUF files](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF)
+
+On 64 matched short questions, Muse Glimmer 1.5 30B with SpectraMind Q answered 35 exactly at Q4, 31 at Q5 and 29 at Q3. The earlier SpectraMind Q on Qwen4 answered 32. The Q4 lead was three questions, with eight gains and five losses. A separate Q4 control compares the original and adapted Glimmer weights with the same instructions.
+
 ## Quantum hardware · 17 December 2026
 
 [Testing a ZBA changing wall on Tuna-9](papers/tuna9-transfer-1.0/) · [Paper](papers/tuna9-transfer-1.0/Tuna-9-transfer.pdf) · [Replication archive](papers/tuna9-transfer-1.0/Tuna-9-replication.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25349630) · [Academia.edu](https://www.academia.edu/184248976/Testing_a_ZBA_changing_wall_on_Tuna_9)

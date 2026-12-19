@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty-one works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty-two works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -22,6 +22,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Preprint | Replication files | Archived version |
 | --- | --- | --- |
+| [Muse Q vs SpectraMind Q on Qwen4](../papers/muse-q-glimmer-qwen4-1.0/) | [Matched replies, verification code and Q4 control](../artifacts/muse-q-glimmer-qwen4-1.0/) | 19 Dec 2026 · [10.5281/zenodo.25402902](https://doi.org/10.5281/zenodo.25402902) |
 | [Six rounds of recursive fine-tuning with SpectraMind Q](../papers/spectramind-q-recursive-labels-1.0/) | [Training, round scores and checks](../artifacts/spectramind-q-recursive-labels-1.0/) | 16 Dec 2026 · [10.5281/zenodo.25304887](https://doi.org/10.5281/zenodo.25304887) |
 | [Which gains survive a template swap? A four-way evaluation of SpectraMind Q](../papers/spectramind-q-template-swap-1.0/) | [Printed-table arithmetic checker](../artifacts/spectramind-q-template-swap-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25257241](https://doi.org/10.5281/zenodo.25257241) |
 | [What changed with SpectraMind v2? A paired evaluation of Qwen4 reference notes, fine-tuning and reasoning effort](../papers/spectramind-v2-paired-evaluation-1.0/) | [Paired scores and output budget experiments](../artifacts/spectramind-v2-paired-evaluation-1.0/) | 15 Dec 2026 · [10.5281/zenodo.25254443](https://doi.org/10.5281/zenodo.25254443) |
