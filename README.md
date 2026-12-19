@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Quantum memory and the changing wall · 19 December 2026
+
+[Five working papers](papers/quantum-foundations-1.0/) · [Illustrated collection](papers/quantum-foundations-1.0/volume.pdf) · [Code and 67,584 shots](papers/quantum-foundations-1.0/foundations.zip) · [Zenodo · 10.5281/zenodo.25432499](https://doi.org/10.5281/zenodo.25432499) · [Academia.edu](https://www.academia.edu/184408614/Quantum_memory_and_the_changing_wall)
+
+On Tuna-9 the two quarter turns had equal ideal probabilities but gave 30.41% and 58.64% arrival on the primary pairs. A separate result certifies four equal holds among 487,488 admissible schedules in a bounded model. The collection also addresses reversible memory, hidden histories and the interpretation of phase masks. Each paper discloses AI assistance.
+
 ## Muse Q · 19 December 2026
 
 [**Muse Q vs SpectraMind Q on Qwen4**](papers/muse-q-glimmer-qwen4-1.0/) · [Paper](papers/muse-q-glimmer-qwen4-1.0/SpectraMind-Q-Glimmer-1.5-study.pdf) · [Data and code](artifacts/muse-q-glimmer-qwen4-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25402902) · [Academia.edu](https://www.academia.edu/184338316/Muse_Q_vs_SpectraMind_Q_on_Qwen4_Muse_Glimmer_1_5_30B_Q4_and_Q5_GGUF_versus_Qwen4_35B_A3B) · [GGUF files](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF)

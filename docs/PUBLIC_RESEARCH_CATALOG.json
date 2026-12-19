@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 85,
-    "manuscript-companion": 186,
+    "manuscript": 88,
+    "manuscript-companion": 196,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 333,
     "source-ledger": 5
   },
-  "file_count": 646,
+  "file_count": 659,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -4339,6 +4339,123 @@
       "category": "manuscript-companion",
       "bytes": 193206,
       "sha256": "63c6454270f3f92ecfbee89c67302ad0b2bea0c0f0b931e6b005fbb9fa2b3c13"
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1658,
+      "sha256": "fa87fb07e2282c067b602f2944649d2fe3bb3b8aa824af633a4bac4f69b5fc53",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/PLAN.md",
+      "category": "manuscript",
+      "bytes": 2014,
+      "sha256": "d18a0811768c161e3a8c43b949c0d460ee881a1e45ac58baf121a9806ac4a161",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 3995,
+      "sha256": "02105e92929b25b2fccb76b9984c315abb7ca46eb7bd3eef3c121d691d9615aa",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 346,
+      "sha256": "ecfef8029aa7f85e730f44d9b336ba6a6b075d8c7a6f60ac71f8dda7c8a1e700",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/control.pdf",
+      "category": "manuscript-companion",
+      "bytes": 61304,
+      "sha256": "928a8632b5b6579a8adace77d0183c167acf958318a225d0a384f4a0c8f995e1",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/foundations.zip",
+      "category": "manuscript-companion",
+      "bytes": 884066,
+      "sha256": "11f2b980b458108535f12366c96103a06dd9007498514f20acad9833cd2d5c3b",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/illustration.txt",
+      "category": "manuscript-companion",
+      "bytes": 1248,
+      "sha256": "dac6c32a41d3a275584aff9ee0aaa86eb6a81691ff3661fef5914ecf512a05c8",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/lane-counts.csv",
+      "category": "manuscript-companion",
+      "bytes": 4162,
+      "sha256": "70566abf4e45599be2f71110be9706337f0ca7991d04e4149005f7af01326edb",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/masks.pdf",
+      "category": "manuscript-companion",
+      "bytes": 53847,
+      "sha256": "8d84d1f0a25c78619b152068fe608842163baaeb5b49a505e8a260d20bd95f6c",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/memory.pdf",
+      "category": "manuscript-companion",
+      "bytes": 60389,
+      "sha256": "2bc2de8833720db7312b24020fc365b2a773f1fabc1a091e2de12b444ca5ce6a",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/phase.pdf",
+      "category": "manuscript-companion",
+      "bytes": 51337,
+      "sha256": "05548affd13a41b0e8e15b1b49407a211b44e8d12ddc8740c24822164fd05803",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/reset.pdf",
+      "category": "manuscript-companion",
+      "bytes": 56946,
+      "sha256": "243c5a49ba85ad80c8c49290cf4956658dd3b7bffc0002412edc8d9a403cdc9f",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-foundations-1.0/volume.pdf",
+      "category": "manuscript-companion",
+      "bytes": 4414844,
+      "sha256": "45e23688112f86f9c933eea9ca71f767a215700476a22b06a8dd36f80273e837",
+      "nearby_notices": [
+        "papers/quantum-foundations-1.0/LICENSE.md"
+      ]
     },
     {
       "path": "papers/quantum-ready-evidence-graphs.md",
