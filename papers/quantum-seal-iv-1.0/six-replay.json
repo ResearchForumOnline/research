@@ -1,0 +1,62 @@
+{
+  "all": {
+    "base": 0.8319375,
+    "base_all": 0.4278591666666667,
+    "base_count": 3993300,
+    "base_joint": 513431,
+    "both": 366437,
+    "extra_all": 4570,
+    "extra_answers": 102,
+    "joint": 0.4316675,
+    "joint_count": 518001,
+    "mean": 0.83195875,
+    "mean_count": 3993402,
+    "n": 1200000,
+    "used": 524947
+  },
+  "control": {
+    "base": 0.7967327083333333,
+    "base_all": 0.34750166666666665,
+    "base_count": 3824317,
+    "base_joint": 417002,
+    "both": 283950,
+    "extra_all": 4758,
+    "extra_answers": 293,
+    "joint": 0.35146666666666665,
+    "joint_count": 421760,
+    "mean": 0.79679375,
+    "mean_count": 3824610,
+    "n": 1200000,
+    "used": 524947
+  },
+  "first": {
+    "base": 0.8321025,
+    "base_all": 0.428115,
+    "base_count": 665682,
+    "base_joint": 85623,
+    "both": 61090,
+    "extra_all": 681,
+    "extra_answers": -103,
+    "joint": 0.43152,
+    "joint_count": 86304,
+    "mean": 0.83197375,
+    "mean_count": 665579,
+    "n": 200000,
+    "used": 87499
+  },
+  "later": {
+    "base": 0.8319045,
+    "base_all": 0.427808,
+    "base_count": 3327618,
+    "base_joint": 427808,
+    "both": 305347,
+    "extra_all": 3889,
+    "extra_answers": 205,
+    "joint": 0.431697,
+    "joint_count": 431697,
+    "mean": 0.83195575,
+    "mean_count": 3327823,
+    "n": 1000000,
+    "used": 437448
+  }
+}

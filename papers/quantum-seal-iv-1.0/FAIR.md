@@ -1,0 +1,11 @@
+# Give both benchmarks the same second objective
+
+This additional analysis began during collection, after three paired blocks had been observed. The original primary comparisons, codebooks, block rule, all challenges and shot budget remain fixed. Use these as exploratory comparisons. No additional hardware or AI input determines the lookup tables.
+
+For one eight-bit prediction, the probability of getting all four requests right is 1 at the word, 1/2 at its eight neighbours, and at most 1/4 everywhere else. Set a reference probability of 1/4 at all 256 sources. Each of sixteen templates can increase the total by at most 3/4 + 8/4 = 2.75. Overlap can only reduce this upper bound. Thus at most 108/256 = 42.1875% perfect groups are possible for a table of sixteen fixed words. This restriction matters. We do not bound the joint score of an arbitrary decoder that depends on the whole selector vector.
+
+A concrete rearrangement of the affine eight-bit code orders the coordinates 0, 1, 2, 4, 3, 7, 5, 6. For equal nearest distances prefer errors in two different pairs. Every word at distance two now has a choice with no pair doubly wrong. The table attains 108/256 while retaining its 53/64 mean. The previous first-nearest control attained 104/256.
+
+On the three static requests of III, the corresponding upper bound is 64/4 + 8(3/4 + 6/4) = 34 perfect groups per 64. Choosing the best nearest tie in III attains it. The original static table delivered 33/64. The assisted request is unchanged, so the revised III joint law is 34p/64, assuming independent uniform static selectors. The joint score of the split IV design is (58 + 64p)/256. Subtracting yields (58 - 72p)/256, positive only below 29/36. The split IV mean beats the exact historical target only for p above 0.806607619. The joint crossover is lower at 0.805555556. Thus in this comparison split IV cannot simultaneously beat the historical mean and beat the revised III on complete groups in expectation.
+
+The message still has four bits. fair.py checks every static source and selector combination. It then scores both variants against every saved roster and measured outcome. The comparison uses alternative decoders on the same records. It is not an independent confirmation of the exploratory result.

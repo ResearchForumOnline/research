@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Quantum Seal IV · Four bits</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f3eb;color:#12363c;font:16px/1.54 Segoe UI,Arial,sans-serif;margin:0}
+main{width:min(1100px,91vw);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:19px 0;font-size:.8rem}header{border-bottom:1px solid #b7cbc3}
+h1,h2,p{margin:0}h1,h2{font:normal clamp(2.5rem,4.7vw,4rem)/1.08 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:clamp(1.65rem,3vw,2.2rem);margin:10px 0 16px}.lead,.split{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:end;padding:36px 0}
+.kicker,header{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.76rem;color:#00665b}.sub{color:#496360}
+.hero{background:#0b303a;border-radius:20px;padding:22px 26px;color:#f3f4eb}.hero .kicker{color:#9de5cd}
+.hero .sub{color:#c3d6d8}.hero output{font:1.55rem Georgia,serif}
+.chart{display:grid;grid-template-columns:1.9fr 1fr;gap:24px;align-items:center;margin:10px 0}
+svg{display:block;width:100%;height:auto}svg text{fill:#d8e4df;font:14px Segoe UI,sans-serif}
+.area{font-size:.92rem;margin:4px 0 12px}button{padding:.65em .88em;font:600 .88rem Segoe UI,sans-serif;cursor:pointer;border-radius:7px;background:none;color:inherit;border:1px solid #719492}
+button:hover,button[aria-pressed=true]{background:#addccd;border-color:#addccd;color:#0a3438}
+button:focus-visible,input:focus-visible{outline:3px solid #ffb76a;outline-offset:3px}.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.scores div{display:flex;justify-content:space-between;padding:11px 0;align-items:baseline;gap:8px;border-bottom:1px solid #36565d;font-size:.95rem}
+.scores strong{font:1.8rem Georgia,serif}.scores .x{color:#a0e7c9}.scores .o{color:#ffbf82}.scores .b{color:#c4d7fb}
+input{width:100%;margin:10px 0 0;accent-color:#8ce5c0}
+#best{margin:16px 0 8px;font-weight:bold;color:#b6ebd9}#why{font-size:.93rem;min-height:70px;color:#d9e9e5}
+.split{grid-template-columns:1.1fr 1fr;align-items:start;border-bottom:1px solid #b7cbc3}.scroll{overflow:auto;margin-top:15px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:8px 5px;border-bottom:1px solid #c5d4cf}
+th{color:#116556}td:first-child,th:first-child{text-align:left}.badge{font-size:.89rem;margin-top:12px}
+.call{padding:20px;background:#fff;border-radius:14px} .num{font:2.5rem Georgia;color:#086854;margin:8px 0}
+.flip{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.flip button{font:1.06rem Consolas,monospace}
+code{font-size:1rem;color:#135e53}.fine,footer{font-size:.88rem;color:#425b5d}details{padding:20px 0;border-bottom:1px solid #b7cbc3}details p{max-width:85ch;padding-top:10px}
+summary{cursor:pointer;font-weight:700}.nb{display:block;margin-top:12px;font-size:.94rem}.muted{color:#455d60}
+@media(max-width:850px){.chart,.split,.lead{grid-template-columns:1fr;gap:18px}.hero{padding:18px 14px}.lead,.split{padding:22px 0}.chart{gap:0}.hero output{font-size:1.3rem}#why{min-height:0}.scroll{margin-top:4px}svg text{font-size:18px}.scores strong{font-size:1.45rem}.btns button{font-size:.84rem}.row{gap:4px}}
+</style></head>
+<body><main><header><span>TALKTOAI &nbsp; / &nbsp; Quantum Seal IV</span><span>Research only &nbsp; · &nbsp; 20 Dec 2026</span></header>
+<div class="lead"><div><div class="kicker">The four-bit experiment</div><h1>When should you use a shared pair?</h1></div><p class="sub">One sender knows eight bits. One receiver wants four answers. Only four bits can travel between them. The useful strategy depends on how often the pair returns the required parity.</p></div>
+<noscript>This interactive view needs JavaScript. The paper contains the same results.</noscript>
+<section class="hero"><div class="row"><label class="kicker" for="p">Pair parity success · p</label><output id="rate"></output></div>
+<div class="chart"><div><svg id="graph" viewBox="0 0 600 296" role="img" aria-label="Expected score from 75 to 86 percent pair success. Mixed IV leads between 78.57 and 83.33 percent."></svg>
+<input id="p" type="range" min="0.75" max="0.86" step="0.00001" value="0.82"><div class="row area sub"><span>75% pair success</span><span>86%</span></div></div>
+<div class="scores" aria-live="polite"><div class="x">IV · mixed<strong id="iv"></strong></div><div class="o">III · always use it<strong id="iii"></strong></div><div class="b">Classical ceiling<strong id="classic"></strong></div>
+<p id="best"></p><p id="why"></p></div></div>
+<div class="btns"><button id="hardware">Measured pair</button><button id="weak">Lower crossover</button><button id="tie">Upper crossover</button><button id="ideal">Ideal pair</button><button id="ref">Earlier target</button></div>
+<p class="nb sub" id="change"></p></section>
+<section class="split"><div><span class="kicker">Fixed observations &nbsp; / &nbsp; Tuna-9</span><h2>Six blocks on one chip</h2>
+<p id="pooled"></p><div class="scroll"><table><thead><tr><th>Block</th><th>Pair p</th><th>IV</th><th>III</th><th>IV counted</th></tr></thead><tbody id="blocks"></tbody></table></div>
+<p class="badge muted" id="controls"></p></div>
+<div class="call"><div class="kicker">Exploratory &nbsp; / &nbsp; Zero Boundary Algebra</div><h2>All four answers right</h2>
+<p>Move one of two errors into a different request. Both errors can now escape selection. The expected number of correct answers stays the same.</p>
+<div class="num" id="joint"></div><p class="fine" id="details"></p>
+<div class="flip"><button id="old">Original placement</button><button id="new">Split opposites</button></div>
+<p id="flip"></p><div class="flip" id="names"></div><p class="fine" id="symbols"></p><p class="nb" id="fair"></p></div></section>
+<details><summary>What changes when you move the slider?</summary><p>Only the model scores and the predicted chance of getting all four right change. The table and counted results stay fixed. The controller uses preassigned predictions for 144 of 256 equiprobable inputs and consults the pair for the remaining 112. The first message bit is the route. Three more bits select a prediction or encode the assisted request.</p><p>For a uniformly drawn group, IV scores (95 + 14p) / 128. III scores (2.5 + p) / 4. The optimal classical table scores 53 / 64. These are averages under the stated four-bit communication rules. The ideal preset uses cos²(π/8). The earlier target preset sets IV equal to III’s historical result.</p></details>
+<details><summary>What did the quantum computer do?</summary><p>QuTech’s Quantum Inspire Tuna-9 supplied paired measurements and a control without CZ, 1.2 million shots each. A local computer assigned the precommitted challenges and scored the same measurements for each comparison. The counted IV score uses every assigned request. The integrated IV score uses the measured parity rate and the exact uniform input law.</p><p>One controller managed both settings. This does not demonstrate independent endpoints. Neither task accuracy nor the ability to bind a file to a public record measures encryption strength. A stored copy of that record suffices for recovery when both keys are available. This view makes no network calls.</p></details>
+<footer><span>Shafaet Brady Hussain &nbsp; · &nbsp; AI-assisted working study</span><span>QuTech (2025), Quantum Inspire Home &nbsp; · &nbsp; www.quantum-inspire.com</span></footer>
+</main><script>
+const data={"blocks":[{"block":1,"p":0.822645,"iv":0.832164296875,"iii":0.83066125,"iv_raw":0.8321025,"iii_raw":0.8306725,"classic_raw":0.82815625,"passole":true},{"block":2,"p":0.821115,"iv":0.831996953125,"iii":0.83027875,"iv_raw":0.832035,"iii_raw":0.83027125,"classic_raw":0.828065,"passole":true},{"block":3,"p":0.819355,"iv":0.831804453125,"iii":0.82983875,"iv_raw":0.8317575,"iii_raw":0.82985375,"classic_raw":0.828105,"passole":true},{"block":4,"p":0.82158,"iv":0.8320478125,"iii":0.830395,"iv_raw":0.83206375,"iii_raw":0.83041,"classic_raw":0.82817375,"passole":true},{"block":5,"p":0.8228,"iv":0.83218125,"iii":0.8307,"iv_raw":0.8320025,"iii_raw":0.83071125,"classic_raw":0.8281675,"passole":true},{"block":6,"p":0.81988,"iv":0.831861875,"iii":0.82997,"iv_raw":0.83166375,"iii_raw":0.8299525,"classic_raw":0.828015,"passole":true}],"study":{"backend":"Tuna-9","baseline":0.828125,"c":{"active_accuracy":0.7675582465183526,"active_rate":0.4988142111789884,"all3":0.25720916666666666,"all4":0.34750166666666665,"allC":0.4062266666666667,"assisted":524967,"base0pos":0.8283583333333333,"base1pos":0.8281316666666667,"base2pos":0.8277091666666667,"base3pos":0.8282558333333333,"blocks_above":0,"both":false,"classic":0.828125,"classic_count":3974946,"classic_less":416812,"classic_more":304751,"classic_raw":0.82811375,"classic_same":478437,"controls_below":6,"direct_accuracy":0.819421420878683,"extra_classic":-150629,"extra_iii":224970,"fallback":0.824208125,"fixed":3562456,"flags":0,"iii":0.749859375,"iii_count":3599347,"iii_less":248725,"iii_more":416696,"iii_raw":0.7498639583333333,"iii_same":534579,"integrated_pass":false,"iv":0.7968134765625,"iv_count":3824317,"iv_max":0.796911640625,"iv_min":0.796663359375,"iv_minus_classic":-0.03131152343749999,"iv_minus_hist":-0.03359673177083333,"iv_minus_iii":0.04695410156250002,"iv_raw":0.7967327083333333,"iv_sd":8.532424298187262e-05,"leave_max":0.7968435,"leave_min":0.7967938437500001,"literal_pass":false,"lowest_q2":0.96602,"markers":24,"max_span":0.008879999999999999,"min_gap":0.9589,"n":1200000,"old0pos":0.7497441666666667,"old1pos":0.7498708333333334,"old2pos":0.7504441666666667,"old3pos":0.7493966666666667,"p":0.4994375,"parity":599325,"q0pos":0.79684,"q1pos":0.7968283333333334,"q2pos":0.79687,"q3pos":0.7963925,"rates":[0.49839666666666665,0.49759333333333333,0.8415233333333333,0.16023666666666667],"used_wins":261861},"duration":1127.708766,"end":"2026-12-20T18:38:52.533427Z","historical":0.8304102083333333,"jobs":48,"n":2400000,"p":{"active_accuracy":0.8480314000689567,"active_rate":0.8207068253814049,"all3":0.42322333333333334,"all4":0.4278591666666667,"allC":0.4062266666666667,"assisted":524967,"base0pos":0.8283583333333333,"base1pos":0.8281316666666667,"base2pos":0.8277091666666667,"base3pos":0.8282558333333333,"blocks_above":6,"both":true,"classic":0.828125,"classic_count":3974946,"classic_less":339610,"classic_more":362307,"classic_raw":0.82811375,"classic_same":498083,"controls_below":0,"direct_accuracy":0.819421420878683,"extra_classic":18354,"extra_iii":7803,"fallback":0.824208125,"fixed":3562456,"flags":0,"iii":0.8303072916666667,"iii_count":3985497,"iii_less":312715,"iii_more":316953,"iii_raw":0.830311875,"iii_same":570332,"integrated_pass":true,"iv":0.8320094401041667,"iv_count":3993300,"iv_max":0.83218125,"iv_min":0.831804453125,"iv_minus_classic":0.0038844401041666643,"iv_minus_hist":0.0015992317708333204,"iv_minus_iii":0.0017021484374999396,"iv_raw":0.8319375,"iv_sd":0.00015422240225435423,"leave_max":0.8320504375000001,"leave_min":0.831975078125,"literal_pass":true,"lowest_q2":0.96484,"markers":24,"max_span":0.005539999999999989,"min_gap":0.95826,"n":1200000,"old0pos":0.8306891666666667,"old1pos":0.83001,"old2pos":0.8308875,"old3pos":0.8296608333333333,"p":0.8212291666666667,"parity":985475,"q0pos":0.8325666666666667,"q1pos":0.8317891666666667,"q2pos":0.8319325,"q3pos":0.8314616666666667,"rates":[0.8249266666666667,0.8227933333333334,0.80804,0.8291566666666667],"used_wins":430844},"primary":true,"start":"2026-12-20T17:19:41.993473Z"},"split":{"all":{"base":0.8319375,"base_all":0.4278591666666667,"base_count":3993300,"base_joint":513431,"both":366437,"extra_all":4570,"extra_answers":102,"joint":0.4316675,"joint_count":518001,"mean":0.83195875,"mean_count":3993402,"n":1200000,"used":524947},"control":{"base":0.7967327083333333,"base_all":0.34750166666666665,"base_count":3824317,"base_joint":417002,"both":283950,"extra_all":4758,"extra_answers":293,"joint":0.35146666666666665,"joint_count":421760,"mean":0.79679375,"mean_count":3824610,"n":1200000,"used":524947},"first":{"base":0.8321025,"base_all":0.428115,"base_count":665682,"base_joint":85623,"both":61090,"extra_all":681,"extra_answers":-103,"joint":0.43152,"joint_count":86304,"mean":0.83197375,"mean_count":665579,"n":200000,"used":87499},"later":{"base":0.8319045,"base_all":0.427808,"base_count":3327618,"base_joint":427808,"both":305347,"extra_all":3889,"extra_answers":205,"joint":0.431697,"joint_count":431697,"mean":0.83195575,"mean_count":3327823,"n":1000000,"used":437448}},"symbols":["\u22120","\u2212-0","0","+.0","+0","++0"]},s=data.study,$=id=>document.getElementById(id),pct=(v,n=3)=>(100*v).toFixed(n)+'%',nf=v=>v.toLocaleString('en-US');
+const a=p=>(95+14*p)/128,b=p=>(2.5+p)/4,c=53/64,lo=11/14,hi=5/6,cut=(128*s.historical-95)/14;
+let pos=s.p.p,other=true,sym=0;
+const px=q=>65+(q-.75)*515/.11,py=t=>237-(t-.81)*200/.032;
+function graph(p){
+ let str='<rect fill="#154e4d" x="'+px(lo)+'" y="24" width="'+(px(hi)-px(lo))+'" height="215" rx="3"/>';
+ for(let j=81;j<=84;j++){const y=py(j/100);str+='<path stroke="#426268" d="M65 '+y+'H580"/><text x="56" text-anchor="end" y="'+(y+5)+'">'+j+'%</text>'}
+ for(let x of [.75,lo,hi,.86])str+='<text x="'+px(x)+'" text-anchor="middle" y="266">'+pct(x,x===lo||x===hi?2:0)+'</text>';
+ for(let [fn,col] of [[a,'#9feacb'],[b,'#ffbf82'],[()=>c,'#c4d7fb']]){
+  str+='<path stroke="'+col+'" stroke-width="3.7" d="M65 '+py(fn(.75))+' L580 '+py(fn(.86))+'"/><circle cx="'+px(p)+'" cy="'+py(fn(p))+'" r="6" stroke="#082e34" stroke-width="2" fill="'+col+'"/>'}
+ str+='<path stroke="#f4f2de" stroke-dasharray="4 3" d="M'+px(p)+' 22 V240"/>';
+ $('graph').innerHTML=str
+}
+function joint(){
+ const d=data.split.all,j=other?58:57;
+ $('joint').textContent=pct((j+64*pos)/256);
+ $('details').textContent='Predicted at this setting. On the fixed paired data, '+nf(other?d.joint_count:d.base_joint)+' of 1,200,000 groups were perfect ('+pct(other?d.joint:d.base_all)+').';
+ $('flip').textContent='The split adds 1/256 in the uniform model. The observed difference was '+(d.extra_all>0?'+':'')+nf(d.extra_all)+' perfect groups on the same trials.';
+ $('old').setAttribute('aria-pressed',String(!other));$('new').setAttribute('aria-pressed',String(other))
+ $('fair').textContent='With ties optimised for complete groups at this setting, III reaches '+pct(34*pos/64)+' and a rearranged classical table reaches '+pct(108/256)+'. The best mean and the most perfect groups can come from different designs.'
+}
+function draw(q,id=''){
+ pos=q;$('p').value=q;graph(q);joint();$('rate').textContent=pct(q,4);
+ for(let [i,v]of [['iv',a(q)],['iii',b(q)],['classic',c]])$(i).textContent=pct(v,4);
+ $('best').textContent=q===lo?'IV ties the classical table':q===hi?'IV and III tie':q<lo?'The classical table leads':q>hi?'III leads':'IV leads';
+ $('why').textContent=q<lo?'Too few assisted answers are correct to justify the route.':q>hi?'A very accurate pair makes it better to use assistance every time.':'IV uses the pair on 43.75% of uniformly drawn inputs. It keeps all four guesses on every trial.';
+ for(let k of ['hardware','weak','tie','ideal','ref'])$(k).setAttribute('aria-pressed',String(k===id));
+ let d=(a(q)-s.historical)*100;
+ $('change').textContent=(id==='hardware'?'Measured parity. ':'Model setting. ')+'IV versus the earlier '+pct(s.historical,4)+' target · '+(Math.abs(d)<.00005?'0.0000':(d>0?'+':'')+d.toFixed(4))+' percentage points.'
+}
+function mark(j){
+ sym=j;const z=data.symbols;
+ $('symbols').textContent='Phase '+(1+(j>>1))+' · '+z[j]+' mirrors to '+z[j^1]+'. This is a label for a position. No extra bit is sent.';
+ [...$('names').children].forEach((el,k)=>el.setAttribute('aria-pressed',String(k===j)))
+}
+$('blocks').innerHTML=data.blocks.map(r=>'<tr>'+[r.block,pct(r.p),pct(r.iv),pct(r.iii),pct(r.iv_raw)].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+$('pooled').textContent='Measured IV '+pct(s.p.iv,4)+' by the uniform formula, '+pct(s.p.iv_raw,5)+' by counting. '+s.p.blocks_above+' of 6 paired blocks cleared both comparisons. The complete decision '+(s.primary?'passed.':'did not pass.');
+$('controls').textContent='Without CZ, IV averaged '+pct(s.c.iv,4)+'. '+s.c.controls_below+' of 6 control blocks stayed at or below the classical ceiling. There were 2.4 million shots in total.';
+for(const [key,v]of Object.entries({hardware:s.p.p,weak:lo,tie:hi,ideal:Math.cos(Math.PI/8)**2,ref:cut}))$(key).onclick=()=>draw(v,key);
+$('p').oninput=()=>draw(Number($('p').value));$('old').onclick=()=>{other=false;joint()};$('new').onclick=()=>{other=true;joint()};
+data.symbols.forEach((z,i)=>{let b=document.createElement('button');b.textContent=z;b.onclick=()=>mark(i);$('names').append(b)});
+mark(0);draw(s.p.p,'hardware');
+</script></body></html>

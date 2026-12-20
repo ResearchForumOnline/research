@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Quantum Seal IV · 20 December 2026
+
+[When should you use a shared pair?](papers/quantum-seal-iv-1.0/) · [Working paper](papers/quantum-seal-iv-1.0/Quantum-Seal-IV.pdf) · [Explore the results](https://talktoai.org/research/quantum-seal-iv/Four-bits.html) · [Data and code](papers/quantum-seal-iv-1.0/Quantum-Seal-IV-replay.zip) · [Zenodo · 10.5281/zenodo.25460844](https://doi.org/10.5281/zenodo.25460844) · [Academia.edu](https://www.academia.edu/184462624/Quantum_Seal_IV_When_should_you_use_a_shared_pair)
+
+One of four message bits tells the receiver when to use a shared pair. The protocol scored 83.2009% against a classical limit of 82.8125% on uniform inputs. A separate Zero Boundary Algebra (ZBA) format detects up to three bit changes per 16-bit word.
+
 ## Quantum Seal III · 20 December 2026
 
 [Four requests, four bits](papers/quantum-seal-iii-1.0/) · [Working paper](papers/quantum-seal-iii-1.0/Quantum-Seal-III.pdf) · [Compare strategies](https://talktoai.org/research/quantum-seal-iii/Four-requests.html) · [Data and code](papers/quantum-seal-iii-1.0/Quantum-Seal-III-replay.zip) · [Zenodo · 10.5281/zenodo.25457796](https://doi.org/10.5281/zenodo.25457796) · [Academia.edu](https://www.academia.edu/184458744/Quantum_Seal_III_Four_requests_four_bits)
