@@ -1,0 +1,5 @@
+cohort,jobs,deliveries,unique_source_positions,verified_frame_occurrences,denied_worker_requests,stream_controls,new_rows,race_retries,reopened_retries,rollbacks,slot_conflicts
+seal,36,72,2400000,4800000,1440,360,72,216,72,72,72
+custody,20,40,2400000,4800000,800,200,40,120,40,40,40
+replay,16,32,1200000,2400000,640,160,32,96,32,32,32
+total,72,144,6000000,12000000,2880,720,144,432,144,144,144

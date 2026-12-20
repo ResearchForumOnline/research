@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 97,
-    "manuscript-companion": 218,
+    "manuscript": 102,
+    "manuscript-companion": 227,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 333,
     "source-ledger": 5
   },
-  "file_count": 690,
+  "file_count": 704,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -4565,6 +4565,132 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-08-18",
       "license": "CC BY 4.0 paper; MIT reproducibility code"
+    },
+    {
+      "path": "papers/quantum-seal-1.0/EXTENSION.md",
+      "category": "manuscript",
+      "bytes": 2497,
+      "sha256": "9dad409930b2eda4e45441bdb84bd11806ff05b5b541490f04944b12b2640ca3",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/Inspect.html",
+      "category": "manuscript-companion",
+      "bytes": 60931,
+      "sha256": "daa767c4d6c9e149dad7d42ac62a3c482fa35741275ac98595bde5ed628e74b5",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1656,
+      "sha256": "c742b66fc90de4bd24f63abac0ae3117cfe85370ed653ffb89559f885543e210",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/PLAN.md",
+      "category": "manuscript",
+      "bytes": 3008,
+      "sha256": "c51f107be91021f8019f1656957dcd01abc889411ec643b4a5725048ea9254e8",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/Quantum-Seal-archive.zip",
+      "category": "manuscript-companion",
+      "bytes": 11826977,
+      "sha256": "359080c418b170b3734e2cf2c7338e4b2155530c02f1dca020a097361c546ee8",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/Quantum-Seal.pdf",
+      "category": "manuscript-companion",
+      "bytes": 82321,
+      "sha256": "93b84b79ea65d8acfd26f02716800db47ae17d14b02258aeb5831f00ab3fffae",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 7194,
+      "sha256": "4d31b308c9a95bb0dec9dc2c65a5bda4c20b6ebfcc930de0c99eab6b931519c6",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/SUPPLEMENT.md",
+      "category": "manuscript",
+      "bytes": 2034,
+      "sha256": "63058ab8753850088a1e96875e4e70fa948522629d92837650e55444e9d80f68",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/binary.csv",
+      "category": "manuscript-companion",
+      "bytes": 4656,
+      "sha256": "bb899e2c163121e3a9afbf9a187df81023442e80ce1d4802276d1a0ebd28ff0d",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/blocks.csv",
+      "category": "manuscript-companion",
+      "bytes": 2115,
+      "sha256": "3f2934fe32f5deac3d7fbb0c5b1725e382290705ad7bec9f1c3c49b4babafae8",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 299,
+      "sha256": "565c8f0b8efc8ffe8774b085e2e0f7b5e1918d8ccd4045072df81b87ed7be0b6",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/delivery-summary.csv",
+      "category": "manuscript-companion",
+      "bytes": 394,
+      "sha256": "4a7e6725ce9ebb24b9869f4fa04700e087788fecc07a46a1eb25959416c05a20",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/findings.json",
+      "category": "manuscript-companion",
+      "bytes": 898,
+      "sha256": "2e63b211139feda75ec78657d426214642543aba6a30b733270638bd2de2e342",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-1.0/jobs.csv",
+      "category": "manuscript-companion",
+      "bytes": 19368,
+      "sha256": "78c80864a0271d5145ae7f3105b971fd0c82d12ab8f0f56ee68520ed30748992",
+      "nearby_notices": [
+        "papers/quantum-seal-1.0/LICENSE.md"
+      ]
     },
     {
       "path": "papers/research-forum-corpus-synthesis-2026.md",

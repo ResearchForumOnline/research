@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty-six works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all twenty-seven works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -8,6 +8,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Working paper | Replication files | Archived version |
 | --- | --- | --- |
+| [Quantum Seal](../papers/quantum-seal-1.0/) | [Replication ZIP](../papers/quantum-seal-1.0/Quantum-Seal-archive.zip) | 2026-12-20 · [10.5281/zenodo.25439752](https://doi.org/10.5281/zenodo.25439752) |
 | [Quantum AI Testing](../papers/quantum-ai-testing-1.0/) | [Replication ZIP](../papers/quantum-ai-testing-1.0/Quantum-AI-Testing-archive.zip) | 2026-12-20 · [10.5281/zenodo.25435881](https://doi.org/10.5281/zenodo.25435881) |
 | [Three tests on Tuna-9](../papers/tuna9-three-studies-1.0/) | [Replication ZIP](../papers/tuna9-three-studies-1.0/Tuna9-three-studies.zip) | 2026-12-20 · [10.5281/zenodo.25434733](https://doi.org/10.5281/zenodo.25434733) |
 | [ZBA Hive](../papers/zba-hive-1.0/) | [Eight Tuna-9 jobs and three local workers](../papers/zba-hive-1.0/hive.zip) | 19 Dec 2026 · [10.5281/zenodo.25432843](https://doi.org/10.5281/zenodo.25432843) |

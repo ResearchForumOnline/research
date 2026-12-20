@@ -6,6 +6,10 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Quantum Seal · 20 December 2026
+
+[Two keys, one receipt and 4.8 million measurements](papers/quantum-seal-1.0/) · [Working paper](papers/quantum-seal-1.0/Quantum-Seal.pdf) · [Verify a receipt](https://talktoai.org/research/quantum-seal/Inspect.html) · [Data and code](papers/quantum-seal-1.0/Quantum-Seal-archive.zip) · [Zenodo · 10.5281/zenodo.25439752](https://doi.org/10.5281/zenodo.25439752) · [Academia.edu](https://www.academia.edu/184439422/Quantum_Seal_Two_keys_one_receipt_and_4_8_million_measurements)
+
 ## Quantum AI Testing · 20 December 2026
 
 [Can ZBA Hive catch the lone dissenter?](papers/quantum-ai-testing-1.0/) · [Working paper](papers/quantum-ai-testing-1.0/Quantum-AI-Testing.pdf) · [Interactive chart](https://talktoai.org/research/quantum-ai-testing/Explore.html) · [1.2 million hardware shots and analysis](papers/quantum-ai-testing-1.0/Quantum-AI-Testing-archive.zip) · [Zenodo · 10.5281/zenodo.25435881](https://doi.org/10.5281/zenodo.25435881) · [Academia.edu](https://www.academia.edu/184417492/Quantum_AI_Testing_Can_ZBA_Hive_catch_the_lone_dissenter)

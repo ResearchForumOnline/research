@@ -1,0 +1,38 @@
+{
+  "ahead": 14,
+  "approval_pairs": {
+    "AB": 24,
+    "AE": 24,
+    "EB": 24
+  },
+  "contrast_min": 0.945725,
+  "counts": {
+    "ascii": 54013680,
+    "bits": 54000000,
+    "matched_ascii_total": 54040016,
+    "packed": 6763688,
+    "proofs": 26208,
+    "public_bundle": 6790024,
+    "words": 6000000
+  },
+  "differences": [
+    0.437744140625,
+    0.4580078125
+  ],
+  "first": "2026-12-20T03:34:34.912292Z",
+  "flagged": [],
+  "key_fingerprint": "bc5922c36e2baf6d8903bb9a43313ee8542c8af8a4aa08d9fa6cbdc66ca70196",
+  "last": "2026-12-20T05:14:28.408580Z",
+  "marker_low": 0.9534833333333333,
+  "mirror_high": 0.0107421875,
+  "package_reduction": 0.8743519246922503,
+  "packed_reduction": 0.8747782413640396,
+  "pair_floor": 0.947509765625,
+  "pair_pass": 14,
+  "physical": 4800000,
+  "physical_jobs": 56,
+  "ref_aligned": 14,
+  "ref_ceiling": 0.509765625,
+  "ref_pass": 0,
+  "replay": 1200000
+}
