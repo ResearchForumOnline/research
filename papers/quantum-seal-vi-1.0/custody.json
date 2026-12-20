@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "a_absent": 512,
+    "b_absent": 512,
+    "central_control_opened": 512,
+    "classical_held": 512,
+    "different_object": 512,
+    "fresh_challenge_needed": 512,
+    "issued_once": 512,
+    "no_ticket": 512,
+    "raw_both_keys_still_sufficient": 512,
+    "second_use_held": 512,
+    "two_key_control": 512,
+    "v_fit_issued": 512
+  },
+  "hardware": 0,
+  "mode": "local functional tests only",
+  "records": 512
+}

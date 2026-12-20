@@ -1,0 +1,11 @@
+{
+  "power_without_controls": 0.5661384456616453,
+  "power_normal_active": 0.4901535888994704,
+  "min_active_normal": 4522185,
+  "observed_block_delta_sd": 0.002128075813185792,
+  "prior_b_block_sd": 0.001379194209191232,
+  "v_fit_chernoff_fixed": 6.75351303718834e-23,
+  "independent_eval": true,
+  "additional_hardware_shots": 0,
+  "hardware_decision": "hold"
+}

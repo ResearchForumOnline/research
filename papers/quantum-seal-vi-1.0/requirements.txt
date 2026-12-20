@@ -1,0 +1,6 @@
+numpy==2.5.5
+scipy==1.18.1
+qiskit==2.6.3
+qiskit-aer==0.18.4
+libqasm==1.7.0
+cryptography==51.0.1

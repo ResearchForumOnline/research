@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 125,
-    "manuscript-companion": 280,
+    "manuscript": 130,
+    "manuscript-companion": 302,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 333,
     "source-ledger": 5
   },
-  "file_count": 780,
+  "file_count": 807,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -5374,6 +5374,249 @@
       "sha256": "400bcbf50d91080f824ecf914d20194b25208eb3503551f1549e0f87365b7d73",
       "nearby_notices": [
         "papers/quantum-seal-v-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/BOUND.md",
+      "category": "manuscript",
+      "bytes": 10499,
+      "sha256": "2f13efb746d20bc9946c62a9ee3b54d3334097249a7995c6557b1920d4e54334",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/CHALLENGE.md",
+      "category": "manuscript",
+      "bytes": 2145,
+      "sha256": "49008aa003592546d45c411856c8967c823d0ea983d0b28f40c369b1796ab706",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 2161,
+      "sha256": "6c3649e592833609d49de13a35f2f06963231f02cbcb578fcd39fbf0a1a79ebe",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/PLAN.md",
+      "category": "manuscript",
+      "bytes": 3354,
+      "sha256": "da225b261f7ca39eb436cf99d3cb486a7ddc4d746a289d22cdd1dcd80dd249f2",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/Quantum-Seal-VI-replay.zip",
+      "category": "manuscript-companion",
+      "bytes": 310379,
+      "sha256": "3cff48e0ff843d7046488520b49d37ba5ea4fb7d116b05590250c5b6dfe9bb83",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/Quantum-Seal-VI.pdf",
+      "category": "manuscript-companion",
+      "bytes": 161133,
+      "sha256": "f1b1e16c34f887455c80cfb558763bd701434a6062e887f0a331c70deab89ad0",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 9070,
+      "sha256": "9d1b0cee17008f8cab413ed368f086997fbacd5ad63701b751bb60884b5c4a95",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 259,
+      "sha256": "d97b1c754d16659db35946858482a7b42c585fbb59b57f70c23a86d08e7503ce",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/Shot-Lab.html",
+      "category": "manuscript-companion",
+      "bytes": 19890,
+      "sha256": "23e17b7ab1c0f50906d3a452255999a2f3111afe42757c51aa4371aa8d272c92",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 290,
+      "sha256": "4877b2ac8e240bd0f488c48be6b40623ff33a294d5c40dce903db8a60a86d696",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/crosscheck.json",
+      "category": "manuscript-companion",
+      "bytes": 375,
+      "sha256": "de0906f9c65457d5bbb4e4cb967b62023c1b2678901431844625b479e4d7edcc",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/crosscheck.py",
+      "category": "manuscript-companion",
+      "bytes": 4199,
+      "sha256": "65161745ad2447ebd732fad9caa5f31726da8a8a7890470e2023363049ada34c",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/custody.json",
+      "category": "manuscript-companion",
+      "bytes": 454,
+      "sha256": "7014268142e3d035d3d08080ad67b8427dc303fca99a406607da2bffcb3c6353",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/custody.py",
+      "category": "manuscript-companion",
+      "bytes": 4182,
+      "sha256": "32f20e7413832644df9d06aa682a4650a2a3e4a79816e5089aea6acc461f5f91",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/integer_check.py",
+      "category": "manuscript-companion",
+      "bytes": 4973,
+      "sha256": "ffe0e1db5850e88cb990bf1dd3d9af53a5f2333da995eff6590a316f18ef1b68",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/missing.csv",
+      "category": "manuscript-companion",
+      "bytes": 478,
+      "sha256": "32c222347132e6e42b44a3b5e33913c2bf29f75d4c7c12cf3efb7f6b13435beb",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/movable.py",
+      "category": "manuscript-companion",
+      "bytes": 5036,
+      "sha256": "fa3122802e30dfb65ca097a8b6a540cff6cb7997da73e774369c097bc460b314",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/physical.py",
+      "category": "manuscript-companion",
+      "bytes": 7479,
+      "sha256": "aa1dcae59cfda30eba7d88cb834669a472a6e47205822915ea634b4c73f010b7",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/power.csv",
+      "category": "manuscript-companion",
+      "bytes": 2315,
+      "sha256": "b45cf22710751b10e0e7c58dac544b68862f0071eb7fbe4b4d77c55935d4b148",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/prior.csv",
+      "category": "manuscript-companion",
+      "bytes": 6316,
+      "sha256": "26ee599b556c8eb7210fb3f7f297c530263eb01b4c02c801842c4f73f3bbbafb",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/prior.py",
+      "category": "manuscript-companion",
+      "bytes": 1436,
+      "sha256": "71f6008c8d2538a114a3cbcfaea1a53784d478ed65fe6bb76856cff164041e8b",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/replay.py",
+      "category": "manuscript-companion",
+      "bytes": 2641,
+      "sha256": "0210fa8d8ecb1f8b68f9062bffca5cfafc3119007241776be31447e0af89b6c9",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/requirements.txt",
+      "category": "manuscript-companion",
+      "bytes": 96,
+      "sha256": "a52cbc9217780674324017493b5cbc4343b00d668fe44402c372b7716d48b1c3",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/response.py",
+      "category": "manuscript-companion",
+      "bytes": 5618,
+      "sha256": "b6a383fcd997493c08b2a41768177f2683610347c9bdcb00ebd5a5223b008497",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/search.csv",
+      "category": "manuscript-companion",
+      "bytes": 371356,
+      "sha256": "91ed7cab188bfda39b1fad011579f03e6e56f06208c4594b8bb6398b5287cff8",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/witness.csv",
+      "category": "manuscript-companion",
+      "bytes": 1444,
+      "sha256": "d2d6a214a1164e5d2403ce92673eaedb7fb902910554263d023dae93fd3b8c99",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-1.0/witness.py",
+      "category": "manuscript-companion",
+      "bytes": 6086,
+      "sha256": "e566788bd046f058eddeb4f6bcee84029d69ac21b8833932d3bf134a4b2ca100",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-1.0/LICENSE.md"
       ]
     },
     {

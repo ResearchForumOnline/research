@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Quantum Seal VI · 20 December 2026
+
+[Can four answers authorize two keys?](papers/quantum-seal-vi-1.0/) · [Working paper](papers/quantum-seal-vi-1.0/Quantum-Seal-VI.pdf) · [Try the shot calculator](https://talktoai.org/research/quantum-seal-vi/Shot-Lab.html) · [Data and code](papers/quantum-seal-vi-1.0/Quantum-Seal-VI-replay.zip) · [Zenodo · 10.5281/zenodo.25465593](https://doi.org/10.5281/zenodo.25465593) · [Academia.edu](https://www.academia.edu/184467275/Quantum_Seal_VI_Can_four_answers_authorize_two_keys)
+
+A shorter circuit could raise the four-answer score from 83.23597% to 83.24569% under one noise model. Simulations gave only a 40.39% chance of establishing a lead with the controls. No new hardware shots were taken.
+
 ## Quantum Seal V · 20 December 2026
 
 [Six symbols, four bits and 2.4 million shots](papers/quantum-seal-v-1.0/) · [Working paper](papers/quantum-seal-v-1.0/Quantum-Seal-V.pdf) · [Try the interactive lab](https://talktoai.org/research/quantum-seal-v/Boundary-Lab.html) · [Data and code](papers/quantum-seal-v-1.0/Quantum-Seal-V-replay.zip) · [Zenodo · 10.5281/zenodo.25464668](https://doi.org/10.5281/zenodo.25464668) · [Academia.edu](https://www.academia.edu/184465787/Quantum_Seal_V_Six_symbols_four_bits_and_2_4_million_shots)
