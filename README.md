@@ -6,6 +6,10 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Quantum AI Testing · 20 December 2026
+
+[Can ZBA Hive catch the lone dissenter?](papers/quantum-ai-testing-1.0/) · [Working paper](papers/quantum-ai-testing-1.0/Quantum-AI-Testing.pdf) · [Interactive chart](https://talktoai.org/research/quantum-ai-testing/Explore.html) · [1.2 million hardware shots and analysis](papers/quantum-ai-testing-1.0/Quantum-AI-Testing-archive.zip) · [Zenodo · 10.5281/zenodo.25435881](https://doi.org/10.5281/zenodo.25435881) · [Academia.edu](https://www.academia.edu/184417492/Quantum_AI_Testing_Can_ZBA_Hive_catch_the_lone_dissenter)
+
 ## Three tests on Tuna-9 · 20 December 2026
 
 [Three independent working papers](papers/tuna9-three-studies-1.0/) · [Read all three](papers/tuna9-three-studies-1.0/Three-tests-on-Tuna-9.pdf) · [3.6 million hardware shots and analysis](papers/tuna9-three-studies-1.0/Tuna9-three-studies.zip) · [Zenodo · 10.5281/zenodo.25434733](https://doi.org/10.5281/zenodo.25434733) · [Academia.edu](https://www.academia.edu/184410340/Three_tests_on_Tuna_9)
