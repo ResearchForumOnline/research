@@ -6,6 +6,10 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Three tests on Tuna-9 · 20 December 2026
+
+[Three independent working papers](papers/tuna9-three-studies-1.0/) · [Read all three](papers/tuna9-three-studies-1.0/Three-tests-on-Tuna-9.pdf) · [3.6 million hardware shots and analysis](papers/tuna9-three-studies-1.0/Tuna9-three-studies.zip) · [Zenodo · 10.5281/zenodo.25434733](https://doi.org/10.5281/zenodo.25434733) · [Academia.edu](https://www.academia.edu/184410340/Three_tests_on_Tuna_9)
+
 ## ZBA Hive · 19 December 2026
 
 [Three local reviewers, one disagreement bit each](papers/zba-hive-1.0/) · [Lab note](papers/zba-hive-1.0/hive-note.pdf) · [Measurements and replay](papers/zba-hive-1.0/hive.zip) · [Zenodo · 10.5281/zenodo.25432843](https://doi.org/10.5281/zenodo.25432843) · [Academia.edu](https://www.academia.edu/184408897/ZBA_Hive_Three_local_reviewers_one_disagreement_bit_each) · [TalkToAI](https://talktoai.org/research/zba-hive/)

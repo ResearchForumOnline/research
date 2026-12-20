@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 91,
-    "manuscript-companion": 202,
+    "manuscript": 94,
+    "manuscript-companion": 210,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 333,
     "source-ledger": 5
   },
-  "file_count": 668,
+  "file_count": 679,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -4612,6 +4612,105 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-09-27",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1658,
+      "sha256": "fa87fb07e2282c067b602f2944649d2fe3bb3b8aa824af633a4bac4f69b5fc53",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/PLAN.md",
+      "category": "manuscript",
+      "bytes": 2397,
+      "sha256": "75006d740542c91662a486a3948a25dddd94bcb65b17dd147bf61a895a32a25c",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 5750,
+      "sha256": "a2ac3b24acc0020fd8a39466305f4a8cb6d6b820135093b58e4089a6f5c64509",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/Three-tests-on-Tuna-9.pdf",
+      "category": "manuscript-companion",
+      "bytes": 184555,
+      "sha256": "f4cf224ca9d51f5a19e1f2ef9fc940e6de033952f5cb5f6256120de260e2c54e",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/Tuna9-three-studies.zip",
+      "category": "manuscript-companion",
+      "bytes": 4639998,
+      "sha256": "901b23d0bc9726205a12f7bc997d97424108694262d089afebe485ca6602751d",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 260,
+      "sha256": "3df954d8a93bf1bdc014c43fa601262d77b55c8cb0203ea6712f5ae09f3acc57",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/e.pdf",
+      "category": "manuscript-companion",
+      "bytes": 41106,
+      "sha256": "4a47ebe0f7a216cf8f3ecbaf8f169508d02f34cc870b4fa1e0093681615cae6e",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/h.pdf",
+      "category": "manuscript-companion",
+      "bytes": 50643,
+      "sha256": "0682188b22eac5cd0f530bc0920c64bdd9e412b11ba0bc64c81520773e8d7892",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/jobs.csv",
+      "category": "manuscript-companion",
+      "bytes": 6716,
+      "sha256": "8424bd1333aaa68874e5488c1fa30306bada838b1c845772dc7638479d6c1234",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/processor.csv",
+      "category": "manuscript-companion",
+      "bytes": 5555,
+      "sha256": "35cd0ade4cf68dadee59556649ba160dd4e3512682a08159de79827d249cb7f0",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/tuna9-three-studies-1.0/z.pdf",
+      "category": "manuscript-companion",
+      "bytes": 53959,
+      "sha256": "2cebfae407952c945a5c18e47bc13a50965bbc1f891bab68a39152e16de2e363",
+      "nearby_notices": [
+        "papers/tuna9-three-studies-1.0/LICENSE.md"
+      ]
     },
     {
       "path": "papers/tuna9-transfer-1.0/ARCHIVE.sha256",
