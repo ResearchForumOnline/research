@@ -1,0 +1,5 @@
+requests,source_bits,responses,distance0,distance1,distance2,error_sum,best_score
+1,2,2,2,2,0,2,0.75
+2,4,4,4,12,0,12,0.8125
+3,6,8,8,48,8,64,0.8333333333333334
+4,8,16,16,128,112,352,0.828125

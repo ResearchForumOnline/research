@@ -1,0 +1,6 @@
+k,quantum_pairs,pooled_requests,score,forecasts_only_for_other_splits
+0,0,4,0.828125,False
+1,1,3,0.8304102083333333,False
+2,2,2,0.8170704166666667,True
+3,3,1,0.803730625,True
+4,4,0,0.8216408333333334,True

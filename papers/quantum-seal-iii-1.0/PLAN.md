@@ -1,0 +1,23 @@
+# Quantum Seal III | Four requests with a four-bit message
+
+20 December 2026. Local prospective test for open non-commercial research. The original 82.8125% table and device rates from Quantum Seal II motivated this design. This is a pre-specified follow-up and a benchmark of communication, with no secret data, file encryption or security evaluation.
+
+## Same rules
+
+Alice sees four independent uniformly random pairs (u_i,v_i). Bob will receive four independent uniformly random selectors, one per pair. Alice sends exactly four classical bits before learning any selector. No feedback or timing information, cross-group pooling or additional input-dependent information. The parties can share independent randomness. Each group returns four guesses, scored by mean individual accuracy. The quantum strategy has pre-shared pairs as an explicit extra resource. The central controller in this experiment sees both settings, so the information restrictions are modeled, not physically enforced.
+
+## Methods and decision before hardware
+
+Compare every split into k separate Bell-assisted requests and a single pooled classical table for the other 4-k requests, for k from 0 to 4. Confirm the exact best table scores by distance counting, explicit constructions and exhaustive inputs. Compare the earlier classical 16-entry table. Fix k=1 as the candidate for hardware. Route requests on a public balanced rotation independent of inputs. For the other three requests send a 3-bit label selecting one of eight six-bit predictions. Use a Bell pair for the remaining request, with x = u XOR v. Alice measures Z or X, sends u XOR a and Bob measures (Z+X)/sqrt(2) or (Z-X)/sqrt(2) according to y. Bob returns the sent bit XOR b. The win condition is a XOR b = x AND y.
+
+Require exact agreement of the real four-bit software protocol with the additive score on all inputs and selector vectors for every role and pair of measurement outcomes. Simulate the paired and CZ-omitted circuits by statevector. Use six earlier four-setting profiles as a forecast only. Draw 20,000 studies of six 200,000-shot blocks in each noise scenario. Advance only when the hybrid projected mean after subtracting 0.005 from each prior paired setting exceeds 0.828125 by at least 0.001, all six blocks beat 0.828125 in at least 99% of these stressed studies, and no more than 1% of simulated CZ-omitted reference studies have any winning block. Require the ideal hybrid to exceed the bound. The forecast is conditional on the simulator, with no guarantee of actual performance.
+
+## New test only if promising
+
+Use only free Quantum Inspire Tuna-9 for 48 jobs. Six matched blocks, each with four paired jobs and four matched CZ-omitted controls of 50,000 shots each. Overall 1,200,000 paired and 1,200,000 controls. Rotate settings within jobs' submission order, alternate arm order by block, and retain every result including adverse blocks. No replacements or tuning. Use Q1 and Q4 as before. Require Q2 >70% high and Q2 minus Q6 at least 40 points on each job, verified from the right. Match all job IDs, backend, files, raw shot counts and histograms. Disclose local marginal changes over two percentage points at fixed local basis.
+
+Primary score for a group is (2.5 + p)/4, where p is the mean observed win fraction over all four balanced settings. This averages the classical part exactly over independent uniform inputs. The reference is 53/64. A repeatable win requires every paired block strictly above the reference, every omitted-CZ control at or below it and all integrity checks valid. Report the full range. Separately execute the complete four-bit protocol on a finite, committed challenge list with one group per physical shot and the same list in both arms. Report direct and matched classical performance, all-four-correct frequency and all four role positions. Require the literal paired protocol also to beat the classical table on the same list in every block for a positive overall verdict. A resource-matched classical alternative sends the first bit on the special slot. Four independent Bell requests use four separate shots per group and have mean p. These are transformations of the same measurements and are not extra physical shots.
+
+## Interpretation
+
+One physical job fixes x,y, and the list is used for local scoring. Neither the controller nor the data archive independently enforces secrecy of the other setting. An unrestricted classical controller can reach 100%. No claim about entanglement certification, throughput, stronger encryption, superiority outside this task or optimality across arbitrary quantum protocols. Stay local pending review.

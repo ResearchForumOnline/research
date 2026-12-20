@@ -6,6 +6,18 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Quantum Seal III · 20 December 2026
+
+[Four requests, four bits](papers/quantum-seal-iii-1.0/) · [Working paper](papers/quantum-seal-iii-1.0/Quantum-Seal-III.pdf) · [Compare strategies](https://talktoai.org/research/quantum-seal-iii/Four-requests.html) · [Data and code](papers/quantum-seal-iii-1.0/Quantum-Seal-III-replay.zip) · [Zenodo · 10.5281/zenodo.25457796](https://doi.org/10.5281/zenodo.25457796) · [Academia.edu](https://www.academia.edu/184458744/Quantum_Seal_III_Four_requests_four_bits)
+
+With four message bits for four requests, a shared pair helped most when it served just one request. The hybrid scored 83.041% against the 82.8125% classical limit for uniform inputs.
+
+## Quantum Seal II · 20 December 2026
+
+[When does a shared pair help?](papers/quantum-seal-ii-1.0/) · [Working paper](papers/quantum-seal-ii-1.0/Quantum-Seal-II.pdf) · [Compare the rules](https://talktoai.org/research/quantum-seal-ii/Quantum-Seal-II-explorer.html) · [Data and code](papers/quantum-seal-ii-1.0/Quantum-Seal-II-replay.zip) · [Zenodo · 10.5281/zenodo.25457792](https://doi.org/10.5281/zenodo.25457792) · [Academia.edu](https://www.academia.edu/184458742/Quantum_Seal_II_When_does_a_shared_pair_help)
+
+A two-approval service released three test files with fresh measurements and held all three new requests that reused old results. The shared pair also improved one-at-a-time retrieval.
+
 ## Quantum Seal · 20 December 2026
 
 [Two keys, one receipt and 4.8 million measurements](papers/quantum-seal-1.0/) · [Working paper](papers/quantum-seal-1.0/Quantum-Seal.pdf) · [Verify a receipt](https://talktoai.org/research/quantum-seal/Inspect.html) · [Data and code](papers/quantum-seal-1.0/Quantum-Seal-archive.zip) · [Zenodo · 10.5281/zenodo.25439752](https://doi.org/10.5281/zenodo.25439752) · [Academia.edu](https://www.academia.edu/184439422/Quantum_Seal_Two_keys_one_receipt_and_4_8_million_measurements)

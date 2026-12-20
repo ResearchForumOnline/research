@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Quantum Seal III | How many pairs?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#14363f;background:#faf8f3;font:17px/1.48 system-ui,sans-serif}main,header>div{width:min(96%,1030px);margin:auto;padding:24px}header{background:#092c35;border-bottom:5px solid #f6b674;color:white}h1,h2,.big{font:normal 2rem/1.16 Georgia,serif;margin:0 0 12px;letter-spacing:-.03em}h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-top:26px}p{margin:8px 0}header p{max-width:790px;color:#cce4dc}header>div{padding-bottom:30px}nav,.tag,label{font:700 .79rem/1.45 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.105em}nav{color:#ffc386;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.tag,label{color:#076853}section{padding:23px 0 30px;border-bottom:1px solid #b4c8c4}.columns{display:grid;grid-template-columns:38% 57%;column-gap:5%}.big{color:#006859;font-size:3.25rem;display:block;margin:13px 0 3px}input{width:100%;accent-color:#096c5c;margin:20px 0 16px}button{font:inherit;font-size:.91rem;padding:9px 12px;border:1px solid #86aaa3;background:transparent;color:#153b40;cursor:pointer;border-radius:4px;margin:2px 4px 5px 0}button:hover,button[aria-pressed=true]{background:#0b594f;color:white}input:focus-visible,button:focus-visible{outline:3px solid #a45716;outline-offset:3px}.small,small{color:#486063;font-size:.94rem}.row{margin:11px 0 15px}.row>div:first-child{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:5px}b{font-variant-numeric:tabular-nums}.track{height:12px;background:#e1ebe7;position:relative}.track:after{content:'';position:absolute;width:2px;background:#0c2734;top:-3px;bottom:-3px;left:64.0625%}.track i{background:#789693;display:block;height:100%;transition:width .14s}.best i{background:#00755d}.best b,.best span{color:#006352;font-weight:700}.bands{display:flex;min-height:72px;margin:19px 0 12px}.bands>div{display:grid;place-content:center;text-align:center;font-size:.95rem;padding:8px}.past{background:#ede9e0;width:45%}.mid{background:#bce7d7;width:25%}.future{background:#c9dedf;width:30%}.list{display:grid;grid-template-columns:1fr 1fr;gap:6%}.call{background:#e4f1eb;border-left:4px solid #0a7761;padding:16px 18px;margin-top:18px}footer{font-size:.87rem;color:#455a61;padding:20px 0}a{color:#006858}@media(max-width:740px){main,header>div{padding:18px 14px}.columns,.list{display:block}.chart{margin-top:25px}h2{font-size:1.68rem}.bands>div{font-size:.79rem}.list>div{margin-top:18px}.row{font-size:.95rem}nav{font-size:.73rem}}@media(prefers-reduced-motion:reduce){.track i{transition:none}}
+</style></head>
+<body><header><div><nav><span>TalkToAI &nbsp; / &nbsp; Quantum Seal III</span><span>20 December 2026</span></nav>
+<h1>How many pairs would you use?</h1>
+<p>You have four requests and four message bits. Each request asks for one of two equally likely bits. Pool the requests in a classical table, use a shared pair for each, or split the work.</p>
+</div></header><main>
+<noscript>This local explorer requires JavaScript. All main results are in the working paper.</noscript>
+<section class="columns">
+<div><label for="q">Accuracy of one assisted answer</label><output id="rate" for="q" class="big"></output><div id="mode" class="small"></div>
+<input id="q" type="range" min="74000" max="87000" step="1" aria-label="Accuracy in thousandths of a percent">
+<div><button data-key="p">New hardware</button><button data-key="old">Earlier run</button><button data-key="ideal">Ideal</button><button data-key="edge">Break-even</button></div>
+<div class="call" id="decision" aria-live="polite"></div></div>
+<div class="chart"><div class="tag">Group accuracy for each split</div><div id="bars"></div>
+<div class="small">The bars run from 70% to 90% to show small differences. The vertical line marks the exact four-request classical limit of 82.8125%.</div></div>
+</section>
+<section><h2>Why the middle can win</h2>
+<p>A three-bit table can get an average of 2.5 of three answers right. The last bit carries the assisted answer. The combined score is (2.5 + p) / 4, where p is the probability of a correct assisted answer.</p>
+<div class="bands"><div class="past"><b>0 pairs</b>Below 81.25%</div><div class="mid"><b>1 pair</b>81.25% to 83.33%</div><div class="future"><b>4 pairs</b>Above 83.33%</div></div>
+<p class="small">The regions show which split leads. There are ties at the exact boundaries of 13/16 and 5/6. The comparison covers these five choices. The two- and three-pair scores are projections, and each pair has a physical preparation cost.</p></section>
+<section><h2>What was actually measured?</h2><div class="list">
+<div><div class="tag">One pair per four requests</div><p id="measured"></p></div>
+<div><div class="tag">Four pairs per four requests</div><p id="reused"></p></div></div>
+<p>One controller knew both settings. A central classical computer with the same information could answer every request correctly. This benchmark cannot demonstrate independent stations, a live communication speedup or stronger encryption.</p></section>
+<footer>Shafaet Brady Hussain. Working paper with assistance from OpenAI Codex. Open non-commercial research. QuTech (2025), <a href="https://www.quantum-inspire.com/">Quantum Inspire Home</a>. All calculations run locally. Moving the slider submits no jobs.</footer></main>
+<script>
+const d={"control":0.4993075,"direct":0.8303952083333334,"extra":10768,"ideal":0.8535533905932733,"matched":0.828151875,"old":0.8234525,"p":0.8216408333333334};d.edge=13/16;
+const elem=k=>document.getElementById(k),pct=v=>(v*100).toFixed(4)+'%',describe=['All four pooled classically','1 pair + 3 pooled','2 pairs + 2 pooled','3 pairs + 1 plain bit','4 separate pairs'];
+const choice=document.querySelectorAll('[data-key]'),modes={p:'Measured on Tuna-9',old:'Quantum Seal II',ideal:'Ideal Bell protocol',edge:'Tie between zero and one pair'};
+function update(p,k){
+ const rates=[53/64,(2.5+p)/4,(2*13/16+2*p)/4,(.75+3*p)/4,p],max=Math.max(...rates);
+ elem('rate').textContent=pct(p);elem('mode').textContent=k?modes[k]:'Custom scenario';elem('q').value=Math.round(p*100000);
+ choice.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===k)));
+ elem('bars').innerHTML=rates.map((r,i)=>'<div class="row '+(Math.abs(r-max)<1e-10?'best':'')+'"><div><span>'+describe[i]+'</span><b>'+pct(r)+'</b></div><div class="track"><i style="width:'+((r-.70)*500)+'%"></i></div></div>').join('');
+ const lead=(max-rates[0])*100;
+ elem('decision').textContent=Math.abs(p-d.edge)<1e-10?'The one-pair hybrid ties the optimal classical table.':lead<1e-10?'The classical table leads here.':(rates.indexOf(max)===1?'The one-pair hybrid leads':'Four separate pairs lead')+' the classical table by '+lead.toFixed(3)+' percentage points.';
+}
+choice.forEach(b=>b.addEventListener('click',()=>update(d[b.dataset.key],b.dataset.key)));
+elem('q').addEventListener('input',()=>update(Number(elem('q').value)/100000));update(d.p,'p');
+elem('measured').textContent='The complete message replay scored '+pct(d.direct)+' against '+pct(d.matched)+' on the same inputs. The 1.2 million paired shots supplied one answer each. The software supplied three more. Another 1.2 million shots tested the control.';
+elem('reused').textContent='The same paired shots formed 300,000 groups of four with '+pct(d.p)+' accuracy. This reused separate measurements. The four pairs were never measured simultaneously.';
+</script></body></html>
