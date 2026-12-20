@@ -20,6 +20,7 @@ artifacts/spectramind-q-recursive-labels-1.0/** text eol=lf
 papers/spectramind-q-recursive-labels-1.0/*.tex text eol=lf
 artifacts/muse-q-glimmer-qwen4-1.0/** -text
 papers/muse-q-glimmer-qwen4-1.0/** -text
+papers/quantum-seal-v-1.0/** -text
 papers/quantum-seal-iv-1.0/** -text
 papers/quantum-seal-iii-1.0/** -text
 papers/quantum-seal-ii-1.0/** -text

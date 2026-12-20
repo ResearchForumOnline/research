@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## Quantum Seal V · 20 December 2026
+
+[Six symbols, four bits and 2.4 million shots](papers/quantum-seal-v-1.0/) · [Working paper](papers/quantum-seal-v-1.0/Quantum-Seal-V.pdf) · [Try the interactive lab](https://talktoai.org/research/quantum-seal-v/Boundary-Lab.html) · [Data and code](papers/quantum-seal-v-1.0/Quantum-Seal-V-replay.zip) · [Zenodo · 10.5281/zenodo.25464668](https://doi.org/10.5281/zenodo.25464668) · [Academia.edu](https://www.academia.edu/184465787/Quantum_Seal_V_Six_symbols_four_bits_and_2_4_million_shots)
+
+Zero Boundary Algebra (ZBA) fits five data bits into a balanced 14-bit word. Grouping the nine qubit readings before DEFLATE gave a protected file 9.05% smaller than the raw input. A separate test of qubit roles reached 83.23597%, with uncertainty in the lead over the original route.
+
 ## Quantum Seal IV · 20 December 2026
 
 [When should you use a shared pair?](papers/quantum-seal-iv-1.0/) · [Working paper](papers/quantum-seal-iv-1.0/Quantum-Seal-IV.pdf) · [Explore the results](https://talktoai.org/research/quantum-seal-iv/Four-bits.html) · [Data and code](papers/quantum-seal-iv-1.0/Quantum-Seal-IV-replay.zip) · [Zenodo · 10.5281/zenodo.25460844](https://doi.org/10.5281/zenodo.25460844) · [Academia.edu](https://www.academia.edu/184462624/Quantum_Seal_IV_When_should_you_use_a_shared_pair)

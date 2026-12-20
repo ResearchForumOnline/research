@@ -1,0 +1,122 @@
+{
+  "arms": {
+    "a": {
+      "IV_only": 73355,
+      "flags": 0,
+      "high": 0.8322840625,
+      "historical_blocks": 4,
+      "lag": [
+        "split",
+        "split",
+        "split",
+        "split",
+        "split",
+        "split"
+      ],
+      "low": 0.83190890625,
+      "markers": 24,
+      "mean": 0.832109609375,
+      "n": 600000,
+      "parity": 0.822145,
+      "split_only": 76005,
+      "wins": 493287
+    },
+    "b": {
+      "IV_only": 73540,
+      "flags": 0,
+      "high": 0.8325028125,
+      "historical_blocks": 6,
+      "lag": [
+        "split",
+        "split",
+        "split",
+        "split",
+        "split",
+        "split"
+      ],
+      "low": 0.8321090625,
+      "markers": 24,
+      "mean": 0.8323597135416667,
+      "n": 600000,
+      "parity": 0.8244316666666667,
+      "split_only": 76073,
+      "wins": 494659
+    },
+    "c": {
+      "IV_only": 66534,
+      "flags": 0,
+      "high": 0.7973234375,
+      "historical_blocks": 0,
+      "lag": [
+        "split",
+        "tieClass",
+        "tieClass",
+        "tieClass",
+        "tieClass",
+        "tieClass"
+      ],
+      "low": 0.79662015625,
+      "markers": 24,
+      "mean": 0.7969738020833333,
+      "n": 600000,
+      "parity": 0.5009033333333334,
+      "split_only": 69163,
+      "wins": 300542
+    },
+    "d": {
+      "IV_only": 73011,
+      "flags": 2,
+      "high": 0.83223375,
+      "historical_blocks": 1,
+      "lag": [
+        "split",
+        "tieClass",
+        "tieClass",
+        "split",
+        "split",
+        "split"
+      ],
+      "low": 0.82498,
+      "markers": 24,
+      "mean": 0.8300395052083334,
+      "n": 600000,
+      "parity": 0.8032183333333334,
+      "split_only": 75225,
+      "wins": 481931
+    }
+  },
+  "contrasts": [
+    {
+      "arm": "b",
+      "difference": 0.002286666666666659,
+      "high": 0.005034959681946647,
+      "low": -0.0004616263486133293,
+      "positive_blocks": 4,
+      "robust": false,
+      "robust_blocks": 4,
+      "score_delta": 0.00025010416666666584,
+      "score_high": 0.0005506987152129146,
+      "score_low": -5.0490381879582894e-05
+    },
+    {
+      "arm": "d",
+      "difference": -0.018926666666666685,
+      "high": 0.015422154635920001,
+      "low": -0.05327548796925337,
+      "positive_blocks": 0,
+      "robust": false,
+      "robust_blocks": 0,
+      "score_delta": -0.002070104166666669,
+      "score_high": 0.00168679816330375,
+      "score_low": -0.005827006496637087
+    }
+  ],
+  "controls": true,
+  "duration": 1212.971283,
+  "earliest": "2026-12-20T20:12:07.773759Z",
+  "jobs": 96,
+  "last": "2026-12-20T21:38:18.589138Z",
+  "markers": true,
+  "shots": 2400000,
+  "target": 0.8320094401041667
+}

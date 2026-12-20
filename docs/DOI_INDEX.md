@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all thirty works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all thirty-one works](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -8,6 +8,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Working paper | Replication files | Archived version |
 | --- | --- | --- |
+| [Quantum Seal V](../papers/quantum-seal-v-1.0/) | [Replication ZIP](../papers/quantum-seal-v-1.0/Quantum-Seal-V-replay.zip) | 2026-12-20 · [10.5281/zenodo.25464668](https://doi.org/10.5281/zenodo.25464668) |
 | [Quantum Seal IV](../papers/quantum-seal-iv-1.0/) | [Replication ZIP](../papers/quantum-seal-iv-1.0/Quantum-Seal-IV-replay.zip) | 2026-12-20 · [10.5281/zenodo.25460844](https://doi.org/10.5281/zenodo.25460844) |
 | [Quantum Seal III](../papers/quantum-seal-iii-1.0/) | [Replication ZIP](../papers/quantum-seal-iii-1.0/Quantum-Seal-III-replay.zip) | 2026-12-20 · [10.5281/zenodo.25457796](https://doi.org/10.5281/zenodo.25457796) |
 | [Quantum Seal II](../papers/quantum-seal-ii-1.0/) | [Replication ZIP](../papers/quantum-seal-ii-1.0/Quantum-Seal-II-replay.zip) | 2026-12-20 · [10.5281/zenodo.25457792](https://doi.org/10.5281/zenodo.25457792) |
