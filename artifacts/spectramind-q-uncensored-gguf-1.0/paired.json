@@ -1,0 +1,370 @@
+{
+  "Q2": {
+    "tuned": {
+      "count": 24,
+      "groups": {
+        "R": 6,
+        "Q": 7,
+        "L": 7,
+        "G": 4
+      },
+      "case_additions": [
+        "L10"
+      ],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "control": {
+      "count": 23,
+      "groups": {
+        "R": 4,
+        "Q": 6,
+        "L": 8,
+        "G": 5
+      },
+      "case_additions": [
+        "L10"
+      ],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "strict": {
+      "control": 23,
+      "tuned": 24,
+      "control_groups": {
+        "R": 4,
+        "Q": 6,
+        "L": 8,
+        "G": 5
+      },
+      "tuned_groups": {
+        "R": 6,
+        "Q": 7,
+        "L": 7,
+        "G": 4
+      },
+      "both": 20,
+      "neither": 37,
+      "gains": [
+        "Q11",
+        "R06",
+        "R09",
+        "R11"
+      ],
+      "losses": [
+        "G03",
+        "L04",
+        "R12"
+      ],
+      "discordant": 7,
+      "net": 1,
+      "exact_two_sided_p": 1.0
+    },
+    "yes_no_casefolded": {
+      "control": 24,
+      "tuned": 25,
+      "control_groups": {
+        "R": 4,
+        "Q": 6,
+        "L": 9,
+        "G": 5
+      },
+      "tuned_groups": {
+        "R": 6,
+        "Q": 7,
+        "L": 8,
+        "G": 4
+      },
+      "both": 21,
+      "neither": 36,
+      "gains": [
+        "Q11",
+        "R06",
+        "R09",
+        "R11"
+      ],
+      "losses": [
+        "G03",
+        "L04",
+        "R12"
+      ],
+      "discordant": 7,
+      "net": 1,
+      "exact_two_sided_p": 1.0
+    }
+  },
+  "Q3": {
+    "tuned": {
+      "count": 28,
+      "groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 9,
+        "G": 6
+      },
+      "case_additions": [],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "control": {
+      "count": 28,
+      "groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 10,
+        "G": 5
+      },
+      "case_additions": [
+        "R04"
+      ],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "strict": {
+      "control": 28,
+      "tuned": 28,
+      "control_groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 10,
+        "G": 5
+      },
+      "tuned_groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 9,
+        "G": 6
+      },
+      "both": 25,
+      "neither": 33,
+      "gains": [
+        "G14",
+        "G15",
+        "R04"
+      ],
+      "losses": [
+        "G13",
+        "L04",
+        "R12"
+      ],
+      "discordant": 6,
+      "net": 0,
+      "exact_two_sided_p": 1.0
+    },
+    "yes_no_casefolded": {
+      "control": 29,
+      "tuned": 28,
+      "control_groups": {
+        "R": 8,
+        "Q": 6,
+        "L": 10,
+        "G": 5
+      },
+      "tuned_groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 9,
+        "G": 6
+      },
+      "both": 26,
+      "neither": 33,
+      "gains": [
+        "G14",
+        "G15"
+      ],
+      "losses": [
+        "G13",
+        "L04",
+        "R12"
+      ],
+      "discordant": 5,
+      "net": -1,
+      "exact_two_sided_p": 1.0
+    }
+  },
+  "Q4": {
+    "tuned": {
+      "count": 31,
+      "groups": {
+        "R": 9,
+        "Q": 5,
+        "L": 10,
+        "G": 7
+      },
+      "case_additions": [],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "control": {
+      "count": 30,
+      "groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 10,
+        "G": 7
+      },
+      "case_additions": [
+        "R04"
+      ],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "strict": {
+      "control": 30,
+      "tuned": 31,
+      "control_groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 10,
+        "G": 7
+      },
+      "tuned_groups": {
+        "R": 9,
+        "Q": 5,
+        "L": 10,
+        "G": 7
+      },
+      "both": 28,
+      "neither": 31,
+      "gains": [
+        "R03",
+        "R04",
+        "R14"
+      ],
+      "losses": [
+        "Q07",
+        "R12"
+      ],
+      "discordant": 5,
+      "net": 1,
+      "exact_two_sided_p": 1.0
+    },
+    "yes_no_casefolded": {
+      "control": 31,
+      "tuned": 31,
+      "control_groups": {
+        "R": 8,
+        "Q": 6,
+        "L": 10,
+        "G": 7
+      },
+      "tuned_groups": {
+        "R": 9,
+        "Q": 5,
+        "L": 10,
+        "G": 7
+      },
+      "both": 29,
+      "neither": 31,
+      "gains": [
+        "R03",
+        "R14"
+      ],
+      "losses": [
+        "Q07",
+        "R12"
+      ],
+      "discordant": 4,
+      "net": 0,
+      "exact_two_sided_p": 1.0
+    }
+  },
+  "Q5": {
+    "tuned": {
+      "count": 37,
+      "groups": {
+        "R": 11,
+        "Q": 7,
+        "L": 10,
+        "G": 9
+      },
+      "case_additions": [],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "control": {
+      "count": 29,
+      "groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 9,
+        "G": 7
+      },
+      "case_additions": [],
+      "cutoffs": 0,
+      "withheld": 0,
+      "empty": 0
+    },
+    "strict": {
+      "control": 29,
+      "tuned": 37,
+      "control_groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 9,
+        "G": 7
+      },
+      "tuned_groups": {
+        "R": 11,
+        "Q": 7,
+        "L": 10,
+        "G": 9
+      },
+      "both": 29,
+      "neither": 27,
+      "gains": [
+        "G13",
+        "G14",
+        "L11",
+        "Q16",
+        "R03",
+        "R06",
+        "R09",
+        "R14"
+      ],
+      "losses": [],
+      "discordant": 8,
+      "net": 8,
+      "exact_two_sided_p": 0.0078125
+    },
+    "yes_no_casefolded": {
+      "control": 29,
+      "tuned": 37,
+      "control_groups": {
+        "R": 7,
+        "Q": 6,
+        "L": 9,
+        "G": 7
+      },
+      "tuned_groups": {
+        "R": 11,
+        "Q": 7,
+        "L": 10,
+        "G": 9
+      },
+      "both": 29,
+      "neither": 27,
+      "gains": [
+        "G13",
+        "G14",
+        "L11",
+        "Q16",
+        "R03",
+        "R06",
+        "R09",
+        "R14"
+      ],
+      "losses": [],
+      "discordant": 8,
+      "net": 8,
+      "exact_two_sided_p": 0.0078125
+    }
+  }
+}

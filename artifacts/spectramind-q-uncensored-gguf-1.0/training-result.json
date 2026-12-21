@@ -1,0 +1,63 @@
+{
+  "model": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "base_revision": "726ee5fe760f14ab5cc2e28851e680cf5bdf96a9",
+  "source_precision": "Q8_0",
+  "base": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF/resolve/726ee5fe760f14ab5cc2e28851e680cf5bdf96a9/Muse-Glimmer-1.5-30B-Uncensored-Q8_0.gguf",
+  "base_sha256": "804a11de4dda3d941ff43a3e3fb279288d0d5cf27a92a1e0624ec807b3dd20d7",
+  "sha256": "3406a44cbab2fce6338526ad2002237b9565ba10f23f6975abc392ee0b8bb4b0",
+  "train": 406,
+  "dev": 28,
+  "adapted_layers": [
+    40,
+    51
+  ],
+  "targets": [
+    "attn_q",
+    "attn_k",
+    "attn_v",
+    "attn_output"
+  ],
+  "rank": 8,
+  "alpha": 16,
+  "seed": 72195,
+  "peak_lr": 0.00012,
+  "steps": 150,
+  "selected_step": 150,
+  "total_steps": 150,
+  "epochs": 1,
+  "dev_loss_before": 2.156063130527636,
+  "dev_loss_selected": 1.0420168182778595,
+  "dev_loss_history": [
+    [
+      38,
+      1.4810440524471955
+    ],
+    [
+      75,
+      1.1984964700236274
+    ],
+    [
+      112,
+      1.0722115416067384
+    ],
+    [
+      150,
+      1.0420168182778595
+    ]
+  ],
+  "trainable": 3391488,
+  "adapter_tensors": 96,
+  "devices": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "torch": "2.11.0+cu130",
+  "input_sha256": "91f070916686f3bd878f6519ba460a30a6d2d33aea6ff2a39688583e0ffc792f",
+  "template_sha256": "316a51f859cce60333ea2eb107f8c06273d27c9896f090d6d4dd62efc2ef6316",
+  "training_loss_mean_batch": 1.38713982774488,
+  "seconds": 582.8,
+  "peak_gpu_mib": [
+    7259,
+    8218
+  ]
+}

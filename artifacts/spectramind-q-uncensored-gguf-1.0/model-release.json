@@ -1,0 +1,137 @@
+{
+  "repository": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "revision": "c4fcaf27402efe8d994fc6db89bc5e5e8bd1aae0",
+  "public": true,
+  "mode": "Hub SHA256 for each GGUF plus 64 KiB samples from the header, a trained projection and the file tail. Full byte comparison for documents and images.",
+  "models": {
+    "Q2": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q2_K.gguf",
+      "sha256": "2de02e745e7ce76bd9df3240bbd9a005293c73db4e9316b3eb08d1c1953989ae",
+      "bytes": 11810990304,
+      "samples": [
+        {
+          "start": 0,
+          "bytes": 65536,
+          "sha256": "c5ddf5910bdf63415fd509a92a7d8ad624969a7e806f9fd61c49e61958778ec8"
+        },
+        {
+          "start": 9938624224,
+          "bytes": 65536,
+          "sha256": "7ac4cc60ca68fa04fcbeac6b0769524a84884c4430f12477b326d787bbab8e12"
+        },
+        {
+          "start": 11810924768,
+          "bytes": 65536,
+          "sha256": "e3f99f64d8c073253537fd2337024cf2e0e938820c7f32b745a2c97b7f09e201"
+        }
+      ]
+    },
+    "Q3": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q3_K_M.gguf",
+      "sha256": "ae4df169572bccfb8c523e0ab9c75e0a077b82eea8ab10cc6c8d2bb85842fed0",
+      "bytes": 14726055200,
+      "samples": [
+        {
+          "start": 0,
+          "bytes": 65536,
+          "sha256": "866b758a8987d769348f9f588b7904f7e304953b2b53c6263251b75e013037a4"
+        },
+        {
+          "start": 12524536608,
+          "bytes": 65536,
+          "sha256": "7ac4cc60ca68fa04fcbeac6b0769524a84884c4430f12477b326d787bbab8e12"
+        },
+        {
+          "start": 14725989664,
+          "bytes": 65536,
+          "sha256": "d559ef641080c25b577968bfe432a536c9cd558922f9eeaeb3bcfad2bac97dce"
+        }
+      ]
+    },
+    "Q4": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
+      "sha256": "b04f5ba0418ad01302437c6304274e3fccb86b667cfa6565c34b510f95921497",
+      "bytes": 17930709536,
+      "samples": [
+        {
+          "start": 0,
+          "bytes": 65536,
+          "sha256": "866b758a8987d769348f9f588b7904f7e304953b2b53c6263251b75e013037a4"
+        },
+        {
+          "start": 15220486176,
+          "bytes": 65536,
+          "sha256": "7ac4cc60ca68fa04fcbeac6b0769524a84884c4430f12477b326d787bbab8e12"
+        },
+        {
+          "start": 17930644000,
+          "bytes": 65536,
+          "sha256": "25d1b56db5ce7a0d41718f9aab77b98c167f66c26467916293ea5d71e6d8f2cf"
+        }
+      ]
+    },
+    "Q5": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q5_K_M.gguf",
+      "sha256": "bedab19c571b97fd3768e3f01ee2872ce79bdd19554f1f95f996653e324c81b6",
+      "bytes": 20721809952,
+      "samples": [
+        {
+          "start": 0,
+          "bytes": 65536,
+          "sha256": "866b758a8987d769348f9f588b7904f7e304953b2b53c6263251b75e013037a4"
+        },
+        {
+          "start": 17758552096,
+          "bytes": 65536,
+          "sha256": "7ac4cc60ca68fa04fcbeac6b0769524a84884c4430f12477b326d787bbab8e12"
+        },
+        {
+          "start": 20721744416,
+          "bytes": 65536,
+          "sha256": "87c44884509674177602841443c5d01ecf4212fd246bbfe5285987015eacceab"
+        }
+      ]
+    }
+  },
+  "documents": {
+    "builds.json": "543019ad1fcb1ad3eb926214b1ba8a23b9f12535b2c37e99ce20df9f3b6581d7",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "local-checks.json": "00221d8938f56d82b8d3c67bc6f7d99871afda6aca1023735cd0db26f127782c",
+    "NOTICE.txt": "1ad7ebaff898bf0173ceeaa9670f1c7f6d4c938961616a26576959af2a6b5bb7",
+    "README.md": "864d6e84cb70ac7212b1fb9483c28b30d7a3a3b3a672a938bee294d1449c1580",
+    "SHA256SUMS": "fe7e7bef230fa37196da9491b8a51f517bcabdee0719e90118a1a72cf575bc99",
+    "spectramind-q-gguf-four-precisions.png": "bb887b71f817ef9fa0234354c8898b50eda913312ae1ac178046f4d6b1697a39",
+    "spectramind-q-muse-glimmer-1-5-30b-uncensored-gguf.png": "3778c726740ab5db235412705314184e3a4f80d7980b2f7824669406cc356eca",
+    "spectramind-q-research-observatory.png": "05df5969227c92d7435035579cf7b62437b5840e613ad4f8adbdc183e28ec2d2",
+    "training-result.json": "1f5670ae71960136d24ff0b263363c4dc49186c5cb0ff21ea61a477cdf633b13",
+    "USAGE_POLICY.md": "d04f6dc1bba1bdef906c089b0e1b773dbdcc2189165f8ee776ba8f54081056af"
+  },
+  "tags": [
+    "gguf",
+    "llama.cpp",
+    "muse-glimmer",
+    "muse-glimmer-1.5",
+    "30b",
+    "uncensored",
+    "abliterated",
+    "atomic-chat",
+    "spectramind-q",
+    "local-llm",
+    "quantized",
+    "q2_k",
+    "q3_k_m",
+    "q4_k_m",
+    "q5_k_m",
+    "conversational",
+    "research-assistant",
+    "lora",
+    "text-generation",
+    "en",
+    "base_model:AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "base_model:finetune:AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us",
+    "imatrix"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "question_set": "8637b5623c1cd1768ed66369c0ec31eec68159c5c00c3f430e5cb683acb4363e",
+  "training_inputs": "91f070916686f3bd878f6519ba460a30a6d2d33aea6ff2a39688583e0ffc792f",
+  "question_count": 64,
+  "train": {
+    "records": 406,
+    "body_substring": [],
+    "questions_sharing_eight_consecutive_words": [],
+    "questions_too_short_for_word_test": 0
+  },
+  "dev": {
+    "records": 28,
+    "body_substring": [],
+    "questions_sharing_eight_consecutive_words": [],
+    "questions_too_short_for_word_test": 0
+  }
+}

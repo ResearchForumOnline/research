@@ -1,0 +1,495 @@
+{
+  "model_id": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "model_revision": "c4fcaf27402efe8d994fc6db89bc5e5e8bd1aae0",
+  "Q8_url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF/resolve/726ee5fe760f14ab5cc2e28851e680cf5bdf96a9/Muse-Glimmer-1.5-30B-Uncensored-Q8_0.gguf",
+  "Q8_bytes": 29612982752,
+  "Q8_sha256": "804a11de4dda3d941ff43a3e3fb279288d0d5cf27a92a1e0624ec807b3dd20d7",
+  "source_tensors": {
+    "blk.40.attn_k.weight": {
+      "offset": 23470707168,
+      "bytes": 1810432,
+      "sha256": "928b8a9f7bf1e13a831b6fe6dd8dc531600b5d49073bd6eb177a9faff672c5c5"
+    },
+    "blk.40.attn_output.weight": {
+      "offset": 23472544736,
+      "bytes": 28966912,
+      "sha256": "a55c62d7489a3a043b2deb5f6e1732325cd6d6b2f38c739fbd7960bdf6931dfb"
+    },
+    "blk.40.attn_q.weight": {
+      "offset": 23501511648,
+      "bytes": 28966912,
+      "sha256": "44d0ea323d7b3221079a663ce4b5fc4453d0c93857be3253fdfe8cad0eae8f95"
+    },
+    "blk.40.attn_v.weight": {
+      "offset": 23530479072,
+      "bytes": 1810432,
+      "sha256": "b1a10a030929f5dea138b644d5a76a4fed42de57de9d8339551353ebbb9dda69"
+    },
+    "blk.41.attn_k.weight": {
+      "offset": 23984977376,
+      "bytes": 1810432,
+      "sha256": "4a5c9122185b6826600290152ac727eeba76b816cc1670b5a5562b1de8a1f8a9"
+    },
+    "blk.41.attn_output.weight": {
+      "offset": 23986814944,
+      "bytes": 28966912,
+      "sha256": "34c62fdbee435335e00e5af13f6f63111c760a2c6561383727785219372e0410"
+    },
+    "blk.41.attn_q.weight": {
+      "offset": 24015781856,
+      "bytes": 28966912,
+      "sha256": "e45ec2e107c28eca898bce8515a716fa7ffe89a3ecbc3e2cbf38911f0a8bb2ea"
+    },
+    "blk.41.attn_v.weight": {
+      "offset": 24044749280,
+      "bytes": 1810432,
+      "sha256": "613e8fac0694b2bcd179093821edfc2472c1ff779cf66bcd2d796c803ea0ec3f"
+    },
+    "blk.42.attn_k.weight": {
+      "offset": 24499247584,
+      "bytes": 1810432,
+      "sha256": "7157636b8a9840cb35fc38cc25064ee0b278da204b65e7a737a22c61f56ea09f"
+    },
+    "blk.42.attn_output.weight": {
+      "offset": 24501085152,
+      "bytes": 28966912,
+      "sha256": "ce95f7f4826090b17d6f7a9751926be2049443e7a79cb95ca20e2b5fd54995de"
+    },
+    "blk.42.attn_q.weight": {
+      "offset": 24530052064,
+      "bytes": 28966912,
+      "sha256": "00a5097162a9ab69e81e38d6e93b7e6a2d647c132fb94fe8c96d370a7af78b62"
+    },
+    "blk.42.attn_v.weight": {
+      "offset": 24559019488,
+      "bytes": 1810432,
+      "sha256": "549fbd2fa60b2ba39c6abf3b96226ad01f7c7887a34b6e922b07447e5671ecd5"
+    },
+    "blk.43.attn_k.weight": {
+      "offset": 25013517792,
+      "bytes": 1810432,
+      "sha256": "567f563833a0a71e342f90a44250ebfd13e002c45b52e492bf0e062ec8c31b41"
+    },
+    "blk.43.attn_output.weight": {
+      "offset": 25015355360,
+      "bytes": 28966912,
+      "sha256": "f122bdc57a965e55986a482842579ce12c6c0fa431b8bfbaa60cdcd1ee04d300"
+    },
+    "blk.43.attn_q.weight": {
+      "offset": 25044322272,
+      "bytes": 28966912,
+      "sha256": "1fe908c09a8e6cc20bddbda9742eb4ec5bb2f39d6dd861c86ebef1c7cf16d403"
+    },
+    "blk.43.attn_v.weight": {
+      "offset": 25073289696,
+      "bytes": 1810432,
+      "sha256": "20cb8a6615a6bac9acadd2bd4b4898fbb2f3a64bce417add3a5beb0c42ccec91"
+    },
+    "blk.44.attn_k.weight": {
+      "offset": 25527788000,
+      "bytes": 1810432,
+      "sha256": "97c26346a5296d6ca31dc23eda7cdcae86ae9c324e4984bd2a809b2608931bc1"
+    },
+    "blk.44.attn_output.weight": {
+      "offset": 25529625568,
+      "bytes": 28966912,
+      "sha256": "32c315a040a7f203de953318c7cac83c2a91afe4cc0f743729c75213aed32f6f"
+    },
+    "blk.44.attn_q.weight": {
+      "offset": 25558592480,
+      "bytes": 28966912,
+      "sha256": "a182bc9689b98f808d7c53329d4500abad81bfda1d6ec90837aece54d58f26e0"
+    },
+    "blk.44.attn_v.weight": {
+      "offset": 25587559904,
+      "bytes": 1810432,
+      "sha256": "0c519a60938575762aced8331170339ab1d1865b2653e70d20b518165f4e804b"
+    },
+    "blk.45.attn_k.weight": {
+      "offset": 26042058208,
+      "bytes": 1810432,
+      "sha256": "91ae7ca815267288e98acd5344ea85d22bec1944edcf2ff63b7f02f5b7d197ab"
+    },
+    "blk.45.attn_output.weight": {
+      "offset": 26043895776,
+      "bytes": 28966912,
+      "sha256": "a19b5c06a17628d71ab398816110212aee269f8c23a923fb387594811ec33760"
+    },
+    "blk.45.attn_q.weight": {
+      "offset": 26072862688,
+      "bytes": 28966912,
+      "sha256": "4b578b483de83c2ae3d0ffe027671da5044657a179936a326e22333e4ad95175"
+    },
+    "blk.45.attn_v.weight": {
+      "offset": 26101830112,
+      "bytes": 1810432,
+      "sha256": "1343a9dc8273f9201e86d08cc3b31f85ad2a99bfcf6efb61c12a5dae685c847e"
+    },
+    "blk.46.attn_k.weight": {
+      "offset": 26556328416,
+      "bytes": 1810432,
+      "sha256": "2cea9ab9c26a110596a851ced3d71151169f2518dde9754cb9ad4443ff60f41f"
+    },
+    "blk.46.attn_output.weight": {
+      "offset": 26558165984,
+      "bytes": 28966912,
+      "sha256": "2506a4ca130c0fdc6955cf4d5ebeb401667419c1734c9b7c5cc79bda271904a4"
+    },
+    "blk.46.attn_q.weight": {
+      "offset": 26587132896,
+      "bytes": 28966912,
+      "sha256": "5a88114de2e66d334f95a61299ec426ebdfccd697ca8d40f652314d655ec11c4"
+    },
+    "blk.46.attn_v.weight": {
+      "offset": 26616100320,
+      "bytes": 1810432,
+      "sha256": "9e4ccdd5f5fe20804257003d264609122d288db21984588a0cc9f80eaf82eb7d"
+    },
+    "blk.47.attn_k.weight": {
+      "offset": 27070598624,
+      "bytes": 1810432,
+      "sha256": "4a800473d23882f0bc908a876fed9d8a3aefcd3b2fc22007324e4b7850e66534"
+    },
+    "blk.47.attn_output.weight": {
+      "offset": 27072436192,
+      "bytes": 28966912,
+      "sha256": "0740aa8b18867db491716c034f34b99d953c2816c27e58a17da039e2e979a5d0"
+    },
+    "blk.47.attn_q.weight": {
+      "offset": 27101403104,
+      "bytes": 28966912,
+      "sha256": "453142729471221a190867add35bf8e88f2af7483d30482447dffabebbe5038d"
+    },
+    "blk.47.attn_v.weight": {
+      "offset": 27130370528,
+      "bytes": 1810432,
+      "sha256": "e83158cb0bb7252cfb7c2c8d55990bbd9b9cef44801bbb19db83909053470447"
+    },
+    "blk.48.attn_k.weight": {
+      "offset": 27584868832,
+      "bytes": 1810432,
+      "sha256": "3caacb11834641b887f667109aab7786ae03fb804c20b27a0357120bad6c89fa"
+    },
+    "blk.48.attn_output.weight": {
+      "offset": 27586706400,
+      "bytes": 28966912,
+      "sha256": "ddf9df87ace8a16740eafbb8c1a5485c195c9c0f77b5a00406bf11a2baf3f27e"
+    },
+    "blk.48.attn_q.weight": {
+      "offset": 27615673312,
+      "bytes": 28966912,
+      "sha256": "a949bfa9c46bd42e67d32652729002672fc1e7f76a5a33088a50f21ace27ecde"
+    },
+    "blk.48.attn_v.weight": {
+      "offset": 27644640736,
+      "bytes": 1810432,
+      "sha256": "31db77e451342c63a7ba166390f351f203cb2bfea942096d399eb9eb1b324a99"
+    },
+    "blk.49.attn_k.weight": {
+      "offset": 28099139040,
+      "bytes": 1810432,
+      "sha256": "1db13ef4118f489d7a73a95954b9124c4b4aa99d2130cc7bef11b6ce830d797a"
+    },
+    "blk.49.attn_output.weight": {
+      "offset": 28100976608,
+      "bytes": 28966912,
+      "sha256": "2e6e4620db88d594831aa16412c3968841988b83f5c5b3b1fb2a68156ba7653b"
+    },
+    "blk.49.attn_q.weight": {
+      "offset": 28129943520,
+      "bytes": 28966912,
+      "sha256": "e1ee5115ca32cac9c35f601539c4cdd8fdc81fa7d2e1cfe17096ef81d2af66a8"
+    },
+    "blk.49.attn_v.weight": {
+      "offset": 28158910944,
+      "bytes": 1810432,
+      "sha256": "e21c09f4fcfaf55ea90c83baefc8881f22b44e0419ed5933f475eea8823af45d"
+    },
+    "blk.50.attn_k.weight": {
+      "offset": 28613409248,
+      "bytes": 1810432,
+      "sha256": "ba81414b304bc8884038d4082f4e85d24748eae48359dc786e840632d95328a4"
+    },
+    "blk.50.attn_output.weight": {
+      "offset": 28615246816,
+      "bytes": 28966912,
+      "sha256": "08ce10b3f0b41a8791db86ba6df796a069bb730c01d814710a87a33e5ac47d5c"
+    },
+    "blk.50.attn_q.weight": {
+      "offset": 28644213728,
+      "bytes": 28966912,
+      "sha256": "6b63529a64aee2c55bd0af98e2c56a81d05e9f14ee790599ed89949a5fd76436"
+    },
+    "blk.50.attn_v.weight": {
+      "offset": 28673181152,
+      "bytes": 1810432,
+      "sha256": "3e5e13489ef3cd8239d645ae82aed0ede80c3e7b2ca85c0f28906d03723887cf"
+    },
+    "blk.51.attn_k.weight": {
+      "offset": 29127679456,
+      "bytes": 1810432,
+      "sha256": "f5700e2fa4c7ea71c30b1e81be0c7da66e4a0b17a3dff90a3a491831dc413ecd"
+    },
+    "blk.51.attn_output.weight": {
+      "offset": 29129517024,
+      "bytes": 28966912,
+      "sha256": "3a1f841917c69109d51706d3bd4d6fff210366b68b94c851a046b2df0d58bc34"
+    },
+    "blk.51.attn_q.weight": {
+      "offset": 29158483936,
+      "bytes": 28966912,
+      "sha256": "c08283d9747e7665d6e555db629b0812ef45de8785beccba96ab7ba0f0f1c0c7"
+    },
+    "blk.51.attn_v.weight": {
+      "offset": 29187451360,
+      "bytes": 1810432,
+      "sha256": "130d4c61ca1db9c843a8cc21faae5847d0591f456123a4cab2d41f84b12e1386"
+    }
+  },
+  "layouts": {
+    "Q2": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q2_K.gguf",
+      "bytes": 11810990304,
+      "label": "SpectraMind Q | Muse Glimmer 1.5 30B Uncensored | Q2_K",
+      "header_bytes": 13127136,
+      "offsets": {
+        "blk.40.attn_k.weight": 8588941536,
+        "blk.40.attn_output.weight": 8592376544,
+        "blk.40.attn_q.weight": 8646902496,
+        "blk.40.attn_v.weight": 8701428960,
+        "blk.41.attn_k.weight": 8858191072,
+        "blk.41.attn_output.weight": 8861626080,
+        "blk.41.attn_q.weight": 8916152032,
+        "blk.41.attn_v.weight": 8970678496,
+        "blk.42.attn_k.weight": 9127440608,
+        "blk.42.attn_output.weight": 9130875616,
+        "blk.42.attn_q.weight": 9185401568,
+        "blk.42.attn_v.weight": 9239928032,
+        "blk.43.attn_k.weight": 9396690144,
+        "blk.43.attn_output.weight": 9400125152,
+        "blk.43.attn_q.weight": 9454651104,
+        "blk.43.attn_v.weight": 9509177568,
+        "blk.44.attn_k.weight": 9665939680,
+        "blk.44.attn_output.weight": 9669374688,
+        "blk.44.attn_q.weight": 9723900640,
+        "blk.44.attn_v.weight": 9778427104,
+        "blk.45.attn_k.weight": 9935189216,
+        "blk.45.attn_output.weight": 9938624224,
+        "blk.45.attn_q.weight": 9993150176,
+        "blk.45.attn_v.weight": 10047676640,
+        "blk.46.attn_k.weight": 10204438752,
+        "blk.46.attn_output.weight": 10207873760,
+        "blk.46.attn_q.weight": 10262399712,
+        "blk.46.attn_v.weight": 10316926176,
+        "blk.47.attn_k.weight": 10473688288,
+        "blk.47.attn_output.weight": 10477123296,
+        "blk.47.attn_q.weight": 10531649248,
+        "blk.47.attn_v.weight": 10586175712,
+        "blk.48.attn_k.weight": 10742937824,
+        "blk.48.attn_output.weight": 10746372832,
+        "blk.48.attn_q.weight": 10800898784,
+        "blk.48.attn_v.weight": 10855425248,
+        "blk.49.attn_k.weight": 11012187360,
+        "blk.49.attn_output.weight": 11015622368,
+        "blk.49.attn_q.weight": 11070148320,
+        "blk.49.attn_v.weight": 11124674784,
+        "blk.50.attn_k.weight": 11281436896,
+        "blk.50.attn_output.weight": 11284871904,
+        "blk.50.attn_q.weight": 11339397856,
+        "blk.50.attn_v.weight": 11393924320,
+        "blk.51.attn_k.weight": 11550686432,
+        "blk.51.attn_output.weight": 11554121440,
+        "blk.51.attn_q.weight": 11608647392,
+        "blk.51.attn_v.weight": 11663173856
+      },
+      "sha256": "2de02e745e7ce76bd9df3240bbd9a005293c73db4e9316b3eb08d1c1953989ae",
+      "adapter_sha256": "3406a44cbab2fce6338526ad2002237b9565ba10f23f6975abc392ee0b8bb4b0",
+      "control_sha256": "b31ef7cf302e2e08eac2efb554ef70944888d3f3543dea85bf286bd104f7d84a",
+      "frozen_sha256": "306863e2011dad0470e7cbe825099c58f8eb83a3886ee699c98eb76c3e8d78f9",
+      "gpu_layers": 17
+    },
+    "Q3": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q3_K_M.gguf",
+      "bytes": 14726055200,
+      "label": "SpectraMind Q | Muse Glimmer 1.5 30B Uncensored | Q3_K_M",
+      "header_bytes": 13126944,
+      "offsets": {
+        "blk.40.attn_k.weight": 10937767200,
+        "blk.40.attn_output.weight": 10941202208,
+        "blk.40.attn_q.weight": 10995728160,
+        "blk.40.attn_v.weight": 11050254624,
+        "blk.41.attn_k.weight": 11254434080,
+        "blk.41.attn_output.weight": 11257869088,
+        "blk.41.attn_q.weight": 11312395040,
+        "blk.41.attn_v.weight": 11366921504,
+        "blk.42.attn_k.weight": 11571100960,
+        "blk.42.attn_output.weight": 11574535968,
+        "blk.42.attn_q.weight": 11629061920,
+        "blk.42.attn_v.weight": 11683588384,
+        "blk.43.attn_k.weight": 11887767840,
+        "blk.43.attn_output.weight": 11891202848,
+        "blk.43.attn_q.weight": 11945728800,
+        "blk.43.attn_v.weight": 12000255264,
+        "blk.44.attn_k.weight": 12204434720,
+        "blk.44.attn_output.weight": 12207869728,
+        "blk.44.attn_q.weight": 12262395680,
+        "blk.44.attn_v.weight": 12316922144,
+        "blk.45.attn_k.weight": 12521101600,
+        "blk.45.attn_output.weight": 12524536608,
+        "blk.45.attn_q.weight": 12579062560,
+        "blk.45.attn_v.weight": 12633589024,
+        "blk.46.attn_k.weight": 12837768480,
+        "blk.46.attn_output.weight": 12841203488,
+        "blk.46.attn_q.weight": 12895729440,
+        "blk.46.attn_v.weight": 12950255904,
+        "blk.47.attn_k.weight": 13154435360,
+        "blk.47.attn_output.weight": 13157870368,
+        "blk.47.attn_q.weight": 13212396320,
+        "blk.47.attn_v.weight": 13266922784,
+        "blk.48.attn_k.weight": 13471102240,
+        "blk.48.attn_output.weight": 13474537248,
+        "blk.48.attn_q.weight": 13529063200,
+        "blk.48.attn_v.weight": 13583589664,
+        "blk.49.attn_k.weight": 13787769120,
+        "blk.49.attn_output.weight": 13791204128,
+        "blk.49.attn_q.weight": 13845730080,
+        "blk.49.attn_v.weight": 13900256544,
+        "blk.50.attn_k.weight": 14104436000,
+        "blk.50.attn_output.weight": 14107871008,
+        "blk.50.attn_q.weight": 14162396960,
+        "blk.50.attn_v.weight": 14216923424,
+        "blk.51.attn_k.weight": 14421102880,
+        "blk.51.attn_output.weight": 14424537888,
+        "blk.51.attn_q.weight": 14479063840,
+        "blk.51.attn_v.weight": 14533590304
+      },
+      "sha256": "ae4df169572bccfb8c523e0ab9c75e0a077b82eea8ab10cc6c8d2bb85842fed0",
+      "adapter_sha256": "3406a44cbab2fce6338526ad2002237b9565ba10f23f6975abc392ee0b8bb4b0",
+      "control_sha256": "01cc7b63537b9a4d5c377112852bfcb663df4539861bd0a6a09092a82dd3e3cc",
+      "frozen_sha256": "a9ba2932259f4ecee6842fc406facaf7c5b92cd99f431fb99bdef7611819e802",
+      "gpu_layers": 16
+    },
+    "Q4": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
+      "bytes": 17930709536,
+      "label": "SpectraMind Q | Muse Glimmer 1.5 30B Uncensored | Q4_K_M",
+      "header_bytes": 13126944,
+      "offsets": {
+        "blk.40.attn_k.weight": 13370565152,
+        "blk.40.attn_output.weight": 13374000160,
+        "blk.40.attn_q.weight": 13428526112,
+        "blk.40.attn_v.weight": 13483052576,
+        "blk.41.attn_k.weight": 13726156320,
+        "blk.41.attn_output.weight": 13729591328,
+        "blk.41.attn_q.weight": 13784117280,
+        "blk.41.attn_v.weight": 13838643744,
+        "blk.42.attn_k.weight": 14116012576,
+        "blk.42.attn_output.weight": 14119447584,
+        "blk.42.attn_q.weight": 14173973536,
+        "blk.42.attn_v.weight": 14228500000,
+        "blk.43.attn_k.weight": 14471603744,
+        "blk.43.attn_output.weight": 14475038752,
+        "blk.43.attn_q.weight": 14529564704,
+        "blk.43.attn_v.weight": 14584091168,
+        "blk.44.attn_k.weight": 14827194912,
+        "blk.44.attn_output.weight": 14830629920,
+        "blk.44.attn_q.weight": 14885155872,
+        "blk.44.attn_v.weight": 14939682336,
+        "blk.45.attn_k.weight": 15217051168,
+        "blk.45.attn_output.weight": 15220486176,
+        "blk.45.attn_q.weight": 15275012128,
+        "blk.45.attn_v.weight": 15329538592,
+        "blk.46.attn_k.weight": 15606907424,
+        "blk.46.attn_output.weight": 15610342432,
+        "blk.46.attn_q.weight": 15664868384,
+        "blk.46.attn_v.weight": 15719394848,
+        "blk.47.attn_k.weight": 15996763680,
+        "blk.47.attn_output.weight": 16000198688,
+        "blk.47.attn_q.weight": 16054724640,
+        "blk.47.attn_v.weight": 16109251104,
+        "blk.48.attn_k.weight": 16386619936,
+        "blk.48.attn_output.weight": 16390054944,
+        "blk.48.attn_q.weight": 16444580896,
+        "blk.48.attn_v.weight": 16499107360,
+        "blk.49.attn_k.weight": 16776476192,
+        "blk.49.attn_output.weight": 16779911200,
+        "blk.49.attn_q.weight": 16834437152,
+        "blk.49.attn_v.weight": 16888963616,
+        "blk.50.attn_k.weight": 17166332448,
+        "blk.50.attn_output.weight": 17169767456,
+        "blk.50.attn_q.weight": 17224293408,
+        "blk.50.attn_v.weight": 17278819872,
+        "blk.51.attn_k.weight": 17556188704,
+        "blk.51.attn_output.weight": 17559623712,
+        "blk.51.attn_q.weight": 17614149664,
+        "blk.51.attn_v.weight": 17668676128
+      },
+      "sha256": "b04f5ba0418ad01302437c6304274e3fccb86b667cfa6565c34b510f95921497",
+      "adapter_sha256": "3406a44cbab2fce6338526ad2002237b9565ba10f23f6975abc392ee0b8bb4b0",
+      "control_sha256": "08c89ba074be4f73463d57444cd87b4ec7d8c8083b0615ea967d08a2488790c4",
+      "frozen_sha256": "c9865fd4bad8dc44bb2a22c84df43f2ca19447ee80419092357429185abd8340",
+      "gpu_layers": 14
+    },
+    "Q5": {
+      "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q5_K_M.gguf",
+      "bytes": 20721809952,
+      "label": "SpectraMind Q | Muse Glimmer 1.5 30B Uncensored | Q5_K_M",
+      "header_bytes": 13126944,
+      "offsets": {
+        "blk.40.attn_k.weight": 15675617824,
+        "blk.40.attn_output.weight": 15679052832,
+        "blk.40.attn_q.weight": 15733578784,
+        "blk.40.attn_v.weight": 15788105248,
+        "blk.41.attn_k.weight": 16084456992,
+        "blk.41.attn_output.weight": 16087892000,
+        "blk.41.attn_q.weight": 16142417952,
+        "blk.41.attn_v.weight": 16196944416,
+        "blk.42.attn_k.weight": 16510947872,
+        "blk.42.attn_output.weight": 16514382880,
+        "blk.42.attn_q.weight": 16568908832,
+        "blk.42.attn_v.weight": 16623435296,
+        "blk.43.attn_k.weight": 16919787040,
+        "blk.43.attn_output.weight": 16923222048,
+        "blk.43.attn_q.weight": 16977748000,
+        "blk.43.attn_v.weight": 17032274464,
+        "blk.44.attn_k.weight": 17328626208,
+        "blk.44.attn_output.weight": 17332061216,
+        "blk.44.attn_q.weight": 17386587168,
+        "blk.44.attn_v.weight": 17441113632,
+        "blk.45.attn_k.weight": 17755117088,
+        "blk.45.attn_output.weight": 17758552096,
+        "blk.45.attn_q.weight": 17813078048,
+        "blk.45.attn_v.weight": 17867604512,
+        "blk.46.attn_k.weight": 18181607968,
+        "blk.46.attn_output.weight": 18185042976,
+        "blk.46.attn_q.weight": 18239568928,
+        "blk.46.attn_v.weight": 18294095392,
+        "blk.47.attn_k.weight": 18608098848,
+        "blk.47.attn_output.weight": 18611533856,
+        "blk.47.attn_q.weight": 18666059808,
+        "blk.47.attn_v.weight": 18720586272,
+        "blk.48.attn_k.weight": 19034589728,
+        "blk.48.attn_output.weight": 19038024736,
+        "blk.48.attn_q.weight": 19092550688,
+        "blk.48.attn_v.weight": 19147077152,
+        "blk.49.attn_k.weight": 19461080608,
+        "blk.49.attn_output.weight": 19464515616,
+        "blk.49.attn_q.weight": 19519041568,
+        "blk.49.attn_v.weight": 19573568032,
+        "blk.50.attn_k.weight": 19887571488,
+        "blk.50.attn_output.weight": 19891006496,
+        "blk.50.attn_q.weight": 19945532448,
+        "blk.50.attn_v.weight": 20000058912,
+        "blk.51.attn_k.weight": 20314062368,
+        "blk.51.attn_output.weight": 20317497376,
+        "blk.51.attn_q.weight": 20372023328,
+        "blk.51.attn_v.weight": 20426549792
+      },
+      "sha256": "bedab19c571b97fd3768e3f01ee2872ce79bdd19554f1f95f996653e324c81b6",
+      "adapter_sha256": "3406a44cbab2fce6338526ad2002237b9565ba10f23f6975abc392ee0b8bb4b0",
+      "control_sha256": "daf9576efdb136d897317be379ef74007fcac947bb7cd46556fecfea518ae9a0",
+      "frozen_sha256": "11650b23372c05d6bb31e8319ac2d9d4419778eda2aa449a396c9da8d8659b00",
+      "gpu_layers": 12
+    }
+  }
+}

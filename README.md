@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## SpectraMind Q on Muse Glimmer Uncensored · 21 December 2026
+
+[**Matched GGUF controls from Q2 to Q5**](papers/spectramind-q-uncensored-gguf-1.0/) · [Paper](papers/spectramind-q-uncensored-gguf-1.0/SpectraMind-Q-Muse-Glimmer-Uncensored-GGUF-study.pdf) · [512 answers and verification code](artifacts/spectramind-q-uncensored-gguf-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25496189) · [GGUF files](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF)
+
+We compared each tuned model with a control that held the prompt tokens and tensor precision fixed. On 64 previously published questions, Q5 improved from 29 to 37 exact answers. Q2 and Q4 gained one each, and Q3 tied. The paper examines the effects of capitalization and one ambiguous question.
+
 ## ZMath Code · Expanded edition · 21 December 2026
 
 [From six symbols to five file-processing tasks](papers/zmath-code-files/) · [Paper](papers/zmath-code-files/ZMath-Code-Files.pdf) · [Explore the timings](https://talktoai.org/research/zmath-code/files/) · [Replay](papers/zmath-code-files/ZMath-Code-Files-replay.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25470268) · [Academia.edu](https://www.academia.edu/184475357/ZMath_Code_From_six_symbols_to_five_file_processing_tasks)
