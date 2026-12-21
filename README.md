@@ -6,7 +6,13 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
-## ZMath Code · 21 December 2026
+## ZMath Code · Expanded edition · 21 December 2026
+
+[From six symbols to five file-processing tasks](papers/zmath-code-files/) · [Paper](papers/zmath-code-files/ZMath-Code-Files.pdf) · [Explore the timings](https://talktoai.org/research/zmath-code/files/) · [Replay](papers/zmath-code-files/ZMath-Code-Files-replay.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25470268) · [Academia.edu](https://www.academia.edu/184475357/ZMath_Code_From_six_symbols_to_five_file_processing_tasks)
+
+On five file tasks across Windows, Linux and macOS, the experimental ZMath compiler recorded lower medians in all 45 batch and all 45 single-launch comparisons against the tested C, C++ and Rust programs. Three single-launch intervals included a tie.
+
+## ZMath Code · First edition · 21 December 2026
 
 [Six symbols, a compiler and a live website](papers/zmath-code-0.1.2/) · [Working paper](papers/zmath-code-0.1.2/ZMath-Code-0.1.2.pdf) · [Try it](https://talktoai.org/zmath-code/) · [Measurements and replay](papers/zmath-code-0.1.2/ZMath-Code-0.1.2-replay.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25468550) · [Academia.edu](https://www.academia.edu/184475357/ZMath_Code_Six_symbols_a_compiler_and_a_live_website)
 

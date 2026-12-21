@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all thirty-three works](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all thirty-four records](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -8,7 +8,8 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Working paper | Replication files | Archived version |
 | --- | --- | --- |
-| [ZMath Code](../papers/zmath-code-0.1.2/) | [Compiler and replay](../papers/zmath-code-0.1.2/ZMath-Code-0.1.2-replay.zip) | 2026-12-21 · [10.5281/zenodo.25468550](https://doi.org/10.5281/zenodo.25468550) |
+| [ZMath Code · Five file tasks](../papers/zmath-code-files/) | [All seven rounds](../papers/zmath-code-files/ZMath-Code-Files-replay.zip) | 2026-12-21 · [10.5281/zenodo.25470268](https://doi.org/10.5281/zenodo.25470268) |
+| [ZMath Code · First edition](../papers/zmath-code-0.1.2/) | [Compiler and replay](../papers/zmath-code-0.1.2/ZMath-Code-0.1.2-replay.zip) | 2026-12-21 · [10.5281/zenodo.25468550](https://doi.org/10.5281/zenodo.25468550) |
 
 ## Quantum hardware experiments
 

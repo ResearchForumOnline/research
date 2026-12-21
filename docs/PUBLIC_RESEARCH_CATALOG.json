@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 131,
-    "manuscript-companion": 308,
+    "manuscript": 132,
+    "manuscript-companion": 314,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 333,
     "source-ledger": 5
   },
-  "file_count": 814,
+  "file_count": 821,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -6659,6 +6659,48 @@
       "category": "manuscript-companion",
       "bytes": 13680,
       "sha256": "8020a9c49e0e14d3accb7b9a4d97c1b3c5d3abd98480278efb365b7a4768c2b5"
+    },
+    {
+      "path": "papers/zmath-code-files/README.md",
+      "category": "manuscript",
+      "bytes": 3428,
+      "sha256": "a412339df9f14eba95d640e54ea48b200471ddb3f6d5f092624cf00b9812dd51"
+    },
+    {
+      "path": "papers/zmath-code-files/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 507,
+      "sha256": "0cb2924d71f1e7c5ddea74067c1649faaf6349c06a3c3a9b15b1a94b954b8db9"
+    },
+    {
+      "path": "papers/zmath-code-files/ZMath-Code-Files-replay.zip",
+      "category": "manuscript-companion",
+      "bytes": 5269927,
+      "sha256": "c2cf4a19ee26663d0347730e4d84268ef2c8dba08ca8248762558476de4c948c"
+    },
+    {
+      "path": "papers/zmath-code-files/ZMath-Code-Files.csv",
+      "category": "manuscript-companion",
+      "bytes": 98172,
+      "sha256": "3d296fcf4395579a0c2d416c4737c57ea69070fc4abee073ccf5722345a278da"
+    },
+    {
+      "path": "papers/zmath-code-files/ZMath-Code-Files.html",
+      "category": "manuscript-companion",
+      "bytes": 132876,
+      "sha256": "7f3a04c81a963c68c53bc1cd17b9bde6995bdba23de83222e2a043b6df5d2d98"
+    },
+    {
+      "path": "papers/zmath-code-files/ZMath-Code-Files.pdf",
+      "category": "manuscript-companion",
+      "bytes": 924421,
+      "sha256": "f4268e7c0202e9345ba499cf085cabdf0c5dd63b4fecb9d79eb6858c7111416d"
+    },
+    {
+      "path": "papers/zmath-code-files/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 385,
+      "sha256": "0b9e5ce9339826982c874205af9907b43b65eda74bc25eedfa8c1accdfb8112d"
     },
     {
       "path": "papers/zmath-shield-evidence-containers.md",
