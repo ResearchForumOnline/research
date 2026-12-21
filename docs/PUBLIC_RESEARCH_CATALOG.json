@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 130,
-    "manuscript-companion": 302,
+    "manuscript": 131,
+    "manuscript-companion": 308,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 333,
     "source-ledger": 5
   },
-  "file_count": 807,
+  "file_count": 814,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -6617,6 +6617,48 @@
       "author": "Shafaet Brady Hussain",
       "date": "2026-08-18",
       "license": "CC BY 4.0"
+    },
+    {
+      "path": "papers/zmath-code-0.1.2/README.md",
+      "category": "manuscript",
+      "bytes": 2633,
+      "sha256": "f544b3bbed6ba293f010584c19cb970004c7496a613108427be3b411c0cef729"
+    },
+    {
+      "path": "papers/zmath-code-0.1.2/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 493,
+      "sha256": "6df14f87b4ca397d61eb721dac72bde137be399fbc21a09daf6416a9b28870e2"
+    },
+    {
+      "path": "papers/zmath-code-0.1.2/ZMath-Code-0.1.2-replay.zip",
+      "category": "manuscript-companion",
+      "bytes": 765615,
+      "sha256": "898664261a0b0c60ff2eb7a8c0eed4dffe625861657fda95654505ce54ff5aa5"
+    },
+    {
+      "path": "papers/zmath-code-0.1.2/ZMath-Code-0.1.2.pdf",
+      "category": "manuscript-companion",
+      "bytes": 705815,
+      "sha256": "85228d57f7821b9aa5761ffd083093ee5c44ddaf16af3f53289b7d276cab76a4"
+    },
+    {
+      "path": "papers/zmath-code-0.1.2/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 347,
+      "sha256": "909432bd5c368c0206d9a857a2332b8c5a960e006d6ac918039417505b0e00c8"
+    },
+    {
+      "path": "papers/zmath-code-0.1.2/mac-versions.csv",
+      "category": "manuscript-companion",
+      "bytes": 1233,
+      "sha256": "a97e84858f9f07ab8a7d35668b07eb5b1aeff5798f604a6c7b9393c489b1d7f0"
+    },
+    {
+      "path": "papers/zmath-code-0.1.2/medians.csv",
+      "category": "manuscript-companion",
+      "bytes": 13680,
+      "sha256": "8020a9c49e0e14d3accb7b9a4d97c1b3c5d3abd98480278efb365b7a4768c2b5"
     },
     {
       "path": "papers/zmath-shield-evidence-containers.md",

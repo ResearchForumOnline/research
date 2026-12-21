@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## ZMath Code · 21 December 2026
+
+[Six symbols, a compiler and a live website](papers/zmath-code-0.1.2/) · [Working paper](papers/zmath-code-0.1.2/ZMath-Code-0.1.2.pdf) · [Try it](https://talktoai.org/zmath-code/) · [Measurements and replay](papers/zmath-code-0.1.2/ZMath-Code-0.1.2-replay.zip) · [Zenodo](https://doi.org/10.5281/zenodo.25468550) · [Academia.edu](https://www.academia.edu/184475357/ZMath_Code_Six_symbols_a_compiler_and_a_live_website)
+
+ZMath Code 0.1.2 recorded lower median times in all 45 batch comparisons and all 45 single-launch comparisons against the tested C, C++ and Rust programs. The five tasks process V14 signals on macOS, Linux and Windows.
+
 ## Quantum Seal VI · 20 December 2026
 
 [Can four answers authorize two keys?](papers/quantum-seal-vi-1.0/) · [Working paper](papers/quantum-seal-vi-1.0/Quantum-Seal-VI.pdf) · [Try the shot calculator](https://talktoai.org/research/quantum-seal-vi/Shot-Lab.html) · [Data and code](papers/quantum-seal-vi-1.0/Quantum-Seal-VI-replay.zip) · [Zenodo · 10.5281/zenodo.25465593](https://doi.org/10.5281/zenodo.25465593) · [Academia.edu](https://www.academia.edu/184467275/Quantum_Seal_VI_Can_four_answers_authorize_two_keys)
