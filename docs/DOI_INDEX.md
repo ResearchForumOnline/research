@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all thirty-five records](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all thirty-six records](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -39,6 +39,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Preprint | Replication files | Archived version |
 | --- | --- | --- |
+| [SpectraMind Q · Ten GGUF models on 200 questions](../papers/spectramind-q-uncensored-gguf-2.0/) | [2,000 replies, answer keys and replay code](../artifacts/spectramind-q-uncensored-gguf-2.0/) | 21 December 2026 · [10.5281/zenodo.25502516](https://doi.org/10.5281/zenodo.25502516) |
 | [SpectraMind Q on Muse Glimmer 1.5 30B Uncensored](../papers/spectramind-q-uncensored-gguf-1.0/) | [Q2 to Q5 controls, 512 replies and replay code](../artifacts/spectramind-q-uncensored-gguf-1.0/) | 21 Dec 2026 · [10.5281/zenodo.25496189](https://doi.org/10.5281/zenodo.25496189) |
 | [Muse Q vs SpectraMind Q on Qwen4](../papers/muse-q-glimmer-qwen4-1.0/) | [Matched replies, verification code and Q4 control](../artifacts/muse-q-glimmer-qwen4-1.0/) | 19 Dec 2026 · [10.5281/zenodo.25402902](https://doi.org/10.5281/zenodo.25402902) |
 | [Six rounds of recursive fine-tuning with SpectraMind Q](../papers/spectramind-q-recursive-labels-1.0/) | [Training, round scores and checks](../artifacts/spectramind-q-recursive-labels-1.0/) | 16 Dec 2026 · [10.5281/zenodo.25304887](https://doi.org/10.5281/zenodo.25304887) |

@@ -1,0 +1,90 @@
+{
+  "U2": {
+    "repo": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "revision": "e4b53998403bf7bed0023f9c273c28eef91e35db",
+    "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q2_K.gguf",
+    "bytes": 11810990304,
+    "sha256": "2de02e745e7ce76bd9df3240bbd9a005293c73db4e9316b3eb08d1c1953989ae",
+    "gpu_layers": 17
+  },
+  "U3": {
+    "repo": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "revision": "e4b53998403bf7bed0023f9c273c28eef91e35db",
+    "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q3_K_M.gguf",
+    "bytes": 14726055200,
+    "sha256": "ae4df169572bccfb8c523e0ab9c75e0a077b82eea8ab10cc6c8d2bb85842fed0",
+    "gpu_layers": 16
+  },
+  "U4": {
+    "repo": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "revision": "e4b53998403bf7bed0023f9c273c28eef91e35db",
+    "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
+    "bytes": 17930709536,
+    "sha256": "b04f5ba0418ad01302437c6304274e3fccb86b667cfa6565c34b510f95921497",
+    "gpu_layers": 14
+  },
+  "U5": {
+    "repo": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "revision": "e4b53998403bf7bed0023f9c273c28eef91e35db",
+    "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q5_K_M.gguf",
+    "bytes": 20721809952,
+    "sha256": "bedab19c571b97fd3768e3f01ee2872ce79bdd19554f1f95f996653e324c81b6",
+    "gpu_layers": 12
+  },
+  "A5": {
+    "repo": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+    "revision": "726ee5fe760f14ab5cc2e28851e680cf5bdf96a9",
+    "name": "Muse-Glimmer-1.5-30B-Uncensored-Q5_K_M.gguf",
+    "bytes": 19811400416,
+    "sha256": "5a2784cd68d257d42f2507a78ca6da02e13106ccd9dd054e3f64fc8d730878a1",
+    "gpu_layers": 12
+  },
+  "M3": {
+    "repo": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF",
+    "revision": "253f4db5c9a1497457da633e0e79b8d8e1d6717a",
+    "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Q3_K_M.gguf",
+    "bytes": 15149552192,
+    "sha256": "9f61888968856dda88b73463cbed8515447b40ceff2eadb944a07c66d7bfda78",
+    "gpu_layers": 16
+  },
+  "M4": {
+    "repo": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF",
+    "revision": "253f4db5c9a1497457da633e0e79b8d8e1d6717a",
+    "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+    "bytes": 18159501888,
+    "sha256": "f895f711c3ec3c34449bfdd67bce1dcd56999243f50bcf99f2a027a4ad6e1439",
+    "gpu_layers": 14
+  },
+  "M5": {
+    "repo": "shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF",
+    "revision": "253f4db5c9a1497457da633e0e79b8d8e1d6717a",
+    "name": "SpectraMind-Q-Muse-Glimmer-1.5-30B-Q5_K_M.gguf",
+    "bytes": 20769079872,
+    "sha256": "55709b248f750907907c630f296dd9743ad5dad6f8656672c129ce96b3e72e28",
+    "gpu_layers": 12
+  },
+  "QW": {
+    "repo": "shafire/SpectraMind-Q",
+    "revision": "3cd9a1ac25f6b090fba6a609f16503a8c545cc2a",
+    "name": "SpectraMind-Q-UD-IQ3_S.gguf",
+    "bytes": 30130816192,
+    "sha256": "714ef140c7618cd8f988097fbd2ae4923b097adafb98f8b7efe57eca7418d1a2",
+    "gpu_layers": 12
+  },
+  "Z8": {
+    "repo": "shafire/SpectraMindQ",
+    "revision": "79e98bf6073759ec0bd1ebfc33a00a97c5e59088",
+    "name": "SpectraMindQ_q8.gguf",
+    "bytes": 7695858176,
+    "sha256": "1b8acd52ce7d5307e55c76a826e02cb365be1fae159a354cdefded2bb72f0dd4",
+    "gpu_layers": 21
+  },
+  "ZF": {
+    "repo": "shafire/SpectraMindQ",
+    "revision": "79e98bf6073759ec0bd1ebfc33a00a97c5e59088",
+    "name": "SpectraMindQ_f16.gguf",
+    "bytes": 14484732416,
+    "sha256": "5efcb0fdd6e7d47efe782558e2b3d15391676b6c07b900fd6e683a8f7445b79b",
+    "gpu_layers": 11
+  }
+}

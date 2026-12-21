@@ -6,6 +6,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
+## SpectraMind Q · Ten GGUF files on 200 questions · 21 December 2026
+
+[**Expanded comparison**](papers/spectramind-q-uncensored-gguf-2.0/) · [Paper](papers/spectramind-q-uncensored-gguf-2.0/SpectraMind-Q-Muse-Glimmer-Uncensored-GGUF-study.pdf) · [2,000 answers and verification code](artifacts/spectramind-q-uncensored-gguf-2.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25502516) · [Academia.edu](https://www.academia.edu/184518833) · [GGUF files](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF)
+
+The earlier Qwen4-based SpectraMind Q scored 146/200. AtomicChat Q5 and the earlier SpectraMind Muse Q5 each scored 144. Among the four new builds, Q5 led with 143 and Q4 followed with 141. Strict matching reversed the one-answer gap between the new Q5 and AtomicChat.
+
 ## SpectraMind Q on Muse Glimmer Uncensored · 21 December 2026
 
 [**Matched GGUF controls from Q2 to Q5**](papers/spectramind-q-uncensored-gguf-1.0/) · [Paper](papers/spectramind-q-uncensored-gguf-1.0/SpectraMind-Q-Muse-Glimmer-Uncensored-GGUF-study.pdf) · [512 answers and verification code](artifacts/spectramind-q-uncensored-gguf-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25496189) · [GGUF files](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF)

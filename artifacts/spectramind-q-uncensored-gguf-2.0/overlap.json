@@ -1,0 +1,20 @@
+{
+  "train": {
+    "records": 406,
+    "exact": [],
+    "eight_word_hits": [],
+    "too_short": [
+      "A31",
+      "A34"
+    ]
+  },
+  "dev": {
+    "records": 28,
+    "exact": [],
+    "eight_word_hits": [],
+    "too_short": [
+      "A31",
+      "A34"
+    ]
+  }
+}

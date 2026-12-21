@@ -1,0 +1,11 @@
+{
+  "models.json": "16e53e426be562601a13c86f01f6036db7fc6d56b3243af4188c1b124c7a0b4d",
+  "templates.json": "3eae48c72bb27bd5271eabdd56c1fbfa68134f74d2caced078e686fada573f49",
+  "datasets.json": "851d519a337db89c9022c9627608a996bd309491f595ed5442356e8dd642220a",
+  "exclusions.json": "c0aa2cb7c1f39c0a042e88a747b548bcb699da619756b1bafbf8792b5de3b9bc",
+  "make_test.py": "b52eb685ef07a3fe898938822718330280fd508225e50c66e8ff122d23c75daa",
+  "authored.py": "b9153a3df5e9fabfa2442d1b57c537bc5c2d3d880e3fc6e01c4f753045808898",
+  "question-index.json": "f9bd72ed17aa270cd2f52c84e8ffc2769600bf1cdbc7576b192cc692b2e1210e",
+  "protocol.md": "894c381776d75a89f75c8e9c811afb10ab25453a0a45d966986fbbb139c84fa0",
+  "score.py": "f7299d8150e6c47bf016d9e702fff1e3c1687be00dbeff66bb7827197bd19e37"
+}

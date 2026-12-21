@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 133,
-    "manuscript-companion": 318,
+    "manuscript": 134,
+    "manuscript-companion": 322,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 351,
+    "reproducibility-artifact": 381,
     "source-ledger": 5
   },
-  "file_count": 844,
+  "file_count": 879,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -1834,6 +1834,186 @@
       "category": "reproducibility-artifact",
       "bytes": 20268,
       "sha256": "e9a929474b10b52bff961493a5b42213cc188fcc9be9e42393839d3c56cda12a"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/CODE-LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1078,
+      "sha256": "7f93291e8a95988b6ee553800b9b39cca0384f7b0e4800fb8e50e0acc0e0e717"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/GSM8K-LICENSE.txt",
+      "category": "reproducibility-artifact",
+      "bytes": 1062,
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 6770,
+      "sha256": "23e57d7db15e4ff99c5f24c001b634715fc7abdef50bdcd2606f93506cf2b05d"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/SHA256SUMS",
+      "category": "reproducibility-artifact",
+      "bytes": 2305,
+      "sha256": "e7787b11f01188d0007ed61c0a56691c72c56e403d56d359bb16e85bccb3618a"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/authored.py",
+      "category": "reproducibility-artifact",
+      "bytes": 14616,
+      "sha256": "b9153a3df5e9fabfa2442d1b57c537bc5c2d3d880e3fc6e01c4f753045808898"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/datasets.json",
+      "category": "reproducibility-artifact",
+      "bytes": 870,
+      "sha256": "851d519a337db89c9022c9627608a996bd309491f595ed5442356e8dd642220a"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/exclusions.json",
+      "category": "reproducibility-artifact",
+      "bytes": 4483,
+      "sha256": "c0aa2cb7c1f39c0a042e88a747b548bcb699da619756b1bafbf8792b5de3b9bc"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/lock.json",
+      "category": "reproducibility-artifact",
+      "bytes": 783,
+      "sha256": "26385097f84e1a089bf00fe139bebf7c53230f374111dc496a01caa6e623dd78"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/make_test.py",
+      "category": "reproducibility-artifact",
+      "bytes": 3342,
+      "sha256": "b52eb685ef07a3fe898938822718330280fd508225e50c66e8ff122d23c75daa"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/models.json",
+      "category": "reproducibility-artifact",
+      "bytes": 3642,
+      "sha256": "16e53e426be562601a13c86f01f6036db7fc6d56b3243af4188c1b124c7a0b4d"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/overlap.json",
+      "category": "reproducibility-artifact",
+      "bytes": 264,
+      "sha256": "2e0b07eebfb6284cab7ba2a7f858bd45d2b4e48366a0ea6e64b2088686a55495"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/protocol.md",
+      "category": "reproducibility-artifact",
+      "bytes": 1970,
+      "sha256": "894c381776d75a89f75c8e9c811afb10ab25453a0a45d966986fbbb139c84fa0"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/question-index.json",
+      "category": "reproducibility-artifact",
+      "bytes": 40564,
+      "sha256": "f9bd72ed17aa270cd2f52c84e8ffc2769600bf1cdbc7576b192cc692b2e1210e"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/run_eval.py",
+      "category": "reproducibility-artifact",
+      "bytes": 8699,
+      "sha256": "4962edacfa1cc0a671f09ef23a3396e2177df3e8d81ed5800a442a9b267f81b5"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/A5.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95761,
+      "sha256": "1ff535097ce68fafea2cf2d4c56daad2f9c3fa76a93c9e2484eb2ec9f7d804d6"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/M3.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95666,
+      "sha256": "2e1b8fb3a202a1d80caa1fb1a89dcf41a76d6060dc7e223fb6c4f00d5fcc1b6a"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/M4.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95673,
+      "sha256": "4994bfa740a263bbbbf5cb864613cc25a7bb0836125253143000d4856eadf727"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/M5.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95716,
+      "sha256": "def84b5a378b168fd6411b285d87f881de10641b4cea24d854d197c8bd3ab135"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/QW.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95680,
+      "sha256": "e064ef42954d2fa5aae852da76b79a1e36f4df9b7dd63d23f5a1b17f8cbad6af"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/U2.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95680,
+      "sha256": "58526b29a847a319d3696863a2d81a3df5b949a76e461cc9c11572a9bccb2f1e"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/U3.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95665,
+      "sha256": "04b2507f41cf42a16c62c1b692eb6710188e444c7e26a527f050bdd800b31c19"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/U4.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95688,
+      "sha256": "6dfb2a04495a59e98247627c5dada9ac50d1ed5e660d8ebc251662ab889d94c3"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/U5.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 95737,
+      "sha256": "0800516935276e2f1107a4176d5cbc612a4730ed671f9cc467c8179850c8dde4"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/Z8.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 109375,
+      "sha256": "d70b69b06e7939956361450ff6420fbf2553047c1b955f6fbbdad677c1e7b62f"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/runs/ZF.jsonl",
+      "category": "reproducibility-artifact",
+      "bytes": 29430,
+      "sha256": "31068d59c34e0fc1e4b7e241a3f6913d8b4e8e58002f8c68f21ed0614f36dd57"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/score.py",
+      "category": "reproducibility-artifact",
+      "bytes": 1871,
+      "sha256": "f7299d8150e6c47bf016d9e702fff1e3c1687be00dbeff66bb7827197bd19e37"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/scores.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 9630,
+      "sha256": "f11ec0dd08143d6a5642a3c5f21c27120e145c7b7525e6501b8d492ec0a2e77e"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/summary.json",
+      "category": "reproducibility-artifact",
+      "bytes": 18121,
+      "sha256": "f851c09f472fab909404b581dae50bf3426292a65a37484856fe8db8b69eaa31"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/templates.json",
+      "category": "reproducibility-artifact",
+      "bytes": 839,
+      "sha256": "3eae48c72bb27bd5271eabdd56c1fbfa68134f74d2caced078e686fada573f49"
+    },
+    {
+      "path": "artifacts/spectramind-q-uncensored-gguf-2.0/verify.py",
+      "category": "reproducibility-artifact",
+      "bytes": 7320,
+      "sha256": "408d381e715b27f67ce35806a8468552113b665ea21cd60c3f91ffea47c456fb"
     },
     {
       "path": "artifacts/spectramind-split-audit-1.0/CITATION.cff",
@@ -5840,6 +6020,36 @@
       "category": "manuscript-companion",
       "bytes": 47909,
       "sha256": "47755b62ffedd93c08f5ef1f8c135245e68fd72e65c8a1e820cb653b51bce107"
+    },
+    {
+      "path": "papers/spectramind-q-uncensored-gguf-2.0/CITATION.bib",
+      "category": "manuscript-companion",
+      "bytes": 397,
+      "sha256": "6b63764c8908d84b69f9c106dbacc776b0921217a93a84bf89cba0060fe19aba"
+    },
+    {
+      "path": "papers/spectramind-q-uncensored-gguf-2.0/README.md",
+      "category": "manuscript",
+      "bytes": 3022,
+      "sha256": "3109f276b82a6632995a22e184e8b0087374c52b5116b0e98c92b7e3ea10da4e"
+    },
+    {
+      "path": "papers/spectramind-q-uncensored-gguf-2.0/SHA256SUMS",
+      "category": "manuscript-companion",
+      "bytes": 310,
+      "sha256": "aa701514e4564541e9a61949883456a12622a264655011f6ee688eaedaf3df8d"
+    },
+    {
+      "path": "papers/spectramind-q-uncensored-gguf-2.0/SpectraMind-Q-200-question-evaluation-2.0.zip",
+      "category": "manuscript-companion",
+      "bytes": 285419,
+      "sha256": "0d16a7e2d6318bba92289f5eaf4d295ab9466aa430aa57e67ffe6805b325686c"
+    },
+    {
+      "path": "papers/spectramind-q-uncensored-gguf-2.0/SpectraMind-Q-Muse-Glimmer-Uncensored-GGUF-study.pdf",
+      "category": "manuscript-companion",
+      "bytes": 177723,
+      "sha256": "df969ba1dd09b8bf575bba162ecf71d7df56bae6531f57e11dea4fcfc04d5148"
     },
     {
       "path": "papers/spectramind-split-audit-1.0/README.md",
