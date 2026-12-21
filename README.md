@@ -4,6 +4,10 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+## All 32 ranks on Tuna-9
+
+[Read the working paper and download the timing tables](papers/v14-all-32-1.0/). A 1.2-million-shot experiment led to a faster V14 decoder. Three smaller acquisitions exposed a mixed-input cost. The paper reports when C, C++ and Rust overtook ZMath Code after receiving the same vector method.
+
 [Browse the TalkToAI research library](https://talktoai.org/research/) · [Explore the Tuna-9 measurements](https://talktoai.org/research/tuna9-transfer/explore/) · [Try the binary transfer model](https://talktoai.org/research/binary-quantum-transfer/explore/)
 
 ## SpectraMind Q · Ten GGUF files on 200 questions · 21 December 2026

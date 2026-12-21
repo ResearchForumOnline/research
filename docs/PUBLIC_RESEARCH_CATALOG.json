@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 134,
-    "manuscript-companion": 322,
+    "manuscript": 135,
+    "manuscript-companion": 326,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 381,
     "source-ledger": 5
   },
-  "file_count": 879,
+  "file_count": 884,
   "files": [
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -6677,6 +6677,36 @@
       "category": "manuscript-companion",
       "bytes": 128877,
       "sha256": "2807dc727bfbb1527501a267cc846310a667ec73200d24d389f2a84ce2b8f4ab"
+    },
+    {
+      "path": "papers/v14-all-32-1.0/All-32-Ranks-Tables.zip",
+      "category": "manuscript-companion",
+      "bytes": 166846,
+      "sha256": "ba982d91fa6b2413d4dea6bf31b5b315e739c3e6bc74ce5e89d8d2d855b978a1"
+    },
+    {
+      "path": "papers/v14-all-32-1.0/All-32-Ranks-V14.pdf",
+      "category": "manuscript-companion",
+      "bytes": 245031,
+      "sha256": "b1709fbaf7e723ad582bb4342f34986ebfa8314cc83a2ad1c1cd93f361ba52aa"
+    },
+    {
+      "path": "papers/v14-all-32-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 3080,
+      "sha256": "ac275f92d9c56a1d07f05ba573593f5e7abb45e457d660dac0c01a4c8741a480"
+    },
+    {
+      "path": "papers/v14-all-32-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 177,
+      "sha256": "e15edad3a8b586d28083729c66876bab19e291020cf15d281c5e41bc41857218"
+    },
+    {
+      "path": "papers/v14-all-32-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 320,
+      "sha256": "f6516da255e363a8facad93b7d541eaa6403683dbb6d2ce06f8e1c6c4f53779d"
     },
     {
       "path": "papers/zba-boundary-completion-cycle-memory-0.1.md",
