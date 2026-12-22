@@ -4,6 +4,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+## Two Persona Fine-Tunes of Qwen3.5-9B-Base · 22 December 2026
+
+[Paper and receipts](artifacts/agent-zero-persona-fine-tunes-2026-12-22) · [Zenodo](https://doi.org/10.5281/zenodo.25542661) · [Academia.edu](https://www.academia.edu/184700756/Two_Persona_Fine_Tunes_of_Qwen3_5_9B_Base_AI_Person_Agent_Zero_for_Live_Video_Assistance_and_Agent_Zero_as_a_General_Agent_Persona) · [AI Person Agent Zero](https://huggingface.co/shafire/AI-Person-Agent-Zero-GGUF) · [Agent Zero](https://huggingface.co/shafire/Agent-Zero-GGUF)
+
+Two full fine-tunes of Qwen/Qwen3.5-9B-Base, trained with SFT Studio (sftstudio.pro) by RoseG and published under shafire/. AI Person Agent Zero (2,014 QA-passed examples; job ft-65250173-7ed0, completed 17:55 GMT) is the named model for TalkToAi Code's live video assistant. Agent Zero (2,345 QA-passed examples, 95.5%; job ft-c8de3a1f-4e9c, completed 18:40 GMT) is the general agent persona. GGUF quantisations Q3_K_M / Q4_K_M / Q5_K_M / Q8_0 are in preparation; no benchmark evaluation has been run yet, and the evaluation protocol is specified in the paper.
+
 ## All 32 ranks on Tuna-9
 
 [Read the working paper and download the timing tables](papers/v14-all-32-1.0/). A 1.2-million-shot experiment led to a faster V14 decoder. Three smaller acquisitions exposed a mixed-input cost. The paper reports when C, C++ and Rust overtook ZMath Code after receiving the same vector method.

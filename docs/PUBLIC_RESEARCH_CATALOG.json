@@ -10,11 +10,23 @@
     "manuscript": 135,
     "manuscript-companion": 326,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 381,
+    "reproducibility-artifact": 383,
     "source-ledger": 5
   },
-  "file_count": 884,
+  "file_count": 886,
   "files": [
+    {
+      "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md",
+      "category": "reproducibility-artifact",
+      "bytes": 14327,
+      "sha256": "eaa66a40f4a842001b8a6809a9e6c9642c7467d33990f2ed41dedea49b076f4c"
+    },
+    {
+      "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/README.md",
+      "category": "reproducibility-artifact",
+      "bytes": 2207,
+      "sha256": "b69fa85582f50c3622824fd760e37dd65cc1d41b88cf9483a681ce452002a54b"
+    },
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
       "category": "reproducibility-artifact",
