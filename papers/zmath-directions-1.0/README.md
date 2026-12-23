@@ -2,7 +2,7 @@
 
 **Shafaet Brady Hussain** · Independent researcher, Nottingham, United Kingdom · [ORCID](https://orcid.org/0009-0003-3420-7544)
 
-[Preprint v1.0](ZMath-Directions.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25567741) · [Complete replay package](ZMath-Directions-replay.zip) · [BibTeX](cite.bib) · [Checksums](SHA256SUMS.txt)
+[Preprint v1.0](ZMath-Directions.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25567741) · [Academia.edu](https://www.academia.edu/184746683/Six_labels_suffice_for_exact_direction_scores_from_V14_differences) · [Complete replay package](ZMath-Directions-replay.zip) · [BibTeX](cite.bib) · [Checksums](SHA256SUMS.txt)
 
 23 December 2026. This is a preprint awaiting independent peer review.
 

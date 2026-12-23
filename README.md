@@ -6,7 +6,7 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 ## Six labels suffice for exact direction scores from V14 differences · 23 December 2026
 
-[Read the preprint](papers/zmath-directions-1.0/ZMath-Directions.pdf) · [Proof, data and reproducible checks](papers/zmath-directions-1.0/) · [10.5281/zenodo.25567741](https://doi.org/10.5281/zenodo.25567741)
+[Read the preprint](papers/zmath-directions-1.0/ZMath-Directions.pdf) · [Proof, data and reproducible checks](papers/zmath-directions-1.0/) · [10.5281/zenodo.25567741](https://doi.org/10.5281/zenodo.25567741) · [Academia.edu](https://www.academia.edu/184746683/Six_labels_suffice_for_exact_direction_scores_from_V14_differences)
 
 The changed positions alone recover 728 of 1,024 ordered scores under uniform weighting. Six possible messages from the first word are necessary and sufficient for exact recovery. The study includes 3,604,096 physical Tuna-9 shots and a separate CPU simulation of one trillion transmissions. [CC BY-NC 4.0 for this paper and its original data](papers/zmath-directions-1.0/REUSE.md).
 
