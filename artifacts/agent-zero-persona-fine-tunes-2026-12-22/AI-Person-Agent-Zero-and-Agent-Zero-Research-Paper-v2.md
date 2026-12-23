@@ -1,3 +1,9 @@
+**Correction of 23 December 2026** · [Current paper](Agent-Zero-corrected.md) · [PDF](Agent-Zero-corrected.pdf) · [Audit note](Agent-Zero-correction.md) · [Batch counts](Agent-Zero-counts.csv)
+
+The earlier 52% and 76% were audit scores. The corresponding pass rates were 7/49 (14.3%) and 38/61 (62.3%). Across the two final projects 2,014/2,311 (87.1%) and 2,345/2,455 (95.5%) passed. The examples differed. The claim that changing instructions caused an improvement is withdrawn. CC BY 4.0.
+
+---
+
 # Two Persona Fine-Tunes of Qwen3.5-9B-Base: AI Person Agent Zero for Live Video Assistance and Agent Zero as a General Agent Persona
 
 **Shafaet Brady Hussain**

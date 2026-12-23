@@ -4,7 +4,11 @@
 
 **Paper:** "Two Persona Fine-Tunes of Qwen3.5-9B-Base: AI Person Agent Zero for Live Video Assistance and Agent Zero as a General Agent Persona" (22 December 2026)
 
-**Paper file:** [AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md](AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md)
+**Correction of 23 December 2026** · [Current paper](Agent-Zero-corrected.md) · [PDF](Agent-Zero-corrected.pdf) · [Audit note](Agent-Zero-correction.md) · [Batch counts](Agent-Zero-counts.csv)
+
+The earlier 52% and 76% were audit scores. The corresponding pass rates were 7/49 (14.3%) and 38/61 (62.3%). Across the two final projects 2,014/2,311 (87.1%) and 2,345/2,455 (95.5%) passed. The examples differed. The claim that changing instructions caused an improvement is withdrawn. CC BY 4.0.
+
+**Archived original** [AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md](AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md)
 
 ## Links
 
@@ -20,7 +24,6 @@ Two persona fine-tunes of Qwen/Qwen3.5-9B-Base, reported with seeds, generation,
 
 - AI Person Agent Zero: 2,014 QA-passed examples (1,813 training / 201 validation), job ft-65250173-7ed0, completed 22 December 2026 17:55 GMT.
 - Agent Zero: 2,345 QA-passed examples, 95.5% (2,110 training / 235 validation), job ft-c8de3a1f-4e9c, completed 22 December 2026 18:40 GMT.
-- Full fine-tunes (LoRA disabled, 2 epochs, Instruct ChatML). GGUF quantisations Q3_K_M / Q4_K_M / Q5_K_M / Q8_0 are in preparation for the Hugging Face pages.
-- No benchmark evaluation has been run yet; the evaluation protocol is specified in the paper.
+- Full fine-tunes (LoRA disabled, 2 epochs, Instruct ChatML).
 
-Trained with SFT Studio (sftstudio.pro) by RoseG.
+The study reports training and screening. No capability benchmark is claimed.

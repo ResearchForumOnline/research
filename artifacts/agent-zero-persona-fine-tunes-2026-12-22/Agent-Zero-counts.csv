@@ -1,0 +1,23 @@
+﻿project,display_order,source,in_final_project,displayed_score_percent,passed,flagged,examples,pass_rate_percent
+Original pilot,1,pilot,no,52,7,42,49,14.285714
+AI Person Agent Zero,1,generated,yes,96,233,17,250,93.2
+AI Person Agent Zero,2,generated,yes,92,223,27,250,89.2
+AI Person Agent Zero,3,generated,yes,85,198,52,250,79.2
+AI Person Agent Zero,4,generated,yes,85,237,13,250,94.8
+AI Person Agent Zero,5,generated,yes,95,229,21,250,91.6
+AI Person Agent Zero,6,generated,yes,81,172,78,250,68.8
+AI Person Agent Zero,7,generated,yes,92,220,30,250,88.0
+AI Person Agent Zero,8,generated,yes,96,232,18,250,92.8
+AI Person Agent Zero,9,generated,yes,93,232,18,250,92.8
+AI Person Agent Zero,10,imported seed,yes,76,38,23,61,62.295082
+Agent Zero,1,generated,yes,96,187,13,200,93.5
+Agent Zero,2,generated,yes,91,235,15,250,94.0
+Agent Zero,3,generated,yes,98,241,9,250,96.4
+Agent Zero,4,generated,yes,95,227,23,250,90.8
+Agent Zero,5,generated,yes,82,238,12,250,95.2
+Agent Zero,6,generated,yes,99,245,5,250,98.0
+Agent Zero,7,generated,yes,99,245,5,250,98.0
+Agent Zero,8,generated,yes,96,236,14,250,94.4
+Agent Zero,9,generated,yes,100,248,2,250,99.2
+Agent Zero,10,generated,yes,82,238,12,250,95.2
+Agent Zero,11,initial batch,yes,100,5,0,5,100.0
