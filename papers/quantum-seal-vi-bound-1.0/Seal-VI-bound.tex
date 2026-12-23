@@ -1,0 +1,212 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,headheight=15pt]{geometry}
+\usepackage{capt-of,amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr,graphicx}
+\definecolor{ink}{HTML}{142E47}
+\definecolor{sea}{HTML}{00635F}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea]{hyperref}
+\hypersetup{pdftitle={Four answers from four bits with one noisy entangled pair},pdfauthor={Shafaet Brady Hussain}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}Quantum Seal VI / Communication theory}
+\fancyhead[R]{\small\sffamily\color{ink}Hussain \quad / \quad 2026}
+\fancyfoot[L]{\footnotesize\sffamily Preprint 1.0 \quad $\cdot$ \quad 23 December 2026 \quad $\cdot$ \quad Awaiting external review}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\thispagestyle{fancy}
+\noindent{\raggedright\color{ink}\LARGE\bfseries Four answers from four bits with one noisy entangled pair\par}
+\medskip
+\noindent{\large Shafaet Brady Hussain}\quad
+\href{https://orcid.org/0009-0003-3420-7544}{\small ORCID 0009-0003-3420-7544}\\
+{\small Independent researcher \quad $\cdot$ \quad AI-assisted preprint\par}
+\medskip
+
+\noindent\textbf{Abstract.}
+A sender observes four uniform binary pairs and communicates four classical bits. A receiver requests one bit per pair. We analyze the mean fraction correct in a class of strategies that partition sixteen messages into direct predictions and two-message templates using at most one noisy entangled pair. The source may select a different assisted position for different inputs, with separate measurement axes for each template. In the isotropic binary correlation model, write $p$ for the reference two-to-one retrieval probability. We give a computer-assisted proof that the optimum equals $(95+14p)/128$ for $11/14\le p\le 413/500$. This verifies a restricted claim of Quantum Seal VI using a separate implementation, generator-based symmetry reduction and a piecewise linear bound on tied assignments. We specify the full witness and the finite part of the proof. No hardware data enter the theorem.
+
+\medskip
+\noindent\textbf{Keywords.} Random access codes, entanglement-assisted communication, covering, finite optimization, computer-assisted proof.
+
+\section{Setting and relation to prior results}
+A source $s\in\{0,1\}^8$ consists of four independent uniform bit pairs. Independently, four fair selectors specify one bit in each pair. Alice sees only $s$. Bob sees the selectors. Alice sends one of sixteen classical messages and Bob returns four guesses. All guesses count. There is no feedback, side channel, rejection or coding across groups. Shared randomness independent of the inputs may mix strategies. The objective is the expected fraction of correct guesses, not the probability of getting all four right.
+
+Entanglement-assisted random access codes were studied by Pawłowski and Żukowski \cite{earac}. The optimization inside one assisted template is related to the biased game of Lawson, Linden and Popescu \cite{biased}. Kondo et al.~\cite{kondo} report $53/64$ for the classical $(8,4)$ mean criterion. We explain its applicability below. The author's Quantum Seal IV \cite{iv} proposed the routing witness. Quantum Seal VI \cite{vi} stated the interval result and released search programs. This paper isolates that mathematical claim, supplies the proof in detail and gives a second method for the final bound. It makes no claim about the optimum over unrestricted quantum protocols.
+
+\section{Model and theorem}
+Use the cost $D$ obtained by summing, over the 256 sources, twice the expected number of wrong answers conditional on that source. Write $S=512-D$ for savings relative to cost two per source. The score is $1-D/2048$.
+
+\begin{prop}
+With classical communication alone, even allowing Bob to use all four selectors jointly, the optimum is $53/64$.
+\end{prop}
+\begin{proof}
+Fix any independent random seeds. Conditional on a message, the other selectors carry no information about a requested bit. A majority prediction for each possible bit therefore suffices. Thus each message predicts one eight-bit word. A Hamming mismatch costs one in $D$. At most 16 sources have distance zero to their closest prediction and at most $16(1+8)=144$ have distance at most one. Summing the first two distance tails gives
+\[
+ D\ge (256-16)+(256-144)=352.
+\]
+For equality use the 16 truth tables of $x\mapsto a\cdot x+b$ over $\mathbb F_2^3$. Distinct tables differ in four or eight positions, so the radius-one balls are disjoint. To see the covering radius is at most two, for a source truth table $f$ put $W_a=\sum_x(-1)^{f(x)+a\cdot x}$. Orthogonality gives $\sum_a W_a^2=64$, hence some $|W_a|\ge\sqrt8$. The sums are even, so some absolute value is at least four. Choosing the sign with $b$ gives distance at most $(8-4)/2=2$. The distance counts are $16,128,112$. Averaging over seeds cannot improve the maximum.
+\end{proof}
+
+\paragraph{Assisted templates.}
+Choose $k$ in $\{0,\ldots,8\}$. Each of $16-2k$ direct messages predicts an eight-bit word. Each of $k$ assisted templates receives two message values, fixes the six predictions outside one designated pair, and preassigns Bob two unit measurement axes $b_0,b_1$ for that pair. The fixed predictions and designated pair may vary by template. Alice selects a direct message or a template as a function of the source before measuring. For an assisted template she chooses any unit axis $a_s$, obtains bit $A$, and sends the template identifier with sublabel $x_0\oplus A$ for designated bits $(x_0,x_1)$. Bob measures along $b_j$ for its selector $j$ and XORs his outcome $B$ into that sublabel. For all other pairs he uses the template's fixed predictions.
+
+There is at most one binary measurement per side on one shared pair. The assumed zero-marginal correlation law in a common choice of axes is
+\[
+ \mathbb E[(-1)^{A+B}\mid a_s,b_j]=v\,a_s\cdot b_j,\qquad
+ t=2p-1,\quad v=\sqrt2\,t .
+\]
+Here $p$ is the reference success probability for equal parity weights and orthogonal receiver axes. It need not be the conditional success probability of a tilted template.
+
+\begin{theorem}\label{goal}
+In this template model, for $11/14\le p\le 413/500$, the optimal mean fraction correct is $(95+14p)/128$.
+\end{theorem}
+
+\begin{lemma}\label{credit}
+If $m_0,m_1$ sources with equal and unequal designated bits respectively are assigned to a template, its maximum cost reduction from fair guessing on that pair is $v\sqrt{m_0^2+m_1^2}$.
+\end{lemma}
+\begin{proof}
+For parity $h=x_0\oplus x_1$, the reduction for one source is $v\,a_s\cdot(b_0+(-1)^h b_1)/2$. Align $a_s$ with this vector when nonzero. The half-sum and half-difference are orthogonal and their squared lengths sum to one. Conversely any two such lengths are attainable by taking orthogonal vectors of those lengths and using their sum and difference for Bob. Cauchy--Schwarz proves the maximum, including a zero count by continuity.
+\end{proof}
+
+Write $c$ for the distance to a closest direct prediction, with infinity if none, and $q$ for the minimum distance to a template on its six fixed bits. For fixed receiver axes and aligned Alice axes, the cost for a template at static distance $r$ lies in $[r+1-v,r+1]$. Throughout the interval $v<1$. If $c\le q$, use a direct prediction. If $q<c$, a nearest template costs at most $q+1\le c$, and any more distant template costs strictly more than $q+1$. Thus a maximizing strategy may be sought among those obeying this assignment rule, even when some ties are immaterial.
+
+\section{An explicit attaining strategy}
+Interpret the eight-bit source as an integer, using the two low bits for the designated pair of every assisted template in this construction. Fix the high six bits from the following four numbers, with their low pair free:
+\[
+ 0,\quad 140,\quad 212,\quad 88.
+\]
+Use eight direct predictions
+\[
+ 232,\quad 227,\quad 111,\quad 100,\quad 54,\quad 61,\quad 177,\quad 186.
+\]
+For each integer $0\le s<256$ compute $c=\min_d \mathrm{wt}(s\oplus d)$ and
+$q=\min_f\mathrm{wt}((s\oplus f)\mathbin{\&}252)$ using the lists above. Take the minimum-index face breaking a tie, with a direct choice when $c\le q$. Summing these elementary distances gives the following witness.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Route & Distance 0 & Distance 1 & Distance 2\\\midrule
+Direct, distance $c$ &8&64&72\\
+Assisted, distance $q$ &16&96&0\\\bottomrule
+\end{tabular}
+\end{center}
+Each template receives 14 sources of each parity. These counts are checked over the 256 sources in \code{witness()}. Before credit the cost is $64+144+16+192=416$. Lemma~\ref{credit} gives total credit $112t$. Hence
+\[
+ S_*=96+112t,\qquad 1-\frac{416-112t}{2048}=\frac{95+14p}{128}.
+\]
+
+\section{Bounds before enumeration}
+A direct prediction can save positively only at its centre and eight neighbours, contributing at most $2+8=10$. The four vertices specified by a template form a marked face of the eight-dimensional cube. There are four sources at static distance zero and 24 at one. Together they give 14 of each parity. A source at distance at least two cannot contribute positive savings. Dropping such contributions and optimizing the remaining receiver axes only increases an upper bound. Thus each face offers at most $4+28t$ and
+\[
+ S\le160+k(28t-16).
+\]
+At $p=11/14$ this covers every $k$. At $p=413/500$ it covers $k\le4$. In the rest of the finite proof fix $p=413/500$, so $t=163/250$, $S_*=169.024$. Write $G_k=(k-4)(28t-16)$ for the amount that can be lost before exceeding the witness becomes impossible.
+
+\paragraph{Counting unavoidable omissions.}
+Call each occurrence of a source at distance zero or one from a direct prediction or face a favourable occurrence. At most one may be used per source. Each unused favourable direct occurrence costs at least one unit of the optimistic bound. If a face retains $i,j$ favourable assignments of the two parities, at most $\min(2,i)+\min(2,j)$ are centres. By Lemma~\ref{credit} its lost contribution for $d$ omissions is at least
+\[
+ L(d)=4+28t-\max_{\substack{0\le i,j\le14\\i+j=28-d}}
+ \bigl(\min(2,i)+\min(2,j)+v\sqrt{i^2+j^2}\bigr).
+\]
+Define $F_0(0)=0$ with other entries infinite, and
+\[
+ F_a(d)=\min_{0\le u\le28}\{F_{a-1}(d-u)+L(u)\},
+ \qquad M_a(d)=\min_{0\le r\le d}\{F_a(r)+d-r\}.
+\]
+These are lower bounds with respectively only assisted omissions and arbitrary direct omissions. All entries on their finite domains are nondecreasing since retaining one more occurrence cannot lower the optimistic contribution. The program checks monotonicity after conservative rounding.
+
+Let $d$ be the total size of all favourable regions counting multiplicity minus their union size. At least $d$ occurrences must be omitted. For $k=8$ there are $256-224+d=32+d$ sources outside all favourable regions. Each costs at least $1-v$ beyond two, in addition to omission losses. A necessary test is
+\[
+ M_k(d)+{\bf1}_{k=8}(32+d)(1-v)\le G_k.
+\]
+Evaluating these small tables gives maximal $d$ of $3,8,14,12$ for $k=5,6,7,8$. A repeated face alone costs 28 overlaps. Duplicate direct predictions can be replaced by unused predictions without degrading the best achievable score.
+
+\section{Exhaustive finite step}
+The supplied \code{seal\_check.py} is part of the proof. We describe all reductions so that the calculation can be independently implemented.
+
+\paragraph{Faces.}
+Represent a source by four base-four digits. A face has three fixed digits and one wildcard, giving $4\cdot4^3=256$ faces. Give the wildcard value 4 and sort first by whether the first digit is fixed, then lexicographically. Any nonempty face set can be moved to contain $(4,0,0,0)$ by permuting pairs and translating bits. Such operations preserve distances and may exchange the two parity counts of a template, leaving Lemma~\ref{credit} unchanged.
+
+Fix this anchor. Permute the last three pairs, swap the bits within any pair and translate the two anchor bits. These $6\cdot16\cdot4=384$ transformations fix the anchor. The program generates them by closure of two adjacent pair swaps, internal bit swaps in the first two pairs and a flip of one anchor bit. Conjugation yields the remaining generators. Only a subgroup of the full set of equivalences is needed.
+
+Keep the lexicographically least sorted tuple in each anchored orbit. Every prefix of such a tuple is least in its orbit. Indeed, after transforming the whole tuple, its first $r$ sorted entries are componentwise no larger than the transformed and sorted prefix of length $r$. A strictly smaller prefix would contradict minimality. Overlap never falls on adding a region, so the prefix may also be rejected when it exceeds every remaining cap. Starting at the anchor, extension by all greater indices subject to these two tests gives the following numbers, before enforcing the particular final cap.
+\begin{center}
+\begin{tabular}{lrrrrrrr}\toprule
+Depth&2&3&4&5&6&7&8\\\midrule
+Prefixes&15&403&7,911&47,524&30,435&1,239&33\\\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Direct completions.}
+For each qualifying face list choose $16-2k$ distinct direct words in increasing numerical order. At each step the extra overlap of a word is the size of the intersection of its radius-one ball with the current union. This can only grow. If $r$ words remain, the sum of the $r$ cheapest current intersections is a lower bound on further overlap. To try a particular word, charge its intersection plus the $r-1$ cheapest, even allowing that word to be counted again in this optimistic estimate. Branch only if the overlap cap still permits it. Each surviving combination occurs once per anchored list.
+
+\paragraph{Completed lists.}
+Use $A_i$ for the union of all faces' distance-$\le i$ regions and $C_i$ for the corresponding direct union. Within the favourable union the direct winners are $C_0\cup(C_1\setminus A_0)$ by the nearest-choice rule. All other favourable sources go to faces. Subtract the respective winner counts from $9(16-2k)$ and $28k$ to obtain $d_D,d_A$. Let $m$ count sources outside $A_1\cup C_2$ and $f$ those outside $A_2\cup C_2$. The first group costs at least $1-v$ beyond two, and the second, nested group at least one. Reject if
+\[
+ d_D+F_k(d_A)+(m-f)(1-v)+f>G_k.
+\]
+Here the extra penalties concern sources not counted in the favourable assignments, so the losses are additive.
+
+\section{A different upper bound for tied faces}
+For each source the cost before assisted credit is $\min(c,q+1)$. A unique nearest face when $q<c$ receives that source. A tie permits any of the nearest faces. For one face let $a,b$ count compulsory assignments by parity and $r,s$ count eligible tied occurrences. Its final vector belongs to $[a,a+r]\times[b,b+s]$.
+
+\begin{lemma}\label{chord}
+Let $L=(x,y)=(a,b+s)$ and $R=(u,w)=(a+r,b)$. For $uy-xw>0$, the linear form $\ell$ taking values $v\|L\|_2,v\|R\|_2$ at those two vectors dominates $v\|z\|_2$ throughout the count rectangle.
+\end{lemma}
+\begin{proof}
+Every admissible vector lies in the nonnegative cone spanned by $L,R$ by the two extreme coordinate ratios. For $z=\lambda L+\mu R$ the triangle inequality gives the claim. If the determinant vanishes the nonzero vectors lie on a single ray, where the norm is proportional to the sum of coordinates. The bound $v(z_1+z_2)$ also covers a zero boundary vector.
+\end{proof}
+For a given choice of linear form per face, credit each compulsory count at its coefficient. For each tied source take the largest coefficient available over its eligible face-parity pairs. Summing this overestimate and $512-\sum_s\min(c,q+1)$ bounds $S$.
+
+If the cone is too wide, split at $L+R$. For each choice of one subcone per face construct the corresponding linear forms. Maximize the relaxed sum over all such combinations. Any actual assignment falls within one combination, and the relaxed assignment can only increase the corresponding linear sum. Thus this is still an upper bound even though individual forms need only dominate within their subcones. Exactly three completed lists required splitting. Two sectors per variable sufficed.
+
+\paragraph{Exact integer bounds.}
+One unit is $U=10^9$, and $T=Ut=652{,}000{,}000$. Upper-round the credit by
+\[
+ h(i,j)=\left\lceil\sqrt{2T^2(i^2+j^2)}\right\rceil .
+\]
+The program computes $\lfloor\sqrt{N-1}\rfloor+1$ for $N>0$ by integer square root and returns zero at zero. Subtraction of this credit rounds losses down. For a cone with determinant $\Delta=uy-xw>0$, take the coefficients
+\[
+ \left\lceil\frac{y h(u,w)-w h(x,y)}{\Delta}\right\rceil,\qquad
+ \left\lceil\frac{u h(x,y)-x h(u,w)}{\Delta}\right\rceil .
+\]
+Before coefficient rounding, the interpolating form has upper-rounded values on both rays. Nonnegative ray coordinates preserve the bound there and throughout the cone. Finally rounding each coefficient up is safe on nonnegative counts. No floating-point comparison controls pruning.
+
+\begin{center}\small
+\begin{tabular}{rrrrr}\toprule
+$k$ & Anchored lists & Completions & Final checks & Largest final bound on $S$\\\midrule
+5&123&0&0&---\\
+6&1,642&539,686&1,164&166.882765028\\
+7&1,239&232,970&5,322&166.890006230\\
+8&33&33&33&168.738827632\\\bottomrule
+\end{tabular}
+\captionof{table}{Endpoint enumeration. The last column concerns only the final stage.}
+\end{center}
+
+\begin{proof}[Conclusion of Theorem~\ref{goal}]
+The finite enumeration covers every potentially improving list for $k>4$ at $413/500$. Each final upper bound is strictly below $169.024$, and the preceding bounds already cover $k\le4$. The lower endpoint was proved by counting. At fixed routes and measurement axes every strategy's expected score is affine in $p$ because the correlation scale is affine. Its values at both endpoints are bounded by the witness line, hence so are its intermediate values. The witness attains the line throughout. Independent mixtures preserve the inequality.
+\end{proof}
+
+\section{Interpretation and reproducibility}
+At the upper endpoint the mean is $83.253125\%$, a gain of $0.440625$ percentage points above the classical optimum. The upper endpoint is a verified endpoint of this calculation. It is not asserted to be the largest possible one. The result assumes a designated assisted pair within each template, fixed predictions elsewhere and the stated symmetric correlation law. It does not bound general entanglement-assisted coding, establish a security property or certify a physical channel.
+
+Run \code{python verify.py} with Python 3.10 or later and NumPy. The computation uses no network or hardware. It checks the witness, derives the overlap caps and reconstructs the search before comparing the full output with \code{expected.json}. The programs were tested with CPython 3.12.16 and NumPy 2.3.5. The checker was written after reading \cite{vi}. It uses the same mathematical reductions, regenerates the symmetry action and uses the cone method in Lemma~\ref{chord} in place of the original coordinate secants. It does not load the earlier programs or their tables. Different final upper bounds are expected. Program agreement cannot exclude a shared modelling or proof error.
+
+\paragraph{Disclosure.}
+This AI-assisted follow-up develops the author's earlier work \cite{iv,vi}. OpenAI Codex assisted in mathematical analysis, implementation, verification, literature search and drafting. No new hardware observations were collected. External peer review is pending.
+
+\begin{thebibliography}{9}\small
+\bibitem{earac} M. Pawłowski and M. Żukowski. Entanglement assisted random access codes. \emph{Physical Review A} 81, 042326 (2010). \doi{10.1103/PhysRevA.81.042326}.
+\bibitem{biased} T. Lawson, N. Linden and S. Popescu. Biased nonlocal quantum games. 2010. Equation 14. \arx{1011.6245}.
+\bibitem{kondo} R. Kondo, Y. Sato, H. Yano, Y. Maeda, K. Ito and N. Yamamoto. Random access codes. Explicit constructions, optimality, and classical-quantum gaps. 2026. \href{https://arxiv.org/pdf/2604.21274v3\#page=22}{Table III, row $(8,4)$}. \arx{2604.21274v3}.
+\bibitem{iv} S. B. Hussain. Quantum Seal IV. When should you use a shared pair? 20 December 2026. \href{https://github.com/ResearchForumOnline/research/blob/8c09480f4f156b76000edd3ea34ec187e1917633/papers/quantum-seal-iv-1.0/PROOF.md}{Mathematical supplement}.
+\bibitem{vi} S. B. Hussain. Quantum Seal VI. Can four answers authorize two keys? 20 December 2026. \doi{10.5281/zenodo.25465593}. \href{https://github.com/ResearchForumOnline/research/blob/4acfb62f261ac2e2aa30bcbea1f040f8c98d47b4/papers/quantum-seal-vi-1.0/BOUND.md}{Original restricted bound}.
+\end{thebibliography}
+\end{document}

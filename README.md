@@ -4,6 +4,14 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+## Two mathematical preprints · 23 December 2026
+
+[V14 paper](papers/v14-burst-classification-1.0/V14.pdf) · [Proof files and review questions](papers/v14-burst-classification-1.0)
+
+[Quantum Seal VI paper](papers/quantum-seal-vi-bound-1.0/Seal-VI-bound.pdf) · [Proof files and review questions](papers/quantum-seal-vi-bound-1.0)
+
+Both papers include computer-assisted proofs and runnable checks. Independent technical reviews are invited.
+
 ## Two Persona Fine-Tunes of Qwen3.5-9B-Base · 22 December 2026
 
 [Paper and receipts](artifacts/agent-zero-persona-fine-tunes-2026-12-22) · [Zenodo](https://doi.org/10.5281/zenodo.25542661) · [Academia.edu](https://www.academia.edu/184700756/Two_Persona_Fine_Tunes_of_Qwen3_5_9B_Base_AI_Person_Agent_Zero_for_Live_Video_Assistance_and_Agent_Zero_as_a_General_Agent_Persona) · [AI Person Agent Zero](https://huggingface.co/shafire/AI-Person-Agent-Zero-GGUF) · [Agent Zero](https://huggingface.co/shafire/Agent-Zero-GGUF)

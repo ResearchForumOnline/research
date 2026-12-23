@@ -1,0 +1,34 @@
+Surjective masks 360 disjoint pairs 5220
+Forced-word counts {(30, 'collision'): 4320, (32, 'saturated'): 720, (38, 'collision'): 180}
+V14 position pairs (LSB=0) [(0, 1), (2, 10), (5, 13), (7, 11), (9, 12)]
+Witness order [0, 2, 5, 7, 9, 3, 4, 6, 8, 1, 10, 13, 11, 12]
+Passing sets 45 of 1471442973
+Good permutations per passing set 92160
+Surjective masks 360 disjoint pairs 5220
+Forced-word counts {(30, 'collision'): 4320, (32, 'saturated'): 720, (38, 'collision'): 180}
+V14 position pairs (LSB=0) [(0, 1), (2, 10), (5, 13), (7, 11), (9, 12)]
+Witness order [0, 2, 5, 7, 9, 3, 4, 6, 8, 1, 10, 13, 11, 12]
+Passing sets 45 of 1471442973
+Good permutations per passing set 92160
+The same 45 sets qualify in both parents.
+32-subsets 1471442973 surjective masks 360 mask / subset incidences 368640
+Number of candidate subsets 176445 projection multiplicities {2: 169200, 4: 7200, 32: 45}
+Subsets with disjoint endpoints 45 passing 45
+Mirror closed winners 45
+Number of orders per winner Counter({92160: 45})
+Witness (LSB=0) for V14 and total orders ([5, 9, 7, 2, 1, 3, 4, 6, 8, 13, 12, 11, 10, 0], 92160)
+32-subsets 1471442973 surjective masks 360 mask / subset incidences 368640
+Number of candidate subsets 176445 projection multiplicities {2: 169200, 4: 7200, 32: 45}
+Subsets with disjoint endpoints 45 passing 45
+Mirror closed winners 45
+Number of orders per winner Counter({92160: 45})
+Witness (LSB=0) for V14 and total orders ([5, 9, 7, 2, 1, 3, 4, 6, 8, 13, 12, 11, 10, 0], 92160)
+Common winners 45
+Common four-word groups 10
+Preserving both pivot halves and both tags 360
+Distinct images of V14 using just that subgroup 45
+Multiplicities [8]
+Number of possible paired selections per parent 20349
+Both parents combined, with repeats removed 35853
+Selections within the 10-group construction 45
+PASS: all sets, orders and orbit certificates checked.

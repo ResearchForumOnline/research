@@ -1,0 +1,18 @@
+Classical distance distribution [16, 128, 112]
+Witness, parity counts and cost before bias [[14, 14], [14, 14], [14, 14], [14, 14]] 416
+Overlap limits {5: 3, 6: 8, 7: 14, 8: 12} target 169024000000
+Depth 2 15
+Depth 3 403
+Depth 4 7911
+Depth 5 47524
+classes, completions, chord tests, max scaled chord bound, unresolved [123, 0, 0, 0, 0]
+Depth 6 30435
+classes, completions, chord tests, max scaled chord bound, unresolved [1642, 539686, 1164, 166882765028, 0]
+Depth 7 1239
+classes, completions, chord tests, max scaled chord bound, unresolved [1239, 232970, 5322, 166890006230, 0]
+Depth 8 33
+Refined (0, 7, 25, 30, 42, 45, 51, 52) pieces per variable 2 bound 168738827632
+Refined (0, 7, 25, 30, 43, 44, 50, 53) pieces per variable 2 bound 168738827632
+Refined (0, 15, 21, 26, 38, 41, 51, 60) pieces per variable 2 bound 168738827632
+classes, completions, chord tests, max scaled chord bound, unresolved [33, 33, 33, 168738827632, 0]
+PASS: verified both endpoints with the stated reductions.

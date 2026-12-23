@@ -1,0 +1,167 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,headheight=15pt]{geometry}
+\usepackage{capt-of,amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr,graphicx}
+\definecolor{ink}{HTML}{142E47}
+\definecolor{sea}{HTML}{00635F}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea]{hyperref}
+\hypersetup{pdftitle={Optimal nine-bit burst detection in two 42-word constant-weight codes},pdfauthor={Shafaet Brady Hussain}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}V14 / Coding theory}
+\fancyhead[R]{\small\sffamily\color{ink}Hussain \quad / \quad 2026}
+\fancyfoot[L]{\footnotesize\sffamily Preprint 1.0 \quad $\cdot$ \quad 23 December 2026 \quad $\cdot$ \quad Awaiting external review}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\thispagestyle{fancy}
+\noindent{\raggedright\color{ink}\LARGE\bfseries Optimal nine-bit burst detection in two 42-word constant-weight codes\par}
+\medskip
+\noindent{\large Shafaet Brady Hussain}\quad
+\href{https://orcid.org/0009-0003-3420-7544}{\small ORCID 0009-0003-3420-7544}\\
+{\small Independent researcher \quad $\cdot$ \quad AI-assisted preprint\par}
+\medskip
+
+\noindent\textbf{Abstract.}
+We classify the 32-word subsets of two specified binary constant-weight codes of length 14 and size 42 that admit a coordinate order detecting all nonempty substitution bursts of span at most nine. Nine is the counting limit. For either parent, exactly 45 of $\binom{42}{32}=1{,}471{,}442{,}973$ subsets qualify. The two lists coincide and form a single orbit under a subgroup of order 360 fixing both tags. We impose no symmetry on the selected subsets. Every solution nevertheless has mirror closure. Its five-coordinate information sets are exactly the transversals of five disjoint pairs, giving $92{,}160$ successful labelled orders per solution. The finite part of the proof reduces the subset problem to 5,220 pairs of projections per parent. A second enumeration constructs all transversals directly.
+
+\medskip
+\noindent\textbf{Keywords.} Burst detection, constant weight, information sets, coordinate permutations, Hadamard codes.
+
+\section{Problem and scope}
+For a binary word, the weight counts the ones. The Hamming distance counts the differing positions. For a nonzero substitution pattern its \emph{span} is the number of positions from the first to the last changed bit, inclusive. Internal bits need not change. We work in one aligned, noncyclic word. The receiver accepts exactly the members of the transmitted codebook. No checksum, location information or corrective decoder is assumed.
+
+Brouwer, Shearer, Sloane and Smith \cite{bsss} constructed 42 words of length 14, weight seven and minimum distance six using an order-12 Hadamard matrix. They determined $A(14,6,7)=42$. Erasure-burst protection and interleaving have a substantial literature \cite{ham}. In the author's earlier Quantum Seal V \cite{five}, the V14 selection attained nine after reordering and 36 after four-way interleaving. A punctured Reed--Muller control also attained those limits. Here the question is which selections from two fixed parents can attain nine. A successful order need only exist. Neither a particular order nor a predefined set of mirror partners is required of a subset.
+
+\section{Explicit construction}
+Index bits $0,\ldots,13$ from the least significant end. Write $r\Vert t$ for a twelve-bit row followed on the right by a two-bit tag. Define $\mu$ to complement the row and retain the tag, and $O(w)=\{w,\mu(w)\}$. Use the pivot $p=\code{010111000101}$. For each row in Table~\ref{rows} put
+\[
+ B_i=O(r_i\Vert 01)\ \cup\ O((r_i\oplus p)\Vert 10).
+\]
+\begin{center}\begin{minipage}{\linewidth}\centering
+\begin{tabular}{rl@{\qquad}rl}\toprule
+$i$&$r_i$&$i$&$r_i$\\\midrule
+1&\code{001110001011}&6&\code{000101101110}\\
+2&\code{011100010110}&7&\code{001011011100}\\
+3&\code{011000101101}&8&\code{010110111000}\\
+4&\code{010001011011}&9&\code{001101110001}\\
+5&\code{000010110111}&10&\code{011011100010}\\\bottomrule
+\end{tabular}
+\captionof{table}{The ten row representatives. Bit strings are written most significant bit first.}\label{rows}
+\end{minipage}\end{center}
+Set $V=\bigcup_{i=1}^8B_i$, $H=\bigcup_{i=1}^{10}B_i$, and
+$P_t=H\cup O(p\Vert t)$ for $t=01,10$. The code $V$ is the set of V14 words in \cite{five}. The labels attached to those words play no role here.
+
+\begin{lemma}
+Both $P_t$ have 42 distinct words of weight seven and minimum distance six. They are the only two size-42 extensions of $V$ in these coordinates having weight seven, minimum distance at least six and closure under $\mu$.
+\end{lemma}
+\begin{proof}
+The eleven rows comprising $p$ and the ten $r_i$ have weight six and pairwise distance six by direct comparison in Table~\ref{rows}. Within a tag, different noncomplementary rows therefore differ in six places. Across tags the row distance is six when one row is $p$ or the two indices coincide. For unequal indices the row difference is $r_i\oplus r_j\oplus p$ or its complement. Testing the 45 unordered pairs gives only weights four and eight. The tags add two, proving the first assertion.
+
+For completeness, form the list of all weight-seven words outside $V$ at distance at least six from each word of $V$. Iterate the seven-subsets of $\{0,\ldots,13\}$, forming a word by summing their powers of two. Of 3,432 words, 36 pass. Retain $x$ when $\mu(x)$ is also on the list and $x<\mu(x)$. The resulting six representatives generate $B_9,B_{10}$ and both pivot orbits. This finite check is implemented in \code{verify\_v14.py}. The two pivots differ in just the tag, so at most one pivot orbit may be used. To add five orbits one must take the other four and one pivot. Both choices work by the first assertion.
+\end{proof}
+
+\begin{theorem}\label{main}
+For either $P_t$, a subset $C$ of size 32 admits detection through span nine after a coordinate permutation if and only if
+\[
+ C=\bigcup_{i\in I}B_i,\qquad I\subseteq\{1,\ldots,10\},\quad |I|=8.
+\]
+The 45 solutions are equivalent by coordinate permutations. Each admits exactly $2^5\,5!\,4!=92{,}160$ labelled orders. None admits detection through span ten.
+\end{theorem}
+
+\section{Reducing the search to the ends}
+For a coordinate set $S$, write $\pi_S$ for restriction to $S$. A five-set $S$ is an \emph{information set} of $C$ when $\pi_S$ is injective on $C$. This terminology does not require linearity.
+
+\begin{lemma}\label{projection}
+All bursts contained in a particular window are detected if and only if the complementary projection is injective on $C$.
+\end{lemma}
+\begin{proof}
+Two distinct accepted words agreeing outside the window give a missed pattern by taking their XOR. Every missed pattern conversely provides two such words. With ten erased coordinates the remaining four permit only 16 patterns, proving the impossibility in Theorem~\ref{main}. At width nine the complement has 32 possible patterns so injectivity is equivalent to bijectivity. Every shorter window lies in a nine-window.
+\end{proof}
+
+Write $\mathcal F(P)$ for the five-sets attaining all 32 patterns on $P$. Define
+\[
+ U_S=\{x\in P:|\{y\in P:\pi_S y=\pi_S x\}|=1\}.
+\]
+Any choice on which $S$ is an information set must contain $U_S$. In a successful order the windows at the two ends leave disjoint five-sets $S,T$. Thus $U_S\cup U_T$ is compulsory. If its projection to either end has a collision, no extension can remove that collision.
+
+\begin{prop}\label{forced}
+In each parent, every collision-free compulsory union for disjoint $S,T\in\mathcal F(P)$ has cardinality 32. The distinct unions are precisely the 45 sets in Theorem~\ref{main}.
+\end{prop}
+\begin{proof}[Finite proof]
+We give all loop ranges and the intermediate counts. A bit mask represents a five-set. In the following pseudocode, $\&$ denotes bitwise AND. Keys are full masked words, so equal keys are exactly equal projections.
+\begin{quote}\small\ttfamily
+F = empty dictionary, W = empty set\\
+for each five-subset S of the fourteen coordinates:\\
+\hspace*{1em}m = sum of 2**i over i in S\\
+\hspace*{1em}h = multiplicities of x \& m for x in P\\
+\hspace*{1em}if h has 32 keys: F[m] = \{x in P with h[x \& m] = 1\}\\
+for each unordered pair m,n of distinct keys of F:\\
+\hspace*{1em}skip if m \& n is nonzero\\
+\hspace*{1em}R = union of F[m] and F[n]\\
+\hspace*{1em}skip if either mask gives fewer than |R| keys on R\\
+\hspace*{1em}assert |R| = 32, then insert R into W\\
+assert W equals all unions of eight groups in Table 1
+\end{quote}
+There are $\binom{14}{5}=2002$ masks, 360 surjections, and 5,220 disjoint unordered pairs of surjections. Table~\ref{forcedtab} records the complete partition. The 720 surviving pairs give 45 distinct sets after deduplication by word equality. In particular no smaller consistent partial set needs further extensions. The last equality can also be checked by intersecting each union with each $B_i$ and verifying the ten intersection sizes comprise eight fours and two zeros. Since the groups are disjoint and $\binom{10}{8}=45$, these tests suffice. The accompanying programs use integer comparisons throughout.
+\begin{center}
+\begin{tabular}{rrl}\toprule
+$|U_S\cup U_T|$ & Pairs & Test on the union\\\midrule
+30&4,320&Collision on at least one end\\
+32&720&Both projections bijective\\
+38&180&Too many compulsory words\\\bottomrule
+\end{tabular}
+\captionof{table}{End-pair count for each parent.}\label{forcedtab}
+\end{center}
+\end{proof}
+
+\section{From two ends to all six windows}
+\begin{lemma}\label{pairs}
+For each of the 45 candidates there are five disjoint pairs of coordinates. The information sets consist exactly of the 32 ways to select one member of each pair.
+\end{lemma}
+\begin{proof}
+For each surviving union, enumerate all five-sets and retain the family $\mathcal I$ of masks with 32 different keys. For each $i<j$ in the union of these masks retain $\{i,j\}$ precisely when every mask contains exactly one of the two positions. The loop gives $|\mathcal I|=32$ and five retained pairs with ten different endpoints in each of 45 cases. For $V$ the result is
+\[
+ (0,1),\ (2,10),\ (5,13),\ (7,11),\ (9,12).
+\]
+These small finite tests are given in \code{short\_proof.py}. Every information set is now a transversal by construction. The number of possible transversals equals $|\mathcal I|$, giving equality. Alternatively, the permutations in Section~\ref{orbit} transport the check on $V$ to all candidates.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}, apart from equivalence]
+Necessity follows from Lemma~\ref{projection} and Proposition~\ref{forced}. Place one member of each pair in the first five slots. Put the four unused positions in the middle and the partners in the last five slots in matching order. For instance, for $V$ a witness is
+\[
+ 0,\ 2,\ 5,\ 7,\ 9\ \mid\ 3,\ 4,\ 6,\ 8\ \mid\ 1,\ 10,\ 13,\ 11,\ 12 .
+\]
+Sliding the window replaces one exposed coordinate by its partner. Every remaining set is a transversal, proving sufficiency. Conversely the two disjoint ends of any successful order exhaust the ten paired coordinates. Each slide must exchange partners, since otherwise one pair is absent. The initial choices, ordering of five pairs and ordering of four middle positions are independent and determine everything else. This yields the claimed count, without identifying reversals.
+\end{proof}
+
+\section{Coordinate equivalence}\label{orbit}
+Separate the twelve row coordinates into the six ones and six zeros of $p$. Within each half each row $r_i$ has three ones by its weight and distance from $p$. Its support there and the complementary triple define an unordered cut. On each half the ten cuts in Table~\ref{rows} are all ten partitions into two triples, checked by listing each triple with its complement.
+
+Enumerate the $6!$ permutations of each half. For each permutation, record its induced permutation of the ten cuts in the order of Table~\ref{rows}. Each half gives 720 distinct records. A pair preserving the groups must induce the same permutation of the cuts in both halves. Join equal records, fix the two tag positions pointwise and test whether the resulting coordinate permutation maps $H$ onto $H$. The last comparison is needed because matching unordered cuts alone need not preserve the orientations of the triples. The pivot orbits are fixed as sets. This enumerates precisely the subgroup respecting the two halves, tags and common set.
+
+The check in \code{v14\_symmetry.py} gives 360 such permutations. Collect their images of $V$ as sets of words. There are 45 images, each attained eight times. The file \code{permutations.json} gives one explicit map per omitted pair of groups. Testing these maps directly on all 32 words suffices for equivalence, completing Theorem~\ref{main}. No assertion about the order of the full automorphism group is needed.
+
+\section{Cross-check and limitations}
+A separate search in \code{all\_subsets.py} uses one end at a time. Each surjective mask has 22 singleton fibres and ten doubletons. Selecting one word per fibre gives $360\cdot2^{10}=368{,}640$ incidences. Deduplication gives 176,445 subsets, of which 169,200, 7,200 and 45 have respectively 2, 4 and 32 information sets. Six different masks are needed for six slides. For the last 45 candidates the program counts every admissible path between disjoint ends by removing an original retained coordinate and adding a final coordinate at each step. A path fixes the two ordered ends. Multiplication by $2\cdot4!$ accounts for reversing the chosen orientation and ordering the middle positions. This gives the same 92,160 orders per candidate without using the pair lemma.
+
+The denominator applies to one fixed parent. The two parents share 40 words and the same solutions. Among the $\binom{21}{16}=20{,}349$ mirror-closed selections in either parent, exactly the same 45 work. Choosing eight complete groups always succeeds. The counts describe labelled subsets, not probabilities of independent scientific discovery. Neither arbitrary balanced codes nor other parents are classified.
+
+\section*{Reproducibility and disclosure}
+Run \code{python verify.py} with Python 3.10 or later and assertions enabled. The archive contains the finite checks, expected outputs and source. The author's earlier paper supplied the vocabulary and layout problem. The unrestricted classification, orbit calculation and proofs were developed in this follow-up with OpenAI Codex assistance in analysis, programming, literature search and drafting. These internal checks do not constitute independent peer review.
+
+\begin{thebibliography}{9}\small
+\bibitem{bsss} A. E. Brouwer, J. B. Shearer, N. J. A. Sloane and W. D. Smith. A new table of constant weight codes. \emph{IEEE Transactions on Information Theory} 36 (1990), 1334--1380. Sections III and XII. \doi{10.1109/18.59932}.
+\bibitem{ham} J. Hamkins. Optimal codes for the burst erasure channel. \emph{IPN Progress Report} 42-174 (2008). \href{https://ipnpr.jpl.nasa.gov/progress_report/42-174/174B.pdf}{Jet Propulsion Laboratory}.
+\bibitem{five} S. B. Hussain. Quantum Seal V. Six symbols, four bits and 2.4 million shots. Working paper, 20 December 2026. \doi{10.5281/zenodo.25464668}. See \href{https://github.com/ResearchForumOnline/research/blob/f31add462105bb637ec2f8f814cff6d6df6f0e67/papers/quantum-seal-v-1.0/BOUND.md}{mathematical supplement, Section E}.
+\end{thebibliography}
+\end{document}

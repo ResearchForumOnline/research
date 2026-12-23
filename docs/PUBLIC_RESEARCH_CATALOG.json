@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 135,
-    "manuscript-companion": 326,
+    "manuscript": 139,
+    "manuscript-companion": 344,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 383,
     "source-ledger": 5
   },
-  "file_count": 886,
+  "file_count": 908,
   "files": [
     {
       "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md",
@@ -5920,6 +5920,87 @@
       ]
     },
     {
+      "path": "papers/quantum-seal-vi-bound-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1356,
+      "sha256": "975f849d47de83d2bc830d66a33a1dd010e4b17a70e73b2ecfe804aba3d36ea2",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2146,
+      "sha256": "1150054aa6407d5dcd3743a4ca3e0e3c060c8d97a44662c0143d5715dbcb69bd",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 640,
+      "sha256": "447ad4ecef4454ae641c0e5e2305205110faedbc7b450faa727bac96617dfba4",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/Seal-VI-bound.pdf",
+      "category": "manuscript-companion",
+      "bytes": 93705,
+      "sha256": "2fb931fb07843e1abef5393f77d683f83a7f086058140db39ea55ad40664ddb7",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/Seal-VI-bound.tex",
+      "category": "manuscript-companion",
+      "bytes": 21017,
+      "sha256": "e85752be55a501346b7cb1e71f3c54051f445cea4ae289fe450bed999e329684",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/expected.json",
+      "category": "manuscript-companion",
+      "bytes": 485,
+      "sha256": "3549b96620fe28f6a8df977736813a91d155fd37e6a77758450577ec266deb18",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/seal_check.py",
+      "category": "manuscript-companion",
+      "bytes": 10029,
+      "sha256": "0122ebc5083cb1c9e9ba8313b5cb6312ffec21dc4e80b41d7d7509cb2a7993b6",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/verification.txt",
+      "category": "manuscript-companion",
+      "bytes": 989,
+      "sha256": "da8a2c962db4f52502335ff540ea4267ac43b662441ffbf79c50016ff679e12c",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/quantum-seal-vi-bound-1.0/verify.py",
+      "category": "manuscript-companion",
+      "bytes": 453,
+      "sha256": "cf57d5c8cda20207f0ebca79c9c162606c49ea36ff0d53ba6985fb90f449e922",
+      "nearby_notices": [
+        "papers/quantum-seal-vi-bound-1.0/LICENSE.md"
+      ]
+    },
+    {
       "path": "papers/research-forum-corpus-synthesis-2026.md",
       "category": "manuscript",
       "bytes": 10911,
@@ -6719,6 +6800,123 @@
       "category": "manuscript-companion",
       "bytes": 320,
       "sha256": "f6516da255e363a8facad93b7d541eaa6403683dbb6d2ce06f8e1c6c4f53779d"
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/LICENSE.md",
+      "category": "manuscript",
+      "bytes": 1356,
+      "sha256": "975f849d47de83d2bc830d66a33a1dd010e4b17a70e73b2ecfe804aba3d36ea2",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2094,
+      "sha256": "17bc7a462584576472e42c85ae7ad69c6638250170fc0383b8eb897ae012cae2",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 954,
+      "sha256": "0079686fa7ab325c54c4f4b1ab3520f34c3fcc2e6a368796bd4819c21cf878fc",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/V14.pdf",
+      "category": "manuscript-companion",
+      "bytes": 77730,
+      "sha256": "3aea2fca8e1763f2347c9b8fb6d32d555f2a0885e66b2265eff9890bf4fba885",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/V14.tex",
+      "category": "manuscript-companion",
+      "bytes": 15835,
+      "sha256": "811d399b3e5cdabb5b5fa41f468c5b703812edb42ff800eb61ac0358ecdfd613",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/all_subsets.py",
+      "category": "manuscript-companion",
+      "bytes": 3823,
+      "sha256": "0cfe38993e236baefd5d1fb14ff2415109aaa3ea548f067cca01501f24f603f0",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/permutations.json",
+      "category": "manuscript-companion",
+      "bytes": 14529,
+      "sha256": "023a5e2bd4462831177c39e924e91c3e1b959287ee969102988fa859efb3ae75",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/short_proof.py",
+      "category": "manuscript-companion",
+      "bytes": 3549,
+      "sha256": "0c37f0403a145b4169f423ef27c00ba09c1ea5bd27a0a0b34d9a270160f2dcd0",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/v14_symmetry.py",
+      "category": "manuscript-companion",
+      "bytes": 3458,
+      "sha256": "e8e9c4987734867804ed32045b346fa06e493cbf966facca99c3e868a6ffe7c9",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/verification.txt",
+      "category": "manuscript-companion",
+      "bytes": 1848,
+      "sha256": "dc624e0ea0630e5d3feb8b805768d40c524ada6cc6a62b0c2ee8ab57b740fb94",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/verify.py",
+      "category": "manuscript-companion",
+      "bytes": 1704,
+      "sha256": "90fef3fc59fe045fa1a64c47b67ecdcef882bc7878a3cac89a421b9162408236",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/verify_selection.py",
+      "category": "manuscript-companion",
+      "bytes": 4388,
+      "sha256": "b720d2b6c38e949625210bbceb26769809348109d2877f47fbf653b81f6dcbcd",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
+    },
+    {
+      "path": "papers/v14-burst-classification-1.0/verify_v14.py",
+      "category": "manuscript-companion",
+      "bytes": 4013,
+      "sha256": "3d6e8bb2a02749bab21fa2e24809efb79531cd215cef348634460823c5eac714",
+      "nearby_notices": [
+        "papers/v14-burst-classification-1.0/LICENSE.md"
+      ]
     },
     {
       "path": "papers/zba-boundary-completion-cycle-memory-0.1.md",
