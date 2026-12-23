@@ -1,0 +1,39 @@
+Tuna-9 Q7 follow-up | 23 December 2026
+Supplement to Six labels suffice for exact direction scores from V14 differences
+Shafaet Brady Hussain | https://doi.org/10.5281/zenodo.25567741
+
+An operator reported a Q7 drive calibration problem and suggested a repeat.
+We chose the two circuits already identified in that discussion. Each repeat
+used the same cQASM file as its earlier job and 100,000 new hardware shots.
+Both files measure all nine qubits. We used the original order check, with
+Q7 in the second character from the left of the nine-bit return string.
+
+Target P(1)    First job    Q7 ones    Repeat job   Q7 ones   Change (pp)
+100%            1914422       5,373       1915020     93,181      +87.808
+ 50%            1914459       5,952       1915021     48,882      +42.930
+
+Repeat jobs finished at 13:28:27 and 13:29:16 UTC, respectively. Q7 finished
+6.819 and 1.118 percentage points below target. Across the other eight
+qubits, the largest absolute change in either comparison was 0.856 points
+(Q8 in the second pair). Each shot measured the qubits together.
+
+The two repeats support improved Q7 behavior for these circuits in this
+interval. We have one repeat per selected circuit. The comparisons cannot
+separate changes in drive, relaxation, readout or other time-dependent
+effects, or demonstrate a lasting repair. No relaxation time was measured.
+
+The 200,000 follow-up shots are separate from the 3,604,096 shots analyzed
+in the preprint. The original jobs remain in that analysis. No target,
+estimator, or preprint result was changed after observing the repeats.
+
+Run python verify-repeat.py in the extracted folder with assertions on to
+check the circuit hashes and recompute all 18 comparisons from the raw
+shot strings. comparison.csv gives both counts and each ideal probability.
+The original dockets and counts are also preserved in the main replay.
+
+This noncommercial research used Quantum Inspire. The author created
+ZMath Code and has an interest in the Store app. OpenAI Codex assisted
+with execution, checking, analysis and writing. No provider endorsement
+is implied. The text and original study data are offered under CC BY-NC 4.0.
+See REUSE.md for software and third-party notices.
+

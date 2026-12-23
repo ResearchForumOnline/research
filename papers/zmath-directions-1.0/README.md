@@ -6,6 +6,8 @@
 
 23 December 2026. This is a preprint awaiting independent peer review.
 
+**Follow-up on 23 December.** Two additional Tuna-9 jobs repeated the same circuits after a reported Q7 drive calibration problem. Q7 returned 93.181% ones against a 100% target and 48.882% against 50%. The original analysis remains unchanged. [Read the follow-up](Q7-follow-up.txt) · [All qubit comparisons](comparison.csv) · [Repeat data and verifier](ZMath-Q7-follow-up.zip)
+
 ## What can a changed-bit pattern tell us?
 
 The receiver knows which positions changed between two V14 words. It wants the signed direction score. With uniformly weighted ordered inputs, the best rule based on the pattern alone recovers 728 scores out of 1,024. If the sender sees only the first word, six possible messages suffice for exact recovery. A clique of six conflicting inputs proves that fewer cannot work. All 15 possible opposite-pair assignments are checked.
