@@ -6,11 +6,11 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 ## Two mathematical preprints · 23 December 2026
 
-[V14 paper](papers/v14-burst-classification-1.0/V14.pdf) · [Proof files and review questions](papers/v14-burst-classification-1.0)
+[V14 paper](papers/v14-burst-classification-1.0/V14.pdf) · [Proof files and review questions](papers/v14-burst-classification-1.0) · [10.5281/zenodo.25561897](https://doi.org/10.5281/zenodo.25561897) · [Academia.edu](https://www.academia.edu/184741956/Optimal_nine_bit_burst_detection_in_two_42_word_constant_weight_codes)
 
-[Quantum Seal VI paper](papers/quantum-seal-vi-bound-1.0/Seal-VI-bound.pdf) · [Proof files and review questions](papers/quantum-seal-vi-bound-1.0)
+[Quantum Seal VI paper](papers/quantum-seal-vi-bound-1.0/Seal-VI-bound.pdf) · [Proof files and review questions](papers/quantum-seal-vi-bound-1.0) · [10.5281/zenodo.25561899](https://doi.org/10.5281/zenodo.25561899) · [Academia.edu](https://www.academia.edu/184741967/Four_answers_from_four_bits_with_one_noisy_entangled_pair)
 
-Both papers include computer-assisted proofs and runnable checks. Independent technical reviews are invited.
+Both papers include computer-assisted proofs and runnable checks. [Independent technical reviews are invited](https://github.com/ResearchForumOnline/research/issues/1).
 
 ## Two Persona Fine-Tunes of Qwen3.5-9B-Base · 22 December 2026
 
