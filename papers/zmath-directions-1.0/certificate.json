@@ -1,0 +1,366 @@
+{
+  "gram": [
+    [
+      10,
+      0,
+      0,
+      -2,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      0,
+      -2,
+      0
+    ],
+    [
+      0,
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      -2,
+      0,
+      0,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      -2,
+      0,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      12
+    ]
+  ],
+  "clique": [
+    0,
+    4,
+    6,
+    9,
+    11,
+    16
+  ],
+  "tags": [
+    0,
+    1,
+    3,
+    0,
+    1,
+    3,
+    2,
+    2,
+    5,
+    3,
+    1,
+    5,
+    3,
+    1,
+    4,
+    4,
+    4,
+    4,
+    1,
+    3,
+    5,
+    1,
+    3,
+    5,
+    2,
+    2,
+    3,
+    1,
+    0,
+    3,
+    1,
+    0
+  ],
+  "edges": 328,
+  "witnesses": [
+    {
+      "a": 0,
+      "b": 4,
+      "u": 12,
+      "v": 8,
+      "mask": "1be7",
+      "first": 0,
+      "second": -1
+    },
+    {
+      "a": 0,
+      "b": 6,
+      "u": 14,
+      "v": 8,
+      "mask": "124b",
+      "first": 0,
+      "second": 1
+    },
+    {
+      "a": 0,
+      "b": 9,
+      "u": 1,
+      "v": 8,
+      "mask": "1274",
+      "first": 1,
+      "second": 0
+    },
+    {
+      "a": 0,
+      "b": 11,
+      "u": 3,
+      "v": 8,
+      "mask": "1f40",
+      "first": 1,
+      "second": 0
+    },
+    {
+      "a": 0,
+      "b": 16,
+      "u": 7,
+      "v": 23,
+      "mask": "18cc",
+      "first": 0,
+      "second": -1
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "u": 14,
+      "v": 12,
+      "mask": "1ebb",
+      "first": -1,
+      "second": 0
+    },
+    {
+      "a": 4,
+      "b": 9,
+      "u": 1,
+      "v": 12,
+      "mask": "1e84",
+      "first": 1,
+      "second": 0
+    },
+    {
+      "a": 4,
+      "b": 11,
+      "u": 3,
+      "v": 12,
+      "mask": "13b0",
+      "first": 0,
+      "second": 1
+    },
+    {
+      "a": 4,
+      "b": 16,
+      "u": 7,
+      "v": 19,
+      "mask": "143c",
+      "first": 0,
+      "second": 1
+    },
+    {
+      "a": 6,
+      "b": 9,
+      "u": 1,
+      "v": 14,
+      "mask": "1728",
+      "first": 0,
+      "second": -1
+    },
+    {
+      "a": 6,
+      "b": 11,
+      "u": 3,
+      "v": 14,
+      "mask": "1a1c",
+      "first": 0,
+      "second": 1
+    },
+    {
+      "a": 6,
+      "b": 16,
+      "u": 7,
+      "v": 17,
+      "mask": "1d90",
+      "first": 1,
+      "second": 0
+    },
+    {
+      "a": 9,
+      "b": 11,
+      "u": 3,
+      "v": 1,
+      "mask": "1a23",
+      "first": -1,
+      "second": 0
+    },
+    {
+      "a": 9,
+      "b": 16,
+      "u": 7,
+      "v": 30,
+      "mask": "1daf",
+      "first": 1,
+      "second": 0
+    },
+    {
+      "a": 11,
+      "b": 16,
+      "u": 7,
+      "v": 28,
+      "mask": "109b",
+      "first": 0,
+      "second": -1
+    }
+  ],
+  "taps": [
+    "01b0",
+    "0225",
+    "0226",
+    "0e01",
+    "0e02",
+    "1c01",
+    "1c02"
+  ],
+  "masks_checked": 1471,
+  "parity": [
+    1,
+    1,
+    5,
+    5,
+    3,
+    3,
+    7,
+    7,
+    2,
+    2,
+    6,
+    6,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4,
+    0,
+    0,
+    6,
+    6,
+    2,
+    2,
+    7,
+    7,
+    3,
+    3,
+    5,
+    5,
+    1,
+    1
+  ],
+  "recovery": {
+    "unmatched": 12992,
+    "within_two": 3392
+  },
+  "bounds": [
+    {
+      "feature": "constant",
+      "classes": 1,
+      "ambiguous": 1,
+      "best_exact": 512,
+      "total_absolute_error": 576
+    },
+    {
+      "feature": "payload distance",
+      "classes": 6,
+      "ambiguous": 4,
+      "best_exact": 576,
+      "total_absolute_error": 448
+    },
+    {
+      "feature": "V14 distance",
+      "classes": 5,
+      "ambiguous": 2,
+      "best_exact": 576,
+      "total_absolute_error": 448
+    },
+    {
+      "feature": "both distances",
+      "classes": 12,
+      "ambiguous": 8,
+      "best_exact": 588,
+      "total_absolute_error": 448
+    },
+    {
+      "feature": "payload XOR",
+      "classes": 32,
+      "ambiguous": 26,
+      "best_exact": 664,
+      "total_absolute_error": 384
+    },
+    {
+      "feature": "V14 XOR",
+      "classes": 116,
+      "ambiguous": 74,
+      "best_exact": 728,
+      "total_absolute_error": 320
+    },
+    {
+      "feature": "XOR and first direction",
+      "classes": 640,
+      "ambiguous": 64,
+      "best_exact": 960,
+      "total_absolute_error": 72
+    },
+    {
+      "feature": "XOR and second direction",
+      "classes": 640,
+      "ambiguous": 96,
+      "best_exact": 928,
+      "total_absolute_error": 96
+    },
+    {
+      "feature": "XOR and tag",
+      "classes": 408,
+      "ambiguous": 0,
+      "best_exact": 1024,
+      "total_absolute_error": 0
+    },
+    {
+      "feature": "XOR and taps",
+      "classes": 896,
+      "ambiguous": 0,
+      "best_exact": 1024,
+      "total_absolute_error": 0
+    },
+    {
+      "feature": "XOR and parity",
+      "classes": 448,
+      "ambiguous": 0,
+      "best_exact": 1024,
+      "total_absolute_error": 0
+    },
+    {
+      "feature": "full payload pair",
+      "classes": 1024,
+      "ambiguous": 0,
+      "best_exact": 1024,
+      "total_absolute_error": 0
+    }
+  ]
+}

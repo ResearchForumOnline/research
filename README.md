@@ -4,6 +4,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+## Six labels suffice for exact direction scores from V14 differences · 23 December 2026
+
+[Read the preprint](papers/zmath-directions-1.0/ZMath-Directions.pdf) · [Proof, data and reproducible checks](papers/zmath-directions-1.0/) · [10.5281/zenodo.25567741](https://doi.org/10.5281/zenodo.25567741)
+
+The changed positions alone recover 728 of 1,024 ordered scores under uniform weighting. Six possible messages from the first word are necessary and sufficient for exact recovery. The study includes 3,604,096 physical Tuna-9 shots and a separate CPU simulation of one trillion transmissions. [CC BY-NC 4.0 for this paper and its original data](papers/zmath-directions-1.0/REUSE.md).
+
 ## Two mathematical preprints · 23 December 2026
 
 [V14 paper](papers/v14-burst-classification-1.0/V14.pdf) · [Proof files and review questions](papers/v14-burst-classification-1.0) · [10.5281/zenodo.25561897](https://doi.org/10.5281/zenodo.25561897) · [Academia.edu](https://www.academia.edu/184741956/Optimal_nine_bit_burst_detection_in_two_42_word_constant_weight_codes)
@@ -146,7 +152,7 @@ In an ideal three-site model, a fixed middle energy of either sign caps arrival 
 
 ## Using the archive
 
-[Reuse rights](LICENSE.md): the author's original manuscripts are CC BY 4.0 and original reproducibility code and maintenance tools are MIT. Third-party material, separately licensed applications and existing notices keep their own terms. The [research catalog](docs/OPEN_RESEARCH.md) distinguishes papers, reference implementations and full applications.
+[Reuse rights](LICENSE.md): the author's original manuscripts are CC BY 4.0 except for the separately licensed [direction study](papers/zmath-directions-1.0/REUSE.md) and original reproducibility code and maintenance tools are MIT. Third-party material, separately licensed applications and existing notices keep their own terms. The [research catalog](docs/OPEN_RESEARCH.md) distinguishes papers, reference implementations and full applications.
 
 This repo is designed for clean, citeable public work:
 

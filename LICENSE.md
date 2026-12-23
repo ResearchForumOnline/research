@@ -7,6 +7,10 @@ for his original, author-owned work in this repository, pursuant to his request
 to make his research openly available. These grants add permission; they do not
 withdraw any earlier permission or change third-party rights.
 
+## Specific exception for the V14 direction study
+
+The general manuscript license below excludes the new paper and original study data in [ZMath Directions](papers/zmath-directions-1.0/). The author offers that material under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the [study notices](papers/zmath-directions-1.0/REUSE.md) for the separate licenses on software and third-party data. All existing grants remain unchanged.
+
 ## Original manuscripts: CC BY 4.0
 
 The original manuscripts authored and owned by Shafaet Brady Hussain in

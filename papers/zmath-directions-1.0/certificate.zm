@@ -1,0 +1,74 @@
+# For each allowed pair, use the observed XOR plus one tag of the first
+# payload as a lookup key. A conflicting score would fail the assertion.
+fn tag(i:i64) -> i64:
+    let n = min(i,31-i)
+    if n==0 or n==3:
+        return 0
+    if n==1 or n==4 or n==10 or n==13:
+        return 1
+    if n==6 or n==7:
+        return 2
+    if n==2 or n==5 or n==9 or n==12:
+        return 3
+    if n==14 or n==15:
+        return 4
+    return 5
+
+fn vertex(i:i64) -> i64:
+    if i==0:
+        return 0
+    if i==1:
+        return 4
+    if i==2:
+        return 6
+    if i==3:
+        return 9
+    if i==4:
+        return 16
+    return 11
+
+fn main():
+    let keyed = zeros(98304)
+    let taps = zeros(262144)
+    let parity = zeros(131072)
+    let used = 0
+    let count = 0
+    for i in range(32):
+        let w = v14(i)
+        # Pack positions 0, 2, 5 and 9 of the first stored word.
+        let side = (w&1) | ((w>>1)&2) | ((w>>3)&4) | ((w>>6)&8)
+        let bits = (w&1) | (((w>>1)^(w>>4))&2) | ((w^(w>>7))&4)
+        for j in range(32):
+            let d = w ^ v14(j)
+            let score = zinner(z5(i),z5(j)) + 3
+            let key = d + 16384 * tag(i)
+            let key4 = d + 16384 * side
+            let key3 = d + 16384 * bits
+            if keyed[key] == 0:
+                used += 1
+            assert(keyed[key] == 0 or keyed[key] == score)
+            assert(taps[key4] == 0 or taps[key4] == score)
+            assert(parity[key3] == 0 or parity[key3] == score)
+            keyed[key] = score
+            taps[key4] = score
+            parity[key3] = score
+            count += 1
+    let edges = 0
+    for i in range(6):
+        for j in range(i+1,6):
+            let a = vertex(i)
+            let b = vertex(j)
+            let witness = 0
+            for k in range(32):
+                let d = v14(a) ^ v14(k)
+                let y = v14(b) ^ d
+                if valid14(y):
+                    if zinner(z5(a),z5(k)) != zinner(z5(b),from14(y)):
+                        witness = 1
+                        break
+            assert(witness==1)
+            edges += 1
+    assert(count==1024 and edges==15 and used==408)
+    print("Ordered comparisons verified",count)
+    print("Occupied six-tag keys",used)
+    print("Six-clique edges witnessed",edges)

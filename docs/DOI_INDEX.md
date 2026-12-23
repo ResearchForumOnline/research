@@ -1,6 +1,6 @@
 # Research papers, models and software
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all thirty-eight records](zenodo-works.bib)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · [Research archive](../README.md) · [BibTeX for all records](zenodo-works.bib)
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
@@ -8,6 +8,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Preprint | Replication files | Archived version |
 | --- | --- | --- |
+| [Six labels suffice for exact direction scores from V14 differences](../papers/zmath-directions-1.0/ZMath-Directions.pdf) | [Proof and replay](../papers/zmath-directions-1.0/) | 2026-12-23 · [10.5281/zenodo.25567741](https://doi.org/10.5281/zenodo.25567741) |
 | [Optimal nine-bit burst detection in two 42-word constant-weight codes](../papers/v14-burst-classification-1.0/V14.pdf) | [Source and checks](../papers/v14-burst-classification-1.0/) | 2026-12-23 · [10.5281/zenodo.25561897](https://doi.org/10.5281/zenodo.25561897) |
 | [Four answers from four bits with one noisy entangled pair](../papers/quantum-seal-vi-bound-1.0/Seal-VI-bound.pdf) | [Source and checks](../papers/quantum-seal-vi-bound-1.0/) | 2026-12-23 · [10.5281/zenodo.25561899](https://doi.org/10.5281/zenodo.25561899) |
 
