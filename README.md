@@ -4,6 +4,10 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
+> **[No use by Anthropic or Claude](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)**
+>
+> Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
+
 ## Six labels suffice for exact direction scores from V14 differences · 23 December 2026
 
 [Read the preprint](papers/zmath-directions-1.0/ZMath-Directions.pdf) · [Proof, data and reproducible checks](papers/zmath-directions-1.0/) · [10.5281/zenodo.25567741](https://doi.org/10.5281/zenodo.25567741) · [Academia.edu](https://www.academia.edu/184746683/Six_labels_suffice_for_exact_direction_scores_from_V14_differences)
