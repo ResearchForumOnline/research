@@ -2,7 +2,7 @@
 
 Preserved public research papers, mathematical specifications and reproducibility artifacts by [Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) and identified contributors. GitHub is the durable publication location; former hosted services are not required to read this repository.
 
-[Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
+[Start with runnable examples](docs/START_HERE.md) · [Find a paper, model or DOI](docs/DOI_INDEX.md) · [BitTorrent downloads](torrents/) · [Cite the archive](CITATION.cff) · [Support the work](https://github.com/sponsors/ResearchForumOnline)
 
 > **[No use by Anthropic or Claude](https://github.com/ResearchForumOnline/ResearchForumOnline/blob/main/NO-CLAUDE.md)**
 >
