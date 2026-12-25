@@ -1,0 +1,5 @@
+# A cached phase simulator for eight input lengths
+
+The eight lengths in commit.csv come from the latest 400,000 physical shots. All timed executions are classical. Labels repeat after 160 additional events. The simulator builds a table of 16 states using V14, H, Rz and H. Only the promised inputs have a guaranteed label. Terminal phase caching requires no intervening operations or physical noise simulation.
+
+Run python race.py /path/to/zmath and python warm.py /path/to/zmath with ZMath Code 0.1.8. These overwrite the timing CSVs. The first script uses fast.zmb built with zmath build fast.zm -o fast.zmb. Modes 1 through 6 cover E4, the previous local phase, direct mod 16, cached V14, batched V14 and direct batch. The second uses a persistent bridge and generates four specialized sources. Both verify 4,096 labels per run. Batch modes assume the lengths are known in advance. A batch cannot substitute for a live stream. The measured advantage over direct batched decoding is small and machine specific. No quantum speedup is established.

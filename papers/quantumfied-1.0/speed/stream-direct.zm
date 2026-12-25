@@ -1,0 +1,14 @@
+fn main(events: vec, expected: vec):
+    let sum = 0
+    let failures = 0
+    for i in range(len(events)):
+        let n = events[i]
+        let r = n&15
+        r = 0
+        for event in range(n):
+            r = (r+1)&15
+        let label = ((r>>2)&2)+(r&1)
+        failures += label!=expected[i]
+        sum += label
+    assert(failures==0)
+    print(sum,failures)

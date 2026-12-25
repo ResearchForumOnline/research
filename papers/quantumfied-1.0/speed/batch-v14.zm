@@ -1,0 +1,22 @@
+fn main(events: vec, expected: vec):
+    let lut = zeros(16)
+    for j in range(16):
+        let word = raw14(z5((3*(j>>1)+2*(j&1))&7))
+        assert(valid14(word))
+        qinit(1)
+        h(0)
+        rz(0,f64(unv14(word))*pi/4.0)
+        h(0)
+        lut[j] = -1
+        if prob(1)>0.99999999 or prob(0)>0.99999999:
+            lut[j] = 2*(prob(1)>0.5)+(j&1)
+    let sum = 0
+    let failures = 0
+    for i in range(len(events)):
+        let n = events[i]
+        let r = n&15
+        let label = lut[r]
+        failures += label!=expected[i]
+        sum += label
+    assert(failures==0)
+    print(sum,failures)
