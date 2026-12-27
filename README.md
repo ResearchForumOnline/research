@@ -8,6 +8,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Fusion Reactor Quantum Tests for West Burton STEP · 27 December 2026
+
+[Read the preprint](papers/fusion-reactor-quantum-1.0/Fusion-Reactor-Quantum-STEP.pdf) · [Quantumfied replay, code and data](papers/fusion-reactor-quantum-1.0/) · [10.5281/zenodo.25673025](https://doi.org/10.5281/zenodo.25673025)
+
+Two direction estimates from 2,359,296 Tuna-9 shots matched all 1,024 rounded ZMath scores. Persistence gave a lower mean forecast error. The paper also tests a guarded ZChip decoder, missing signals and synthetic maintenance paths. No reactor or schedule improvement is claimed.
+
 ## Six labels suffice for exact direction scores from V14 differences · 23 December 2026
 
 [Read the preprint](papers/zmath-directions-1.0/ZMath-Directions.pdf) · [Proof, data and reproducible checks](papers/zmath-directions-1.0/) · [10.5281/zenodo.25567741](https://doi.org/10.5281/zenodo.25567741) · [Academia.edu](https://www.academia.edu/184746683/Six_labels_suffice_for_exact_direction_scores_from_V14_differences)

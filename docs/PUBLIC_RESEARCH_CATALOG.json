@@ -7,25 +7,49 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 139,
-    "manuscript-companion": 344,
+    "manuscript": 145,
+    "manuscript-companion": 378,
     "public-data-or-metadata": 13,
-    "reproducibility-artifact": 383,
+    "reproducibility-artifact": 387,
     "source-ledger": 5
   },
-  "file_count": 908,
+  "file_count": 952,
   "files": [
     {
       "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md",
       "category": "reproducibility-artifact",
-      "bytes": 14327,
-      "sha256": "eaa66a40f4a842001b8a6809a9e6c9642c7467d33990f2ed41dedea49b076f4c"
+      "bytes": 14829,
+      "sha256": "9bc23a289385afe35d3d800371cdc2b5ca1c4203c99c8f435ce62f24ca320ad9"
+    },
+    {
+      "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/Agent-Zero-corrected.md",
+      "category": "reproducibility-artifact",
+      "bytes": 9192,
+      "sha256": "4e5553c28e4cd25e23aa9c914186088f671e9b075ee7669e3141085ffafd7e2b"
+    },
+    {
+      "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/Agent-Zero-corrected.pdf",
+      "category": "reproducibility-artifact",
+      "bytes": 40997,
+      "sha256": "1e834ab379eae772463c6cb337f6498f3d70de34cc299c12720b87c1380d20ff"
+    },
+    {
+      "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/Agent-Zero-correction.md",
+      "category": "reproducibility-artifact",
+      "bytes": 2074,
+      "sha256": "3ecc06f92ba9070884593bad087bc5a9a8d0ef9963baa50af0e7ee8e8171328f"
+    },
+    {
+      "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/Agent-Zero-counts.csv",
+      "category": "reproducibility-artifact",
+      "bytes": 1259,
+      "sha256": "40e5ccc42308832d615e0e5a0a59c40db19d8bfee03d4f202995d2029ea150e2"
     },
     {
       "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/README.md",
       "category": "reproducibility-artifact",
-      "bytes": 2207,
-      "sha256": "b69fa85582f50c3622824fd760e37dd65cc1d41b88cf9483a681ce452002a54b"
+      "bytes": 2545,
+      "sha256": "39c35294e0620d31a73537faa0b72f4d25ee3ebed3e998b1bfbc581e39f72c90"
     },
     {
       "path": "artifacts/bio-inspired-recursive-computation-1.0/CITATION.cff",
@@ -4258,6 +4282,48 @@
       "archive_rights_evidence": "papers/research-forum-corpus-synthesis-2026.md"
     },
     {
+      "path": "papers/fusion-reactor-quantum-1.0/Fusion-Reactor-Quantum-STEP.pdf",
+      "category": "manuscript-companion",
+      "bytes": 208754,
+      "sha256": "f599466542c1a978cbbf9c1b523beff86eba160912aa05f2aead922756b69f28"
+    },
+    {
+      "path": "papers/fusion-reactor-quantum-1.0/Quantumfied-STEP-Replay.html",
+      "category": "manuscript-companion",
+      "bytes": 191352,
+      "sha256": "20b2bc0f105eb69cbb3d8a562206938b49ab8ada33feca30097334ad49f6e224"
+    },
+    {
+      "path": "papers/fusion-reactor-quantum-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 5391,
+      "sha256": "fe561e93da41c645b95bfe93d861250d3f2dc9d86a9a82d6c758bb57c33bbde4"
+    },
+    {
+      "path": "papers/fusion-reactor-quantum-1.0/REUSE.md",
+      "category": "manuscript",
+      "bytes": 2336,
+      "sha256": "bcd0d29565da808fc200bdea8f51c4d768df438c2d8fdb56e0d9a2cb21bad6ca"
+    },
+    {
+      "path": "papers/fusion-reactor-quantum-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 503,
+      "sha256": "12c6c39b89d848ea6adf41005a746e3581ab2b4b62bfdd09161e2b4dfe7ec33a"
+    },
+    {
+      "path": "papers/fusion-reactor-quantum-1.0/STEP-evidence.zip",
+      "category": "manuscript-companion",
+      "bytes": 46918334,
+      "sha256": "3d970bacbb30264f758e49b91ad50a66968773c3a5b7a11203b6dce4b595306d"
+    },
+    {
+      "path": "papers/fusion-reactor-quantum-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 331,
+      "sha256": "7be5cc4a1148d354347f92fee88f08e66677fa4de6f5ec343f1959b5651f3ebd"
+    },
+    {
       "path": "papers/gguf-storage-audit-1.0/README.md",
       "category": "manuscript",
       "bytes": 9577,
@@ -6001,6 +6067,108 @@
       ]
     },
     {
+      "path": "papers/quantumfied-1.0/Quantumfied-QF1.pdf",
+      "category": "manuscript-companion",
+      "bytes": 135460,
+      "sha256": "3411a1ffac5bbf12104cebf6665cf87b4d336fe3f850979a99369caae19c277e"
+    },
+    {
+      "path": "papers/quantumfied-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 974,
+      "sha256": "fe4df51cf5a617c61df3762ff85d661ea25de1b31027469ad54d1b3b9a5155eb"
+    },
+    {
+      "path": "papers/quantumfied-1.0/West-Burton-STEP.pdf",
+      "category": "manuscript-companion",
+      "bytes": 110627,
+      "sha256": "2bf312ffe48f23a699c4b7b1a0936e709ca8a7e3b63cd780db743e3b1b5b6695"
+    },
+    {
+      "path": "papers/quantumfied-1.0/ZMath-Quantumfied.pdf",
+      "category": "manuscript-companion",
+      "bytes": 127643,
+      "sha256": "890d1d353c0d9884478626177074b143a9d9e38f999ab8afa687850fafa323c2"
+    },
+    {
+      "path": "papers/quantumfied-1.0/evidence.zip",
+      "category": "manuscript-companion",
+      "bytes": 5246509,
+      "sha256": "a5f54d12fd4f4ef38774edb6b0a2e48f8ea96f2f180f05f275c1561e91c6cd37"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/README.md",
+      "category": "manuscript",
+      "bytes": 1049,
+      "sha256": "fd831a1aa85605431f4845cfac59ac4e39b475df589b0322565177b1a4c17e90"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/batch-direct.zm",
+      "category": "manuscript-companion",
+      "bytes": 299,
+      "sha256": "50ae9fca2d21fb96daf775b0495365afd6d77b7db39afb17c6d4df60c2d8c57f"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/batch-v14.zm",
+      "category": "manuscript-companion",
+      "bytes": 615,
+      "sha256": "8574241f43e5e4f354475346b316aec3fa5ea445663fe62f7e76f85047513c48"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/commit.csv",
+      "category": "manuscript-companion",
+      "bytes": 1953,
+      "sha256": "a3e30521cb3723cc9ddb268e7b78ea6d0e32855001ec57f0740be9fb9517987a"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/fast.zm",
+      "category": "manuscript-companion",
+      "bytes": 2167,
+      "sha256": "ecf66d6bb264ce1bfd21e33db1ffb54984c7d527ea8370b5c739b85289cfa7b1"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/fast.zmb",
+      "category": "manuscript-companion",
+      "bytes": 7177,
+      "sha256": "4ec34255cf84559aff493f3458fc550bb62d27e0f233e688727eea61825c3ad3"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/race.py",
+      "category": "manuscript-companion",
+      "bytes": 935,
+      "sha256": "1469bc2105aea452859fa6a9195bca476a010f555ac512f8f7f3f87dc09aaa05"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/stream-direct.zm",
+      "category": "manuscript-companion",
+      "bytes": 369,
+      "sha256": "6dd1d619637dba189902672b2bc1cdf1eb28f928773c5d0381acb81322b70ec8"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/stream-v14.zm",
+      "category": "manuscript-companion",
+      "bytes": 685,
+      "sha256": "be73c2805a4c2d16585ccd5fd4f3ef3d671eaa2eea96aca5759fddddc11a3533"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/times.csv",
+      "category": "manuscript-companion",
+      "bytes": 3227,
+      "sha256": "929af0d82ec369bc8e302a9aed17fde19f2aef2d38f29ea98030db5965800f72"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/warm.csv",
+      "category": "manuscript-companion",
+      "bytes": 3653,
+      "sha256": "4754cd0343ceefe841a7ca3b23071ac544116e2f4441db0027fb1dd03e7a46fe"
+    },
+    {
+      "path": "papers/quantumfied-1.0/speed/warm.py",
+      "category": "manuscript-companion",
+      "bytes": 2191,
+      "sha256": "7b82f9ce7bbb867c280444eedbcef1eb1b0b7783b0061684f10f640727e408fd"
+    },
+    {
       "path": "papers/research-forum-corpus-synthesis-2026.md",
       "category": "manuscript",
       "bytes": 10911,
@@ -7289,6 +7457,102 @@
       "category": "manuscript-companion",
       "bytes": 385,
       "sha256": "0b9e5ce9339826982c874205af9907b43b65eda74bc25eedfa8c1accdfb8112d"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/Q7-follow-up.txt",
+      "category": "manuscript-companion",
+      "bytes": 2217,
+      "sha256": "b94a866ba04d298402c81cdd8c5f7a00a76b75bf43faac2a3e4f773a23a10247"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2951,
+      "sha256": "0cf45c5560fa87851bbb8a7f922bbbc1141aaac20987900a03b69426ae25d3d2"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/REUSE.md",
+      "category": "manuscript",
+      "bytes": 1125,
+      "sha256": "253e6cb49a20937b9626a45f1bbe808d859579db63c23352b728da0204a3faba"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 1219,
+      "sha256": "97bd815959acf35417146e64fbe9f0a0dd1e0607c2a87881045ecf27feba571d"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/ZMath-Directions-replay.zip",
+      "category": "manuscript-companion",
+      "bytes": 8342263,
+      "sha256": "8378b2de169a85c03cbff339ca2d1d0e1da2080462b00d584445c88b812b6e1b"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/ZMath-Directions.pdf",
+      "category": "manuscript-companion",
+      "bytes": 346761,
+      "sha256": "db627866bb51bbed574175ce2343234abd345f54380add4fd3995d2fc920d065"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/ZMath-Q7-follow-up.zip",
+      "category": "manuscript-companion",
+      "bytes": 583278,
+      "sha256": "ee9820cf2efb45e3776c1b250346d5eb6e2dcab065142da0a42458781290607c"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/assignments.csv",
+      "category": "manuscript-companion",
+      "bytes": 2347,
+      "sha256": "a92a6d04b2b8bbbcb786fbe8c456d2cf5032a6ffddce727a18ba3ab90ece8c41"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/certificate.json",
+      "category": "manuscript-companion",
+      "bytes": 4955,
+      "sha256": "e4b266479599f70b892d385eba894851dbc5e1c56134b0f284991b7036568577"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/certificate.zm",
+      "category": "manuscript-companion",
+      "bytes": 2258,
+      "sha256": "bdc0ba994062c5744896963d71607bad3edac06ca9618da01944c20acb3a062b"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/check.py",
+      "category": "manuscript-companion",
+      "bytes": 3897,
+      "sha256": "842c185c6476bfb7f18628e1526bb7826f39a25f110f6848fa58c4a9c8351f35"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 352,
+      "sha256": "43ad06232f75d906ffe2275ed80808c95ebfd41cf9a18413f5e95a4382c2bc6c"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/comparison.csv",
+      "category": "manuscript-companion",
+      "bytes": 815,
+      "sha256": "7a484ace74deb0570bd49bc065b264da71fc3af10d49eaddde503ffbaee3ef4d"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/kernel.csv",
+      "category": "manuscript-companion",
+      "bytes": 50094,
+      "sha256": "726e399938ace874700d816dee9b99241bb2323cad13015b8562bdb9c6ad7e59"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/vocabulary.csv",
+      "category": "manuscript-companion",
+      "bytes": 4608,
+      "sha256": "e5bda52fe368cf3579694f290421a22ef775982057bf29dffbf7f0ae5c74f6d7"
+    },
+    {
+      "path": "papers/zmath-directions-1.0/witnesses.csv",
+      "category": "manuscript-companion",
+      "bytes": 310,
+      "sha256": "69490c08e27ea9cd21eecb0ca5754656a66e27eded2aef96613481af765857e5"
     },
     {
       "path": "papers/zmath-shield-evidence-containers.md",

@@ -4,6 +4,12 @@
 
 Each DOI below identifies the version listed here. For a result from a collection, include the individual study title alongside the collection DOI. The BibTeX file preserves the author names used on the original deposits.
 
+## Fusion diagnostics and engineering
+
+| Preprint | Replication files | Archived version |
+| --- | --- | --- |
+| [Fusion Reactor Quantum Tests for West Burton STEP](../papers/fusion-reactor-quantum-1.0/Fusion-Reactor-Quantum-STEP.pdf) | [Quantumfied, ZMath and ZChip tests](../papers/fusion-reactor-quantum-1.0/) | 2026-12-27 · [10.5281/zenodo.25673025](https://doi.org/10.5281/zenodo.25673025) |
+
 ## Coding theory and entanglement-assisted communication
 
 | Preprint | Replication files | Archived version |
