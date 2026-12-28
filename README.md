@@ -8,6 +8,14 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## SpectraMind-Q ZChip Fit 3 · local model study
+
+[Read the working paper](https://doi.org/10.5281/zenodo.25676708) · [Study files and reproduction notes](https://github.com/ResearchForumOnline/ZChip/tree/main/paper/spectramind-q-fit-3) · [Eight GGUF downloads](https://huggingface.co/shafire/SpectraMind-Q-ZChip-GGUF#choose-a-file)
+
+A matched replay of 200 short questions scored 142 correct for the parent, 152 after the rank-8 attention update and 152 with the ZChip scales added. The scales came from simulated three-qubit circuits. They changed two answers without changing their grades. The test used controlled in-memory replacements with a 24-token answer limit. Scores for individual exported files can differ.
+
+[Explore the V14 decoder](https://talktoai.org/zchip/) · [Choose a local model](https://talktoai.org/fit-3/) · [Explore the separate US$1 working-paper collection](https://talktoai.org/knowledge/)
+
 ## Fusion Reactor Quantum Tests for West Burton STEP · 27 December 2026
 
 [Read the preprint](papers/fusion-reactor-quantum-1.0/Fusion-Reactor-Quantum-STEP.pdf) · [Quantumfied replay, code and data](papers/fusion-reactor-quantum-1.0/) · [10.5281/zenodo.25673025](https://doi.org/10.5281/zenodo.25673025)
