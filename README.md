@@ -14,7 +14,11 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 A matched replay of 200 short questions scored 142 correct for the parent, 152 after the rank-8 attention update and 152 with the ZChip scales added. The scales came from simulated three-qubit circuits. They changed two answers without changing their grades. The test used controlled in-memory replacements with a 24-token answer limit. Scores for individual exported files can differ.
 
-[Explore the V14 decoder](https://talktoai.org/zchip/) · [Choose a local model](https://talktoai.org/fit-3/) · [Explore the separate US$1 working-paper collection](https://talktoai.org/knowledge/)
+**Try the comparison.** [Switch between exact and equivalent answers](https://talktoai.org/research/spectramind-q-zchip-fit-3/) and test your own model with a packing-cost question. Changing the unit from a carton to one item shows whether the model follows the question. On a separate check, each model solved both halves of only one of 48 pairs.
+
+[Academia.edu](https://www.academia.edu/184978476/SpectraMind_Q_ZChip_Fit_3) · [Explore the V14 decoder](https://talktoai.org/zchip/) · [Choose a local model](https://talktoai.org/fit-3/)
+
+**Learn to fine-tune on a CPU.** [Try a free example](https://talktoai.org/knowledge/#sample) or get the separate [2027 Collection for US$1](https://talktoai.org/knowledge/). Volume 01 includes an eight-page LoRA guide, six training runs, five studies and four offline labs.
 
 ## Fusion Reactor Quantum Tests for West Burton STEP · 27 December 2026
 
