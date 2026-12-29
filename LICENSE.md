@@ -7,6 +7,10 @@ for his original, author-owned work in this repository, pursuant to his request
 to make his research openly available. These grants add permission; they do not
 withdraw any earlier permission or change third-party rights.
 
+## Specific exception for the four-arm Tuna-9 readout study
+
+The general manuscript licence below excludes [Four-arm readout on a five-degree rotation grid](papers/tuna9-four-arm-1.0/). Shafaet Brady Hussain offers this paper and its original study data under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the [rights and attribution notice](papers/tuna9-four-arm-1.0/REUSE.md) for scope. Existing grants for other works remain unchanged.
+
 ## Specific exception for the V14 direction study
 
 The general manuscript license below excludes the new paper and original study data in [ZMath Directions](papers/zmath-directions-1.0/). The author offers that material under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See the [study notices](papers/zmath-directions-1.0/REUSE.md) for the separate licenses on software and third-party data. All existing grants remain unchanged.

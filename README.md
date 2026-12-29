@@ -8,6 +8,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Four-arm readout on a five-degree rotation grid · 29 December 2026
+
+[Read the Tuna-9 preprint](papers/tuna9-four-arm-1.0/output/pdf/Four-arm-readout-on-Tuna-9.pdf) · [Study files and offline checks](papers/tuna9-four-arm-1.0/) · [CC BY-NC 4.0](papers/tuna9-four-arm-1.0/REUSE.md)
+
+Across 4,000,000 physical shots, sine-weighted interpolation reduced raw root mean squared error by 6.19% compared with rounding. The reduction fell to 0.14% when the block containing a readout change was omitted. Page 2 shows how to check which conclusions survive reassignment of repeated measurements. The experiment measures readout accuracy on prepared directions.
+
 ## SpectraMind-Q ZChip Fit 3 · local model study
 
 [Read the working paper](https://doi.org/10.5281/zenodo.25676708) · [Study files and reproduction notes](https://github.com/ResearchForumOnline/ZChip/tree/main/paper/spectramind-q-fit-3) · [Eight GGUF downloads](https://huggingface.co/shafire/SpectraMind-Q-ZChip-GGUF#choose-a-file)

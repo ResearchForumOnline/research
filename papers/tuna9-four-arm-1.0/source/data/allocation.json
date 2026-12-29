@@ -1,0 +1,128 @@
+{
+  "primary": {
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "method": "raw",
+    "original_nearest": 0.33309738061107175,
+    "original_weighted": 0.31248545908749054,
+    "gap": 0.02061192152358121,
+    "count": 59049,
+    "minimum": 0.020353433576656088,
+    "maximum": 0.020690957776988983,
+    "weighted_lower": 59049,
+    "tied": 0
+  },
+  "omit_transition": {
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "method": "raw",
+    "original_nearest": 0.3161839158848337,
+    "original_weighted": 0.315752653184346,
+    "gap": 0.0004312627004877112,
+    "count": 19683,
+    "minimum": 0.0001724685926224323,
+    "maximum": 0.0005206671764594883,
+    "weighted_lower": 19683,
+    "tied": 0
+  },
+  "later": {
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "method": "unit_median",
+    "original_nearest": 0.021488581304532472,
+    "original_weighted": 0.008291355509217084,
+    "gap": 0.013197225795315388,
+    "count": 19683,
+    "minimum": 0.011941613619452247,
+    "maximum": 0.01462087508076649,
+    "weighted_lower": 19683,
+    "tied": 0
+  },
+  "later_no_transition": {
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9
+    ],
+    "method": "unit_median",
+    "original_nearest": 0.02015682290889278,
+    "original_weighted": 0.008353239876049441,
+    "gap": 0.011803583032843337,
+    "count": 6561,
+    "minimum": 0.010336814779461566,
+    "maximum": 0.013137359262710034,
+    "weighted_lower": 6561,
+    "tied": 0
+  },
+  "never_constant": {
+    "ids": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+    ],
+    "method": "raw",
+    "original_nearest": 0.03863707808527541,
+    "original_weighted": 0.03300382656321012,
+    "gap": 0.005633251522065293,
+    "count": 729,
+    "minimum": 0.0025675287892825555,
+    "maximum": 0.0063751685084468546,
+    "weighted_lower": 729,
+    "tied": 0
+  },
+  "never_constant_reconstructed": {
+    "ids": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+    ],
+    "method": "unit_median",
+    "original_nearest": 0.020686179416568126,
+    "original_weighted": 0.007835904383911168,
+    "gap": 0.012850275032656958,
+    "count": 729,
+    "minimum": 0.011498586339254505,
+    "maximum": 0.014049886073126114,
+    "weighted_lower": 729,
+    "tied": 0
+  }
+}

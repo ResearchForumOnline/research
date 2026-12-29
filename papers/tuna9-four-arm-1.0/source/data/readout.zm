@@ -1,0 +1,79 @@
+# Isolated noncommercial research. Each V14 payload represents an odd multiple
+# of pi/32. No physical data is required to run the self-test.
+fn phase_word(radius: i64, arm: i64, axis: i64) -> i64:
+    assert(radius >= 0 and radius < 10)
+    assert(arm >= 0 and arm < 4 and axis >= 0 and axis < 2)
+    return v14((19 - 2 * radius + 8 * (arm - axis) + 32) % 32)
+
+fn interpolate(word: i64, low: f64, high: f64) -> f64:
+    assert(valid14(word))
+    let step = pi / 36.0
+    let angle = f64(2 * unv14(word) - 31) * pi / 32.0
+    let left = floor(angle / step) * step
+    return (sin(left + step - angle) * low + sin(angle - left) * high) / sin(step)
+
+fn smaller(a: f64, b: f64) -> f64:
+    if a < b:
+        return a
+    return b
+
+fn larger(a: f64, b: f64) -> f64:
+    if a > b:
+        return a
+    return b
+
+# The two inner order statistics have the same sum as the greater
+# pair minimum plus the smaller pair maximum.
+fn middle(a: f64, b: f64, c: f64, d: f64) -> f64:
+    let one = larger(smaller(a, b), smaller(c, d))
+    let two = smaller(larger(a, b), larger(c, d))
+    return (one + two) * 0.5
+
+# Undo the four quarter turns. The direction estimator never receives
+# an angle, a wire number, a calibration constant or the expected answer.
+fn coordinate(axis: i64, z0: f64, x0: f64, z1: f64, x1: f64, z2: f64, x2: f64, z3: f64, x3: f64) -> f64:
+    assert(axis == 0 or axis == 1)
+    let re = middle(z0, x1, -z2, -x3)
+    let im = middle(x0, -z1, -x2, z3)
+    let norm = sqrt(re * re + im * im)
+    if norm <= 0.000000000001:
+        return 0.0
+    if axis == 0:
+        return re / norm
+    return im / norm
+
+fn probe(value: f64, slot: i64, fault: i64, stuck: f64) -> f64:
+    if slot == fault:
+        return stuck
+    return value
+
+fn verify(rank: i64, fault: i64, stuck: f64):
+    let angle = f64(2 * rank - 31) * pi / 32.0
+    let re = cos(angle)
+    let im = sin(angle)
+    let z0 = probe(re, 0, fault, stuck)
+    let x0 = probe(im, 1, fault, stuck)
+    let z1 = probe(-im, 2, fault, stuck)
+    let x1 = probe(re, 3, fault, stuck)
+    let z2 = probe(-re, 4, fault, stuck)
+    let x2 = probe(-im, 5, fault, stuck)
+    let z3 = probe(im, 6, fault, stuck)
+    let x3 = probe(-re, 7, fault, stuck)
+    assert(fabs(coordinate(0,z0,x0,z1,x1,z2,x2,z3,x3)-re)<0.000000000001)
+    assert(fabs(coordinate(1,z0,x0,z1,x1,z2,x2,z3,x3)-im)<0.000000000001)
+
+fn main() -> i64:
+    for i in range(32):
+        for j in range(8):
+            verify(i, j, 1.0)
+            verify(i, j, -1.0)
+    for i in range(10):
+        for j in range(4):
+            for axis in range(2):
+                let word = phase_word(i, j, axis)
+                let angle = f64(7 - 4*i + 16*j - 16*axis) * pi / 32.0
+                let step = pi / 36.0
+                let left = floor(angle / step) * step
+                let est = interpolate(word, cos(left), cos(left + step))
+                assert(fabs(est-cos(angle))<0.000000000001)
+    return 512

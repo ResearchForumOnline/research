@@ -1,0 +1,679 @@
+{
+  "caveat": "Exploratory only. Grouping by observed constant bits is outcome-dependent and not a new primary estimate. The groups differ in phase, wire assignment and time. No causal calibration effect can be inferred.",
+  "plan_sha": "710145872e342fce3c65aa822a20c1527a831f4260f01edf0f3d9f3c9cb1d00c",
+  "physical_sha": "144bcfbce853c429028395d098cfa0043a7215b169b912071fc15bcca48956b7",
+  "verified_jobs": 40,
+  "primary": true,
+  "groups": {
+    "all": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 80,
+      "nearest": {
+        "raw": 0.33309738061107175,
+        "mean": 0.17760150962712062,
+        "median": 0.03418877666432189,
+        "unit_median": 0.020631654710017183
+      },
+      "bracket": {
+        "raw": 0.31248545908749065,
+        "mean": 0.1648561359591378,
+        "median": 0.027690929755187995,
+        "unit_median": 0.00786699254126173
+      },
+      "nearest_repeat_rmse": 0.0064138537557384455,
+      "bracket_better_raw_blocks": 6,
+      "bracket_better_unit_median_blocks": 9
+    },
+    "q0_constant_all": {
+      "radius_ids": [
+        0,
+        4,
+        9
+      ],
+      "marginals": 24,
+      "nearest": {
+        "raw": 0.5449138999758286,
+        "mean": 0.2860099737669283,
+        "median": 0.028797302578565935,
+        "unit_median": 0.01616262754543393
+      },
+      "bracket": {
+        "raw": 0.5449043116394223,
+        "mean": 0.285919539374507,
+        "median": 0.025544281127469773,
+        "unit_median": 0.007957827952242135
+      },
+      "nearest_repeat_rmse": 0.0029175189231034205,
+      "bracket_better_raw_blocks": 1,
+      "bracket_better_unit_median_blocks": 3
+    },
+    "q0_constant_some": {
+      "radius_ids": [
+        5
+      ],
+      "marginals": 8,
+      "nearest": {
+        "raw": 0.4580264530801294,
+        "mean": 0.25119158804071046,
+        "median": 0.04753894287924143,
+        "unit_median": 0.03009073046786673
+      },
+      "bracket": {
+        "raw": 0.2813787118362246,
+        "mean": 0.148355653623747,
+        "median": 0.03885437130791582,
+        "unit_median": 0.007778576618343072
+      },
+      "nearest_repeat_rmse": 0.0029107559155655987,
+      "bracket_better_raw_blocks": 1,
+      "bracket_better_unit_median_blocks": 1
+    },
+    "q0_never_constant": {
+      "radius_ids": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "marginals": 48,
+      "nearest": {
+        "raw": 0.03863707808527541,
+        "mean": 0.033962314981537546,
+        "median": 0.03401205546211664,
+        "unit_median": 0.020686179416568126
+      },
+      "bracket": {
+        "raw": 0.03300382656320953,
+        "mean": 0.027435095174056928,
+        "median": 0.02645966377455989,
+        "unit_median": 0.007835904383911116
+      },
+      "nearest_repeat_rmse": 0.007930604747852902,
+      "bracket_better_raw_blocks": 4,
+      "bracket_better_unit_median_blocks": 5
+    },
+    "excluding_mixed": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.31618391588483363,
+        "mean": 0.1674401214085893,
+        "median": 0.03236729042988552,
+        "unit_median": 0.019296515807102874
+      },
+      "bracket": {
+        "raw": 0.315752653184346,
+        "mean": 0.16658866697202562,
+        "median": 0.026158095703145277,
+        "unit_median": 0.007876755269887068
+      },
+      "nearest_repeat_rmse": 0.006690812108157487,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    }
+  },
+  "quarter_turn_note": "There are four orientations modulo relabeling the four arms. Pairs overlap in time and IDs. The same ideal angle can be served by different wires. Use as a reproducibility diagnostic only.",
+  "repeated_directions": [
+    {
+      "first": 0,
+      "second": 4,
+      "same_wire": 0,
+      "nearest": 0.6381979117013781,
+      "bracket": 0.6410008416378999
+    },
+    {
+      "first": 1,
+      "second": 5,
+      "same_wire": 0,
+      "nearest": 0.44244182809720867,
+      "bracket": 0.27633880951236306
+    },
+    {
+      "first": 2,
+      "second": 6,
+      "same_wire": 0,
+      "nearest": 0.031148164472405145,
+      "bracket": 0.028431891309548957
+    },
+    {
+      "first": 3,
+      "second": 7,
+      "same_wire": 0,
+      "nearest": 0.007047409098385069,
+      "bracket": 0.009110016240449801
+    },
+    {
+      "first": 4,
+      "second": 8,
+      "same_wire": 0,
+      "nearest": 0.14736914907808893,
+      "bracket": 0.1510918736816067
+    },
+    {
+      "first": 5,
+      "second": 9,
+      "same_wire": 0,
+      "nearest": 0.813809863228199,
+      "bracket": 0.7316749952244568
+    }
+  ],
+  "orientation_groups": {
+    "0": {
+      "radius_ids": [
+        0,
+        4,
+        8
+      ],
+      "marginals": 24,
+      "nearest": {
+        "raw": 0.37063443781597133,
+        "mean": 0.19730008484949893,
+        "median": 0.026394723518110338,
+        "unit_median": 0.014090904066132044
+      },
+      "bracket": {
+        "raw": 0.37061619752344915,
+        "mean": 0.1944279600925253,
+        "median": 0.024200042508688745,
+        "unit_median": 0.007798576450724459
+      },
+      "nearest_repeat_rmse": 0.00567423856859522,
+      "bracket_better_raw_blocks": 1,
+      "bracket_better_unit_median_blocks": 3
+    },
+    "1": {
+      "radius_ids": [
+        1,
+        5,
+        9
+      ],
+      "marginals": 24,
+      "nearest": {
+        "raw": 0.4800854576996052,
+        "mean": 0.2541867397494037,
+        "median": 0.03783877978751779,
+        "unit_median": 0.023849184560447066
+      },
+      "bracket": {
+        "raw": 0.4321309612275461,
+        "mean": 0.2275160357940515,
+        "median": 0.030914766071418662,
+        "unit_median": 0.0048364723439769325
+      },
+      "nearest_repeat_rmse": 0.0038954567554181797,
+      "bracket_better_raw_blocks": 2,
+      "bracket_better_unit_median_blocks": 3
+    },
+    "2": {
+      "radius_ids": [
+        2,
+        6
+      ],
+      "marginals": 16,
+      "nearest": {
+        "raw": 0.04081703012319106,
+        "mean": 0.03600676396460095,
+        "median": 0.04038794150027628,
+        "unit_median": 0.016386565594288766
+      },
+      "bracket": {
+        "raw": 0.03706926085672802,
+        "mean": 0.03238573305732757,
+        "median": 0.03361820502435367,
+        "unit_median": 0.013214241329664008
+      },
+      "nearest_repeat_rmse": 0.010513574558636114,
+      "bracket_better_raw_blocks": 1,
+      "bracket_better_unit_median_blocks": 1
+    },
+    "3": {
+      "radius_ids": [
+        3,
+        7
+      ],
+      "marginals": 16,
+      "nearest": {
+        "raw": 0.03640597639135325,
+        "mean": 0.0332815390101295,
+        "median": 0.0319451780755099,
+        "unit_median": 0.026623308885113026
+      },
+      "bracket": {
+        "raw": 0.026858524305328108,
+        "mean": 0.022141020695918313,
+        "median": 0.01979158953861412,
+        "unit_median": 0.0029185262059755984
+      },
+      "nearest_repeat_rmse": 0.004908665806509979,
+      "bracket_better_raw_blocks": 2,
+      "bracket_better_unit_median_blocks": 2
+    }
+  },
+  "leave_one_radius_out": {
+    "0": {
+      "radius_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.2820106273188264,
+        "mean": 0.15039252394057478,
+        "median": 0.034224657500638064,
+        "unit_median": 0.020568705258734936
+      },
+      "bracket": {
+        "raw": 0.254439273114263,
+        "mean": 0.13437275322251344,
+        "median": 0.027493775739197455,
+        "unit_median": 0.006975950870385755
+      },
+      "nearest_repeat_rmse": 0.006668880882293701,
+      "bracket_better_raw_blocks": 6,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "1": {
+      "radius_ids": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.35081843212200065,
+        "mean": 0.18679165117632446,
+        "median": 0.03451844089841414,
+        "unit_median": 0.02024740843992532
+      },
+      "bracket": {
+        "raw": 0.3291861960379362,
+        "mean": 0.17354682081111816,
+        "median": 0.028357750173043973,
+        "unit_median": 0.00828728223277732
+      },
+      "nearest_repeat_rmse": 0.00656023712308567,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "2": {
+      "radius_ids": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.350943336737027,
+        "mean": 0.18696411462473214,
+        "median": 0.03472414648356127,
+        "unit_median": 0.02174275221972099
+      },
+      "bracket": {
+        "raw": 0.3292015853450895,
+        "mean": 0.17349773183113998,
+        "median": 0.027371731926623566,
+        "unit_median": 0.007474307751968115
+      },
+      "nearest_repeat_rmse": 0.005703186731020562,
+      "bracket_better_raw_blocks": 6,
+      "bracket_better_unit_median_blocks": 9
+    },
+    "3": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.3508997637114779,
+        "mean": 0.1868713115388321,
+        "median": 0.03443930248320145,
+        "unit_median": 0.01966316548169887
+      },
+      "bracket": {
+        "raw": 0.3292729507808204,
+        "mean": 0.17362865182173126,
+        "median": 0.02865905449836752,
+        "unit_median": 0.008291202219350603
+      },
+      "nearest_repeat_rmse": 0.0066196433270817485,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "4": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.34837643887415665,
+        "mean": 0.18595465882675571,
+        "median": 0.035618346547757515,
+        "unit_median": 0.02148858130453247
+      },
+      "bracket": {
+        "raw": 0.3264905800908136,
+        "mean": 0.17268111463330593,
+        "median": 0.028871631098216645,
+        "unit_median": 0.008291355509216837
+      },
+      "nearest_repeat_rmse": 0.0067491180493783505,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "5": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.31618391588483363,
+        "mean": 0.1674401214085893,
+        "median": 0.03236729042988552,
+        "unit_median": 0.019296515807102874
+      },
+      "bracket": {
+        "raw": 0.315752653184346,
+        "mean": 0.16658866697202562,
+        "median": 0.026158095703145277,
+        "unit_median": 0.007876755269887068
+      },
+      "nearest_repeat_rmse": 0.006690812108157487,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "6": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.3507601600812353,
+        "mean": 0.1866823591372818,
+        "median": 0.032081805535384,
+        "unit_median": 0.02033480593225427
+      },
+      "bracket": {
+        "raw": 0.32911190742460994,
+        "mean": 0.17337822280951815,
+        "median": 0.026525624964989915,
+        "unit_median": 0.006547023052994537
+      },
+      "nearest_repeat_rmse": 0.005858923393707538,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "7": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.35091162414016397,
+        "mean": 0.18688755355759593,
+        "median": 0.03441877748448841,
+        "unit_median": 0.020044233525539194
+      },
+      "bracket": {
+        "raw": 0.3292608552371506,
+        "mean": 0.17360500603117304,
+        "median": 0.02820611663085698,
+        "unit_median": 0.008178967160249392
+      },
+      "nearest_repeat_rmse": 0.006499429889527931,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "8": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.3509417577292182,
+        "mean": 0.18699777141892027,
+        "median": 0.0349860052637,
+        "unit_median": 0.02163027119437147
+      },
+      "bracket": {
+        "raw": 0.32919544740250484,
+        "mean": 0.17354040018512348,
+        "median": 0.027771673155926574,
+        "unit_median": 0.008283447784711274
+      },
+      "nearest_repeat_rmse": 0.006030602973353686,
+      "bracket_better_raw_blocks": 6,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "9": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "marginals": 72,
+      "nearest": {
+        "raw": 0.2645241514257338,
+        "mean": 0.14379397059031912,
+        "median": 0.03434850063069682,
+        "unit_median": 0.02114181436596432
+      },
+      "bracket": {
+        "raw": 0.2349074887376685,
+        "mean": 0.12436647479505718,
+        "median": 0.02736743349763225,
+        "unit_median": 0.008232806134533194
+      },
+      "nearest_repeat_rmse": 0.006653059029081634,
+      "bracket_better_raw_blocks": 6,
+      "bracket_better_unit_median_blocks": 8
+    }
+  },
+  "leave_one_orientation_out": {
+    "0": {
+      "radius_ids": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "marginals": 56,
+      "nearest": {
+        "raw": 0.31564649988195176,
+        "mean": 0.1684555862506977,
+        "median": 0.03703025830170385,
+        "unit_median": 0.022869165230973387
+      },
+      "bracket": {
+        "raw": 0.2839523410239766,
+        "mean": 0.1504131266291778,
+        "median": 0.02905892962044181,
+        "unit_median": 0.007896132258167328
+      },
+      "nearest_repeat_rmse": 0.006705906245350342,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 6
+    },
+    "1": {
+      "radius_ids": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "marginals": 56,
+      "nearest": {
+        "raw": 0.2443921057924434,
+        "mean": 0.13179544010377214,
+        "median": 0.03249924115730356,
+        "unit_median": 0.019087396545285892
+      },
+      "bracket": {
+        "raw": 0.24385596406100904,
+        "mean": 0.12899879069392028,
+        "median": 0.02618807695802463,
+        "unit_median": 0.008853742729494327
+      },
+      "nearest_repeat_rmse": 0.007229418569784376,
+      "bracket_better_raw_blocks": 4,
+      "bracket_better_unit_median_blocks": 6
+    },
+    "2": {
+      "radius_ids": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "marginals": 64,
+      "nearest": {
+        "raw": 0.37185457335553523,
+        "mean": 0.19774667763198867,
+        "median": 0.03245449287226911,
+        "unit_median": 0.021562736076336318
+      },
+      "bracket": {
+        "raw": 0.3488773712227316,
+        "mean": 0.18360207795067857,
+        "median": 0.02599881845620249,
+        "unit_median": 0.005805852312596706
+      },
+      "nearest_repeat_rmse": 0.004877303302030751,
+      "bracket_better_raw_blocks": 5,
+      "bracket_better_unit_median_blocks": 8
+    },
+    "3": {
+      "radius_ids": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "marginals": 64,
+      "nearest": {
+        "raw": 0.3719690611236297,
+        "mean": 0.19786600280889483,
+        "median": 0.034727035025820904,
+        "unit_median": 0.018838294139695434
+      },
+      "bracket": {
+        "raw": 0.3491111679600565,
+        "mean": 0.18398199845326688,
+        "median": 0.029335264346298292,
+        "unit_median": 0.00867366795257883
+      },
+      "nearest_repeat_rmse": 0.006737814927704689,
+      "bracket_better_raw_blocks": 4,
+      "bracket_better_unit_median_blocks": 7
+    }
+  }
+}
