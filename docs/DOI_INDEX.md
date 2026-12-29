@@ -29,6 +29,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Working paper | Replication files | Archived version |
 | --- | --- | --- |
+| [Four-arm readout on a five-degree rotation grid](../papers/tuna9-four-arm-1.0/output/pdf/Four-arm-readout-on-Tuna-9.pdf) · [Academia.edu](https://www.academia.edu/185092754/Four_arm_readout_on_a_five_degree_rotation_grid) | [Histograms and checks](../papers/tuna9-four-arm-1.0/) | 2026-12-29 · [10.5281/zenodo.25756338](https://doi.org/10.5281/zenodo.25756338) |
 | [Quantum Seal VI](../papers/quantum-seal-vi-1.0/) | [Replication ZIP](../papers/quantum-seal-vi-1.0/Quantum-Seal-VI-replay.zip) | 2026-12-20 · [10.5281/zenodo.25465593](https://doi.org/10.5281/zenodo.25465593) |
 | [Quantum Seal V](../papers/quantum-seal-v-1.0/) | [Replication ZIP](../papers/quantum-seal-v-1.0/Quantum-Seal-V-replay.zip) | 2026-12-20 · [10.5281/zenodo.25464668](https://doi.org/10.5281/zenodo.25464668) |
 | [Quantum Seal IV](../papers/quantum-seal-iv-1.0/) | [Replication ZIP](../papers/quantum-seal-iv-1.0/Quantum-Seal-IV-replay.zip) | 2026-12-20 · [10.5281/zenodo.25460844](https://doi.org/10.5281/zenodo.25460844) |
