@@ -25,6 +25,12 @@ Each DOI below identifies the version listed here. For a result from a collectio
 | [ZMath Code · Five file tasks](../papers/zmath-code-files/) | [All seven rounds](../papers/zmath-code-files/ZMath-Code-Files-replay.zip) | 2026-12-21 · [10.5281/zenodo.25470268](https://doi.org/10.5281/zenodo.25470268) |
 | [ZMath Code · First edition](../papers/zmath-code-0.1.2/) | [Compiler and replay](../papers/zmath-code-0.1.2/ZMath-Code-0.1.2-replay.zip) | 2026-12-21 · [10.5281/zenodo.25468550](https://doi.org/10.5281/zenodo.25468550) |
 
+## Computer systems and performance
+
+| Preprint | Replication files | Archived version |
+| --- | --- | --- |
+| [Adaptive worker selection in ZChip Auto](../papers/zchip-adaptive-workers-1.0/output/pdf/ZChip-Auto-Adaptive-Workers.pdf) · [Academia.edu](https://www.academia.edu/185104427/Adaptive_worker_selection_in_ZChip_Auto_Verified_compression_and_competing_work_on_a_four_core_PC) | [Verified compression and competing work](../papers/zchip-adaptive-workers-1.0/) | 2026-12-29 · [10.5281/zenodo.25767296](https://doi.org/10.5281/zenodo.25767296) |
+
 ## Quantum hardware experiments
 
 | Working paper | Replication files | Archived version |

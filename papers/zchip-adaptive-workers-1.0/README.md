@@ -2,7 +2,7 @@
 
 *Verified compression and competing work on a four-core PC*
 
-[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · 29 December 2026 · Preprint 1.0 · Reserved DOI 10.5281/zenodo.25767296 · [CC BY-NC 4.0](REUSE.md)
+[Shafaet Brady Hussain](https://orcid.org/0009-0003-3420-7544) · 29 December 2026 · Preprint 1.0 · [Zenodo](https://zenodo.org/records/25767296) · [DOI 10.5281/zenodo.25767296](https://doi.org/10.5281/zenodo.25767296) · [CC BY-NC 4.0](REUSE.md)
 
 [Download PDF](output/pdf/ZChip-Auto-Adaptive-Workers.pdf) · [Numerical replication archive](output/ZChip-Auto-replication-v1.0.zip) · [Read as text](Manuscript.md) · [Academia.edu](https://www.academia.edu/185104427/Adaptive_worker_selection_in_ZChip_Auto_Verified_compression_and_competing_work_on_a_four_core_PC) · [Checksums](output/SHA256SUMS.txt)
 

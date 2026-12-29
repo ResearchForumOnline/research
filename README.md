@@ -12,7 +12,7 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Read the 14-page preprint](papers/zchip-adaptive-workers-1.0/output/pdf/ZChip-Auto-Adaptive-Workers.pdf) · [Download the replication archive](papers/zchip-adaptive-workers-1.0/output/ZChip-Auto-replication-v1.0.zip) · [Study guide](papers/zchip-adaptive-workers-1.0/) · [CC BY-NC 4.0](papers/zchip-adaptive-workers-1.0/REUSE.md)
 
-[Academia.edu](https://www.academia.edu/185104427/Adaptive_worker_selection_in_ZChip_Auto_Verified_compression_and_competing_work_on_a_four_core_PC) · Zenodo DOI reserved. The PDF and numerical archive are available here.
+[Academia.edu](https://www.academia.edu/185104427/Adaptive_worker_selection_in_ZChip_Auto_Verified_compression_and_competing_work_on_a_four_core_PC) · [Zenodo](https://zenodo.org/records/25767296) · [DOI 10.5281/zenodo.25767296](https://doi.org/10.5281/zenodo.25767296)
 
 When does a faster ZIP leave time for other applications? In five matched saves on a four-core PC the earlier two/four-worker build reduced median completion time from 3.933 s to 3.406 s. Verification mattered, message delays sometimes worsened and none of the four later live saves retained six workers. The paper includes the negative results and the no-archive control.
 
