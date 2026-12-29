@@ -1,0 +1,2 @@
+5d768c968ca5a62626cac303319b2f31019866bb9d2f17e330833d48dcd46fa1  pdf/ZChip-Auto-Adaptive-Workers.pdf
+cd4a6bab92de3858dc753c6a3812149d5d38e5b2a675452776c0661e90f84e9a  ZChip-Auto-replication-v1.0.zip

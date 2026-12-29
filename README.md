@@ -8,6 +8,14 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Adaptive worker selection in ZChip Auto · 29 December 2026
+
+[Read the 14-page preprint](papers/zchip-adaptive-workers-1.0/output/pdf/ZChip-Auto-Adaptive-Workers.pdf) · [Download the replication archive](papers/zchip-adaptive-workers-1.0/output/ZChip-Auto-replication-v1.0.zip) · [Study guide](papers/zchip-adaptive-workers-1.0/) · [CC BY-NC 4.0](papers/zchip-adaptive-workers-1.0/REUSE.md)
+
+[Academia.edu](https://www.academia.edu/185104427/Adaptive_worker_selection_in_ZChip_Auto_Verified_compression_and_competing_work_on_a_four_core_PC) · Zenodo DOI reserved. The PDF and numerical archive are available here.
+
+When does a faster ZIP leave time for other applications? In five matched saves on a four-core PC the earlier two/four-worker build reduced median completion time from 3.933 s to 3.406 s. Verification mattered, message delays sometimes worsened and none of the four later live saves retained six workers. The paper includes the negative results and the no-archive control.
+
 ## Four-arm readout on a five-degree rotation grid · 29 December 2026
 
 [Read the Tuna-9 preprint](papers/tuna9-four-arm-1.0/output/pdf/Four-arm-readout-on-Tuna-9.pdf) · [Study files and offline checks](papers/tuna9-four-arm-1.0/) · [CC BY-NC 4.0](papers/tuna9-four-arm-1.0/REUSE.md)
