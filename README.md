@@ -8,6 +8,14 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Verifying V14 burst detection and the six-label minimum · 30 December 2026
+
+[Read the paper](papers/v14-verification-1.0/V14-verification.pdf) · [Try the layouts](https://talktoai.org/research/v14-verification/) · [Run the checks](papers/v14-verification-1.0/V14-replication.zip) · [Study guide](papers/v14-verification-1.0/) · [CC BY-NC 4.0](papers/v14-verification-1.0/REUSE.md)
+
+[Zenodo](https://zenodo.org/records/25809432) · [DOI 10.5281/zenodo.25809432](https://doi.org/10.5281/zenodo.25809432) · [Academia.edu](https://www.academia.edu/185194299/Verifying_V14_burst_detection_and_the_six_label_minimum)
+
+The two specified parents have the same 45 eligible selections. The minimum six-way grouping for the labelled V14 score is unique up to renaming. Of 92,160 qualifying orders, 2,304 expose that label in the first four bits while retaining full-word detection through span nine. This AI-assisted preprint includes two computational approaches and a dated prior-work search. Worldwide priority remains open.
+
 ## Memory reuse and scheduling in ZChip Auto · 30 December 2026
 
 [Read the paper](papers/zchip-zip-memory-1.0/output/pdf/ZChip-Auto-Verified-ZIP-Memory.pdf) · [Numerical data and scripts](papers/zchip-zip-memory-1.0/output/ZChip-ZIP-replication-v1.0.zip) · [Study guide](papers/zchip-zip-memory-1.0/) · [CC BY-NC 4.0](papers/zchip-zip-memory-1.0/REUSE.md)
