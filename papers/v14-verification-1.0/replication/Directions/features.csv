@@ -1,0 +1,13 @@
+observation,groups,mixed,correct,absolute_loss
+constant,1,1,512,576
+payload weight of XOR,6,4,576,448
+word weight of XOR,5,2,576,448
+both weights,12,8,588,448
+payload XOR,32,26,664,384
+D,116,74,728,320
+D and first symbol,640,64,960,72
+D and second symbol,640,96,928,96
+D and six labels,408,0,1024,0
+D and copied bits,896,0,1024,0
+D and parity bits,448,0,1024,0
+both payloads,1024,0,1024,0

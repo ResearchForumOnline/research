@@ -1,0 +1,2 @@
+# Preserve the exact archived bytes used by the replication checksums.
+replication/** -text

@@ -1,0 +1,149 @@
+{
+  "convention": "Source bit 0 is least significant. Slots start at 0. Each order lists the source read at each slot. No wrap. Reversals count separately.",
+  "A": [
+    0,
+    10,
+    11,
+    12
+  ],
+  "B": [
+    1,
+    10,
+    11,
+    12
+  ],
+  "informationSets": 32,
+  "orderedEndPairsExamined": 460800,
+  "orderedEndPairsPassed": 3840,
+  "layouts": 92160,
+  "duplicates": 0,
+  "anyFourConsecutiveSlots": {
+    "A": 4608,
+    "B": 4608,
+    "either": 9216,
+    "both": 0
+  },
+  "slots0to3": {
+    "A": 1152,
+    "B": 1152,
+    "either": 2304,
+    "both": 0
+  },
+  "byStart": [
+    {
+      "start": 0,
+      "A": 1152,
+      "B": 1152,
+      "either": 2304,
+      "both": 0
+    },
+    {
+      "start": 1,
+      "A": 1152,
+      "B": 1152,
+      "either": 2304,
+      "both": 0
+    },
+    {
+      "start": 2,
+      "A": 0,
+      "B": 0,
+      "either": 0,
+      "both": 0
+    },
+    {
+      "start": 3,
+      "A": 0,
+      "B": 0,
+      "either": 0,
+      "both": 0
+    },
+    {
+      "start": 4,
+      "A": 0,
+      "B": 0,
+      "either": 0,
+      "both": 0
+    },
+    {
+      "start": 5,
+      "A": 0,
+      "B": 0,
+      "either": 0,
+      "both": 0
+    },
+    {
+      "start": 6,
+      "A": 0,
+      "B": 0,
+      "either": 0,
+      "both": 0
+    },
+    {
+      "start": 7,
+      "A": 0,
+      "B": 0,
+      "either": 0,
+      "both": 0
+    },
+    {
+      "start": 8,
+      "A": 0,
+      "B": 0,
+      "either": 0,
+      "both": 0
+    },
+    {
+      "start": 9,
+      "A": 1152,
+      "B": 1152,
+      "either": 2304,
+      "both": 0
+    },
+    {
+      "start": 10,
+      "A": 1152,
+      "B": 1152,
+      "either": 2304,
+      "both": 0
+    }
+  ],
+  "examplesForSlots0to3": {
+    "A": [
+      0,
+      10,
+      11,
+      12,
+      5,
+      3,
+      4,
+      6,
+      8,
+      1,
+      2,
+      7,
+      9,
+      13
+    ],
+    "B": [
+      1,
+      10,
+      11,
+      12,
+      5,
+      3,
+      4,
+      6,
+      8,
+      0,
+      2,
+      7,
+      9,
+      13
+    ]
+  },
+  "exampleMinSpan": {
+    "A": 10,
+    "B": 10
+  }
+}

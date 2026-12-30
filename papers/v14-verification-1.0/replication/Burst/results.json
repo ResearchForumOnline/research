@@ -1,0 +1,803 @@
+{
+  "universe": {
+    "perParent": 1471442973,
+    "mirrorClosed": 20349,
+    "commonWords": 40
+  },
+  "Vdistances": {
+    "6": 336,
+    "8": 32,
+    "10": 112,
+    "12": 16
+  },
+  "tripleWeights": {
+    "4": 30,
+    "8": 15
+  },
+  "extensions": {
+    "weight7Alphabet": 3432,
+    "compatibleOutsideV": 36,
+    "mirrorOrbitRepresentatives": [
+      "00110010011110",
+      "00110111000101",
+      "01011100010101",
+      "01011100010110",
+      "01101011010010",
+      "01101110001001"
+    ],
+    "extensions": 2
+  },
+  "layouts": {
+    "ordinaryLSB": {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "guarantee": 5,
+      "firstMiss": 6,
+      "histogram": {
+        "6": 4,
+        "7": 4,
+        "8": 12,
+        "9": 48,
+        "10": 60,
+        "11": 80,
+        "12": 96,
+        "13": 64,
+        "14": 128
+      },
+      "distance": {
+        "6": 336,
+        "8": 32,
+        "10": 112,
+        "12": 16
+      },
+      "retainedCounts": [
+        24,
+        32,
+        16,
+        16,
+        16,
+        16
+      ],
+      "witness": {
+        "labels": [
+          1,
+          14
+        ],
+        "words": [
+          "01110001011001",
+          "01110001100110"
+        ],
+        "changedSlots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "originalCoordinates": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "printedMSB": {
+      "order": [
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "guarantee": 5,
+      "firstMiss": 6,
+      "histogram": {
+        "6": 4,
+        "7": 4,
+        "8": 12,
+        "9": 48,
+        "10": 60,
+        "11": 80,
+        "12": 96,
+        "13": 64,
+        "14": 128
+      },
+      "distance": {
+        "6": 336,
+        "8": 32,
+        "10": 112,
+        "12": 16
+      },
+      "retainedCounts": [
+        16,
+        16,
+        16,
+        16,
+        32,
+        24
+      ],
+      "witness": {
+        "labels": [
+          1,
+          14
+        ],
+        "words": [
+          "01110001011001",
+          "01110001100110"
+        ],
+        "changedSlots": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "originalCoordinates": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    "preprint": {
+      "order": [
+        0,
+        2,
+        5,
+        7,
+        9,
+        3,
+        4,
+        6,
+        8,
+        1,
+        10,
+        13,
+        11,
+        12
+      ],
+      "guarantee": 9,
+      "firstMiss": 10,
+      "histogram": {
+        "10": 80,
+        "11": 64,
+        "12": 96,
+        "13": 128,
+        "14": 128
+      },
+      "distance": {
+        "6": 336,
+        "8": 32,
+        "10": 112,
+        "12": 16
+      },
+      "retainedCounts": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "witness": {
+        "labels": [
+          0,
+          3
+        ],
+        "words": [
+          "00111000101101",
+          "01000101101101"
+        ],
+        "changedSlots": [
+          4,
+          7,
+          8,
+          10,
+          12,
+          13
+        ],
+        "originalCoordinates": [
+          9,
+          6,
+          8,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    "earlierWiring": {
+      "order": [
+        1,
+        10,
+        13,
+        11,
+        12,
+        3,
+        4,
+        6,
+        8,
+        0,
+        2,
+        5,
+        7,
+        9
+      ],
+      "guarantee": 9,
+      "firstMiss": 10,
+      "histogram": {
+        "10": 80,
+        "11": 64,
+        "12": 96,
+        "13": 128,
+        "14": 128
+      },
+      "distance": {
+        "6": 336,
+        "8": 32,
+        "10": 112,
+        "12": 16
+      },
+      "retainedCounts": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "witness": {
+        "labels": [
+          0,
+          1
+        ],
+        "words": [
+          "00111000101101",
+          "01110001011001"
+        ],
+        "changedSlots": [
+          4,
+          6,
+          7,
+          10,
+          11,
+          13
+        ],
+        "originalCoordinates": [
+          12,
+          4,
+          6,
+          2,
+          5,
+          9
+        ]
+      }
+    }
+  },
+  "injection": {
+    "ordinaryLSB": {
+      "count": 524256,
+      "miss": 992,
+      "firstMiss": 6,
+      "attemptsThrough9": 57312,
+      "missesThrough9": 136,
+      "missesBySpan": {
+        "6": 8,
+        "7": 8,
+        "8": 24,
+        "9": 96,
+        "10": 120,
+        "11": 160,
+        "12": 192,
+        "13": 128,
+        "14": 256
+      }
+    },
+    "printedMSB": {
+      "count": 524256,
+      "miss": 992,
+      "firstMiss": 6,
+      "attemptsThrough9": 57312,
+      "missesThrough9": 136,
+      "missesBySpan": {
+        "6": 8,
+        "7": 8,
+        "8": 24,
+        "9": 96,
+        "10": 120,
+        "11": 160,
+        "12": 192,
+        "13": 128,
+        "14": 256
+      }
+    },
+    "preprint": {
+      "count": 524256,
+      "miss": 992,
+      "firstMiss": 10,
+      "attemptsThrough9": 57312,
+      "missesThrough9": 0,
+      "missesBySpan": {
+        "10": 160,
+        "11": 128,
+        "12": 192,
+        "13": 256,
+        "14": 256
+      }
+    },
+    "earlierWiring": {
+      "count": 524256,
+      "miss": 992,
+      "firstMiss": 10,
+      "attemptsThrough9": 57312,
+      "missesThrough9": 0,
+      "missesBySpan": {
+        "10": 160,
+        "11": 128,
+        "12": 192,
+        "13": 256,
+        "14": 256
+      }
+    }
+  },
+  "indexErrors": {
+    "readAsMSB": {
+      "order": [
+        13,
+        11,
+        8,
+        6,
+        4,
+        10,
+        9,
+        7,
+        5,
+        12,
+        3,
+        0,
+        2,
+        1
+      ],
+      "guarantee": 6,
+      "firstMiss": 7,
+      "histogram": {
+        "7": 4,
+        "8": 12,
+        "9": 40,
+        "10": 52,
+        "11": 64,
+        "12": 68,
+        "13": 128,
+        "14": 128
+      },
+      "distance": {
+        "6": 336,
+        "8": 32,
+        "10": 112,
+        "12": 16
+      },
+      "retainedCounts": [
+        16,
+        16,
+        16,
+        28,
+        24,
+        28
+      ],
+      "witness": {
+        "labels": [
+          0,
+          2
+        ],
+        "words": [
+          "00111000101101",
+          "01100010110101"
+        ],
+        "changedSlots": [
+          4,
+          5,
+          6,
+          7,
+          9,
+          10
+        ],
+        "originalCoordinates": [
+          4,
+          10,
+          9,
+          7,
+          12,
+          3
+        ]
+      }
+    },
+    "appliedAsDestination": {
+      "order": [
+        0,
+        9,
+        1,
+        5,
+        6,
+        2,
+        7,
+        3,
+        8,
+        4,
+        10,
+        12,
+        13,
+        11
+      ],
+      "guarantee": 6,
+      "firstMiss": 7,
+      "histogram": {
+        "7": 4,
+        "8": 24,
+        "9": 24,
+        "10": 52,
+        "11": 72,
+        "12": 64,
+        "13": 128,
+        "14": 128
+      },
+      "distance": {
+        "6": 336,
+        "8": 32,
+        "10": 112,
+        "12": 16
+      },
+      "retainedCounts": [
+        20,
+        32,
+        24,
+        16,
+        16,
+        16
+      ],
+      "witness": {
+        "labels": [
+          0,
+          6
+        ],
+        "words": [
+          "00111000101101",
+          "00101101110001"
+        ],
+        "changedSlots": [
+          4,
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        "originalCoordinates": [
+          6,
+          2,
+          3,
+          8,
+          4,
+          10
+        ]
+      }
+    }
+  },
+  "fourLanes": {
+    "ordinaryLSB": {
+      "guarantee": 20,
+      "firstMiss": 21,
+      "example": {
+        "lane": 0,
+        "labels": [
+          1,
+          14
+        ],
+        "changedSlots": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20
+        ]
+      }
+    },
+    "printedMSB": {
+      "guarantee": 20,
+      "firstMiss": 21,
+      "example": {
+        "lane": 0,
+        "labels": [
+          1,
+          14
+        ],
+        "changedSlots": [
+          32,
+          36,
+          40,
+          44,
+          48,
+          52
+        ]
+      }
+    },
+    "preprint": {
+      "guarantee": 36,
+      "firstMiss": 37,
+      "example": {
+        "lane": 0,
+        "labels": [
+          0,
+          3
+        ],
+        "changedSlots": [
+          16,
+          28,
+          32,
+          40,
+          48,
+          52
+        ]
+      }
+    },
+    "earlierWiring": {
+      "guarantee": 36,
+      "firstMiss": 37,
+      "example": {
+        "lane": 0,
+        "labels": [
+          0,
+          1
+        ],
+        "changedSlots": [
+          16,
+          24,
+          28,
+          40,
+          44,
+          52
+        ]
+      }
+    }
+  },
+  "parents": {
+    "10": {
+      "distances": {
+        "6": 580,
+        "8": 80,
+        "10": 180,
+        "12": 21
+      },
+      "graph": {
+        "fiveSets": 2002,
+        "projectedPatternCounts": {
+          "16": 220,
+          "22": 12,
+          "26": 450,
+          "28": 480,
+          "30": 480,
+          "32": 360
+        },
+        "surjective": 360,
+        "disjointSurjectivePairs": 5220,
+        "componentCensus": {
+          "P2x14 P3x2 P5x6": 1440,
+          "C4x1 P2x6 P3x16": 180,
+          "C4x2 P2x14 P3x6 P5x2": 1440,
+          "P2x12 P4x10": 720,
+          "C4x1 P2x14 P3x4 P5x4": 1440
+        },
+        "perfectMatchingsPerGraph": {
+          "0": 4500,
+          "1": 720
+        },
+        "diagnosticTable2": {
+          "30 collision": 4320,
+          "38 collision": 180,
+          "32 injective": 720
+        },
+        "successfulPairs": 720,
+        "solutions": 45,
+        "endPairsPerSolution": [
+          16
+        ]
+      },
+      "singleEnd": {
+        "incidences": 368640,
+        "uniqueSets": 176445,
+        "byInformationSetCount": {
+          "2": 169200,
+          "4": 7200,
+          "32": 45
+        }
+      }
+    },
+    "01": {
+      "distances": {
+        "6": 580,
+        "8": 80,
+        "10": 180,
+        "12": 21
+      },
+      "graph": {
+        "fiveSets": 2002,
+        "projectedPatternCounts": {
+          "16": 220,
+          "22": 12,
+          "26": 450,
+          "28": 480,
+          "30": 480,
+          "32": 360
+        },
+        "surjective": 360,
+        "disjointSurjectivePairs": 5220,
+        "componentCensus": {
+          "C4x1 P2x14 P3x4 P5x4": 1440,
+          "C4x1 P2x6 P3x16": 180,
+          "C4x2 P2x14 P3x6 P5x2": 1440,
+          "P2x12 P4x10": 720,
+          "P2x14 P3x2 P5x6": 1440
+        },
+        "perfectMatchingsPerGraph": {
+          "0": 4500,
+          "1": 720
+        },
+        "diagnosticTable2": {
+          "30 collision": 4320,
+          "38 collision": 180,
+          "32 injective": 720
+        },
+        "successfulPairs": 720,
+        "solutions": 45,
+        "endPairsPerSolution": [
+          16
+        ]
+      },
+      "singleEnd": {
+        "incidences": 368640,
+        "uniqueSets": 176445,
+        "byInformationSetCount": {
+          "2": 169200,
+          "4": 7200,
+          "32": 45
+        }
+      }
+    }
+  },
+  "symmetry": {
+    "pivotOnes": [
+      2,
+      4,
+      8,
+      9,
+      10,
+      12
+    ],
+    "pivotZeros": [
+      3,
+      5,
+      6,
+      7,
+      11,
+      13
+    ],
+    "permutationsTested": 518400,
+    "preservingH": 360,
+    "imagesOfV": 45,
+    "mapsPerImage": [
+      8
+    ]
+  },
+  "solutionChecks": {
+    "count": 45,
+    "ordinaryByGuarantee": {
+      "5": 28,
+      "6": 17
+    },
+    "orderedEndsExamined": 20736000,
+    "totalSelectionOrderPairs": 4147200,
+    "originalV": {
+      "omit": [
+        9,
+        10
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "middle": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "witness": [
+        0,
+        2,
+        5,
+        7,
+        9,
+        3,
+        4,
+        6,
+        8,
+        1,
+        10,
+        13,
+        11,
+        12
+      ],
+      "ordinaryGuarantee": 5,
+      "informationSets": 32,
+      "orientedEndSets": 32,
+      "orderedEndsExamined": 460800,
+      "orderedEndsPassed": 3840,
+      "labelledOrders": 92160,
+      "oldToNew": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  }
+}

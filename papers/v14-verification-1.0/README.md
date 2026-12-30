@@ -4,6 +4,8 @@
 
 [Paper](V14-verification.pdf) · [Interactive demonstration](https://talktoai.org/research/v14-verification/) · [Replication ZIP](V14-replication.zip) · [BibTeX](cite.bib) · [Reuse](REUSE.md)
 
+[Burst proof](replication/Burst/REVIEW.md) · [Six-label proof](replication/Directions/README.md) · [Joint count](replication/joint.py) · [Earlier work](replication/Literature/Precedence.md) · [Search record](replication/Literature/Search-record.md)
+
 Can the first four bits of a valid 14-bit word give you the minimum message for exact scoring while the full layout still detects every burst spanning up to nine slots? **Yes. Exactly 2,304 of the 92,160 eligible orders for the specified V14 table do this.**
 
 | Question | Finding |
@@ -26,3 +28,7 @@ The [20 December vocabulary](https://doi.org/10.5281/zenodo.25464668) fixes the 
 
 Hussain formulated the original problems and commissioned the follow-up. OpenAI Codex produced the additional computations, proofs, literature screening and manuscript. Separate AI sessions used the same project and source definitions. This is internal computational replication without external peer review.
 
+
+## Reproduce the study
+
+Browse the [32 archived files](replication/) or extract the ZIP. Inside the replication directory run `python -IB run.py` with Python 3.10 or newer and Node.js installed. The five verifiers require no network access. The [checksums](replication/SHA256SUMS) cover every other file in that directory. A Git checkout should preserve the original line endings. For an independent test, Table 1 in the paper contains the full labelled instance.
