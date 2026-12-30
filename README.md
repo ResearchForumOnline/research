@@ -12,6 +12,8 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Read the paper](papers/zchip-zip-memory-1.0/output/pdf/ZChip-Auto-Verified-ZIP-Memory.pdf) · [Numerical data and scripts](papers/zchip-zip-memory-1.0/output/ZChip-ZIP-replication-v1.0.zip) · [Study guide](papers/zchip-zip-memory-1.0/) · [CC BY-NC 4.0](papers/zchip-zip-memory-1.0/REUSE.md)
 
+[Zenodo](https://zenodo.org/records/25787755) · [DOI 10.5281/zenodo.25787755](https://doi.org/10.5281/zenodo.25787755) · [Academia.edu](https://www.academia.edu/185161961/Memory_reuse_and_scheduling_in_ZChip_Auto_Verified_ZIP_creation_under_competing_work_on_a_four_core_Windows_PC)
+
 Two files selected before the final test used 34.07% and 35.48% less peak memory at the paired median with the revised writer. Both comparisons held the verification method fixed. All 234 ZIPs in the six-file series passed independent extraction and byte comparison. A separate repeat tested whether giving the archive lower priority helps other programs and how much longer a save takes.
 
 ## Adaptive worker selection in ZChip Auto · 29 December 2026

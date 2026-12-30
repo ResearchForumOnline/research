@@ -7504,8 +7504,8 @@
     {
       "path": "papers/zchip-zip-memory-1.0/CITATION.bib",
       "category": "manuscript-companion",
-      "bytes": 465,
-      "sha256": "5d295c826a3a37980b5a2e24c8a45bda765dceeb6448efa4d0acab5bf3beb620"
+      "bytes": 497,
+      "sha256": "e6ef3a97b6716a937bb84a0796ccaab9f63201bec73d3b849a3b508b2b4aeeaf"
     },
     {
       "path": "papers/zchip-zip-memory-1.0/Manuscript.md",
@@ -7516,8 +7516,8 @@
     {
       "path": "papers/zchip-zip-memory-1.0/README.md",
       "category": "manuscript",
-      "bytes": 2502,
-      "sha256": "665b43a9a2ca22ce352a30b7d040470a7ac7e844fa8ec4a34d79c27991093a4e"
+      "bytes": 2788,
+      "sha256": "a7c5c0557458c74d8b6b75bb7d2e9e7eb9722674543cc46bc66d97b3adc190ae"
     },
     {
       "path": "papers/zchip-zip-memory-1.0/REUSE.md",
@@ -7529,7 +7529,7 @@
       "path": "papers/zchip-zip-memory-1.0/SHA256SUMS.txt",
       "category": "manuscript-companion",
       "bytes": 526,
-      "sha256": "7221ce6de0f837cda00adec2fa520e3d41df13cbc5993732e9a8de6a01e81d95"
+      "sha256": "13a25b5f3ee8fab2fbee1592c154eedad16e0666bb51ac761fbb01bc3e5d3da2"
     },
     {
       "path": "papers/zchip-zip-memory-1.0/output/ZChip-ZIP-replication-v1.0.zip",

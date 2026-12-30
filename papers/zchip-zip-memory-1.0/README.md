@@ -6,6 +6,8 @@
 
 [Read the 15-page paper](./output/pdf/ZChip-Auto-Verified-ZIP-Memory.pdf) · [Read as text](Manuscript.md) · [Numerical replication package](./output/ZChip-ZIP-replication-v1.0.zip) · [Rights and attribution](REUSE.md)
 
+[Zenodo](https://zenodo.org/records/25787755) · [DOI 10.5281/zenodo.25787755](https://doi.org/10.5281/zenodo.25787755) · [Academia.edu](https://www.academia.edu/185161961/Memory_reuse_and_scheduling_in_ZChip_Auto_Verified_ZIP_creation_under_competing_work_on_a_four_core_Windows_PC)
+
 ## What changed
 
 Two files selected before the final test used 34.07% and 35.48% less peak memory at the paired median with the revised writer. Both comparisons held the verification method fixed. All 234 ZIPs in the six-file series passed independent extraction and byte comparison.

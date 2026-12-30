@@ -29,6 +29,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Preprint | Replication files | Archived version |
 | --- | --- | --- |
+| [Memory reuse and scheduling in ZChip Auto](../papers/zchip-zip-memory-1.0/output/pdf/ZChip-Auto-Verified-ZIP-Memory.pdf) · [Academia.edu](https://www.academia.edu/185161961/Memory_reuse_and_scheduling_in_ZChip_Auto_Verified_ZIP_creation_under_competing_work_on_a_four_core_Windows_PC) | [Verified ZIP memory and scheduling](../papers/zchip-zip-memory-1.0/) | 2026-12-30 · [10.5281/zenodo.25787755](https://doi.org/10.5281/zenodo.25787755) |
 | [Adaptive worker selection in ZChip Auto](../papers/zchip-adaptive-workers-1.0/output/pdf/ZChip-Auto-Adaptive-Workers.pdf) · [Academia.edu](https://www.academia.edu/185104427/Adaptive_worker_selection_in_ZChip_Auto_Verified_compression_and_competing_work_on_a_four_core_PC) | [Verified compression and competing work](../papers/zchip-adaptive-workers-1.0/) | 2026-12-29 · [10.5281/zenodo.25767296](https://doi.org/10.5281/zenodo.25767296) |
 
 ## Quantum hardware experiments
