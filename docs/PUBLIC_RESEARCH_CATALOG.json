@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 145,
-    "manuscript-companion": 378,
+    "manuscript": 157,
+    "manuscript-companion": 415,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 387,
     "source-ledger": 5
   },
-  "file_count": 952,
+  "file_count": 1001,
   "files": [
     {
       "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md",
@@ -6375,6 +6375,216 @@
       "license": "CC BY 4.0"
     },
     {
+      "path": "papers/tuna9-four-arm-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2040,
+      "sha256": "aa2449fb0561664086edef175b4ff9b4df4277b09d72fad60abb1d718acc1dfd"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/REUSE.md",
+      "category": "manuscript",
+      "bytes": 1351,
+      "sha256": "b956c7a3d536aa28bd15685a73be2e5ebc2705b36fd2979d845982213e2c1202"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 3085,
+      "sha256": "d4a152c8a6c7db34ee5748ef3b162a696be428915407953a4829b458c1110d41"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/output/pdf/Four-arm-readout-on-Tuna-9.pdf",
+      "category": "manuscript-companion",
+      "bytes": 170541,
+      "sha256": "02c93f3bfcfbf3cf8f6ba64bce2dd4e10bc84807bc6dcc1e5c0df9eb267d9201"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/Manuscript.md",
+      "category": "manuscript",
+      "bytes": 27317,
+      "sha256": "564105b48997bbca7fda02d58bf6492c8727fd100c9112a4291a606ec8993dfe"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/README.md",
+      "category": "manuscript",
+      "bytes": 7540,
+      "sha256": "cfe946eac3d5b8eb15d2c61df0ec469d7453603954a2e4d3f73c0d73105ef424"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/analysis.py",
+      "category": "manuscript-companion",
+      "bytes": 7055,
+      "sha256": "76eca04316c272a19987ef724ba4a11a911a9a17e2b018b2727a7c8f9e9cc092"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/check_allocations.py",
+      "category": "manuscript-companion",
+      "bytes": 4911,
+      "sha256": "b9e12725817e11ba35790f8d14cc0ded6433d354d7860f71abd95854f2dc558d"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/check_tables.py",
+      "category": "manuscript-companion",
+      "bytes": 3265,
+      "sha256": "66dbb6282c7da370c5d50186fe1868fb3889121969b9f282786b3543e3481a12"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/check_thresholds.py",
+      "category": "manuscript-companion",
+      "bytes": 2616,
+      "sha256": "4316a83d14c3df6d9b51637bdc6cc7a74404b24bcd05d768532d62951da1d1b9"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/allocation.json",
+      "category": "manuscript-companion",
+      "bytes": 2552,
+      "sha256": "45e6fafbf7731507882af3b04cdaf9670e528512775350848f413ee3713f49ea"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/audit.json",
+      "category": "manuscript-companion",
+      "bytes": 2311,
+      "sha256": "773186fc67be55d2df60f2bcaa803c0a1b64274f0a14717dde0aac5924e093d4"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/cpu-sim-counts.json",
+      "category": "manuscript-companion",
+      "bytes": 156323,
+      "sha256": "2c0ea75fcdb4eaf54414b06450c8c62c6b2258093b704f477588ae28d13207fe"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/crosscheck.json",
+      "category": "manuscript-companion",
+      "bytes": 14208,
+      "sha256": "e7614f7e51981afc407b5996ba83a964fda9afe48aa0a05212d40445ad18d323"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/expected.json",
+      "category": "manuscript-companion",
+      "bytes": 436,
+      "sha256": "dc9f3c529ee22a0e4b00544db23d2bb654b0e4a610a41843a3bb8802f278c737"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/geometry.json",
+      "category": "manuscript-companion",
+      "bytes": 1744,
+      "sha256": "36c5f2d721487b4023293960c7d83ec4aaf506c9697a1978a2c09bcbe42347ec"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/gpu.json",
+      "category": "manuscript-companion",
+      "bytes": 27986,
+      "sha256": "154ca6a0f72c0ff9a0a68dd8677c774995d552f397b73df52bb4e5cdeacef37d"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/matched-controls.json",
+      "category": "manuscript-companion",
+      "bytes": 15925,
+      "sha256": "e6464794731199d9ef9a7c084b045da68fc086cdc025b765d48f21ac0a245366"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/observations.json",
+      "category": "manuscript-companion",
+      "bytes": 165192,
+      "sha256": "2a4411d483d1f739cee825b83bac5ecb315cae8267a72f6b445d0ffe0bdc0a2d"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/phase-diagnostics.json",
+      "category": "manuscript-companion",
+      "bytes": 17305,
+      "sha256": "28b3e19b31a7148bd0e2de6624509dcd7dad3ebc6be2d6ef1f3efacd93c3ed7d"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/plan.json",
+      "category": "manuscript-companion",
+      "bytes": 91902,
+      "sha256": "710145872e342fce3c65aa822a20c1527a831f4260f01edf0f3d9f3c9cb1d00c"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/protocol.md",
+      "category": "manuscript",
+      "bytes": 1775,
+      "sha256": "7c89bc42245b1b45f5b4432af1ae06830c5f824da0c77fa12f2acf24d9b02204"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/readout.zm",
+      "category": "manuscript-companion",
+      "bytes": 2927,
+      "sha256": "e89a8738b48b9ac5753f93c53333d75711800aa8098a1fffa09d67588edfa00a"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/reconstruct.py",
+      "category": "manuscript-companion",
+      "bytes": 3636,
+      "sha256": "eb1da8254b5ee949fd1583b7d6f9179443c2cda4950bbf57c4aa57ebf3cb03c7"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/rtx.json",
+      "category": "manuscript-companion",
+      "bytes": 27977,
+      "sha256": "dde39c59c6c87fb825b112aae8a9072efb472cb119720db9c9d79879afa11d61"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/scores.json",
+      "category": "manuscript-companion",
+      "bytes": 244168,
+      "sha256": "cc367f168f1031885b0c93bdb703d8b94c9e3b964695649d1e88e54149638839"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/secondary-protocol.md",
+      "category": "manuscript",
+      "bytes": 1732,
+      "sha256": "27159d4c40bd377b59c350148e19c0d573c8a5dbe8cc078bbb0d5de731acc3d7"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/secondary.json",
+      "category": "manuscript-companion",
+      "bytes": 44252,
+      "sha256": "77aa915622d6fdb07eb8b59f619964bb581f6b26bfd35e01e870af006c7261c1"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/data/synthetic-controls.json",
+      "category": "manuscript-companion",
+      "bytes": 14446,
+      "sha256": "648f06d79e5048cd97a67ccad4f722be3ff13d78ad87896d7fe93ffffe7dd37b"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/export_markdown.py",
+      "category": "manuscript-companion",
+      "bytes": 1806,
+      "sha256": "b326c9e4b4e67b84cc74fa883dac58231625fb1f2c4c2cb026c85173d5084046"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/gpu_sampler.py",
+      "category": "manuscript-companion",
+      "bytes": 2575,
+      "sha256": "d95b312fa75c5c2d29018257cfd51c95fc852c00a3c58c67568ee01831034301"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/layout.py",
+      "category": "manuscript-companion",
+      "bytes": 5993,
+      "sha256": "023565e8c89b5b90f877cc11aa20bf17d45e256d710b28412e34daa8dd24b5e0"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/manuscript.py",
+      "category": "manuscript-companion",
+      "bytes": 31842,
+      "sha256": "27380fc9ebd0494eb8a3cabbab4c1dedefb558bc3eb1747464f2a0b385f97442"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/measure.py",
+      "category": "manuscript-companion",
+      "bytes": 2501,
+      "sha256": "467f85df57a13ad227d7b542352dcdd82411939b90618068e2fda88126a484ed"
+    },
+    {
+      "path": "papers/tuna9-four-arm-1.0/source/synthetic.py",
+      "category": "manuscript-companion",
+      "bytes": 3764,
+      "sha256": "951b387b13a35b1aa3b118b1ca11b8f6028f6e61708fb3b48818324eb4d71552"
+    },
+    {
       "path": "papers/tuna9-three-studies-1.0/LICENSE.md",
       "category": "manuscript",
       "bytes": 1658,
@@ -7248,6 +7458,90 @@
       "category": "manuscript-companion",
       "bytes": 19743,
       "sha256": "954d4118d9d44040f57e74ab8f8bbcdd2be753e628024e39062ef187191eb4d5"
+    },
+    {
+      "path": "papers/zchip-adaptive-workers-1.0/CITATION.bib",
+      "category": "manuscript-companion",
+      "bytes": 407,
+      "sha256": "a73cc01694529bdae979d74b49118efa36609671af87eb2eab2efe3f2afb1081"
+    },
+    {
+      "path": "papers/zchip-adaptive-workers-1.0/Manuscript.md",
+      "category": "manuscript",
+      "bytes": 36143,
+      "sha256": "f0e618cafbee9795a0dc01aafbc4605127bd3ec2fe1556dd47a8cc60f52e9c4b"
+    },
+    {
+      "path": "papers/zchip-adaptive-workers-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 5902,
+      "sha256": "117483098ddd4a79eca78d25a5f679db80ab39bdf3b52a637059311f645ac54a"
+    },
+    {
+      "path": "papers/zchip-adaptive-workers-1.0/REUSE.md",
+      "category": "manuscript",
+      "bytes": 1185,
+      "sha256": "95db0be32a8bdbf0c5357069439b2474f9d4294a3d0ffe5b896ce13fba17a83b"
+    },
+    {
+      "path": "papers/zchip-adaptive-workers-1.0/output/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 200,
+      "sha256": "68f0d60ac54e9b78e1269d07aeac6fdf1df01c219e0cd5188dd251e1399d628d"
+    },
+    {
+      "path": "papers/zchip-adaptive-workers-1.0/output/ZChip-Auto-replication-v1.0.zip",
+      "category": "manuscript-companion",
+      "bytes": 930571,
+      "sha256": "cd4a6bab92de3858dc753c6a3812149d5d38e5b2a675452776c0661e90f84e9a"
+    },
+    {
+      "path": "papers/zchip-adaptive-workers-1.0/output/pdf/ZChip-Auto-Adaptive-Workers.pdf",
+      "category": "manuscript-companion",
+      "bytes": 221062,
+      "sha256": "5d768c968ca5a62626cac303319b2f31019866bb9d2f17e330833d48dcd46fa1"
+    },
+    {
+      "path": "papers/zchip-zip-memory-1.0/CITATION.bib",
+      "category": "manuscript-companion",
+      "bytes": 465,
+      "sha256": "5d295c826a3a37980b5a2e24c8a45bda765dceeb6448efa4d0acab5bf3beb620"
+    },
+    {
+      "path": "papers/zchip-zip-memory-1.0/Manuscript.md",
+      "category": "manuscript",
+      "bytes": 34514,
+      "sha256": "9c723fdb17624f9705c11cfbe96395183c6938cceac04585446a85e31db3f496"
+    },
+    {
+      "path": "papers/zchip-zip-memory-1.0/README.md",
+      "category": "manuscript",
+      "bytes": 2502,
+      "sha256": "665b43a9a2ca22ce352a30b7d040470a7ac7e844fa8ec4a34d79c27991093a4e"
+    },
+    {
+      "path": "papers/zchip-zip-memory-1.0/REUSE.md",
+      "category": "manuscript",
+      "bytes": 1134,
+      "sha256": "a980152818a96b311888789526bc3c482b25d8115fbdd6e3905d113ac88d5040"
+    },
+    {
+      "path": "papers/zchip-zip-memory-1.0/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 526,
+      "sha256": "7221ce6de0f837cda00adec2fa520e3d41df13cbc5993732e9a8de6a01e81d95"
+    },
+    {
+      "path": "papers/zchip-zip-memory-1.0/output/ZChip-ZIP-replication-v1.0.zip",
+      "category": "manuscript-companion",
+      "bytes": 442833,
+      "sha256": "9f7feef83add09dea3b1d3accf5f2801f7adc69d4199f9a20984fb87d6bca571"
+    },
+    {
+      "path": "papers/zchip-zip-memory-1.0/output/pdf/ZChip-Auto-Verified-ZIP-Memory.pdf",
+      "category": "manuscript-companion",
+      "bytes": 218222,
+      "sha256": "01c4c85040a415d3e4444538a9cb7a621011be188c04b5b86ec1f3059ee366cb"
     },
     {
       "path": "papers/zero-boundary-algebra-formal-specification-1.0.md",

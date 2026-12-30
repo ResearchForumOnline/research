@@ -8,6 +8,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Memory reuse and scheduling in ZChip Auto · 30 December 2026
+
+[Read the paper](papers/zchip-zip-memory-1.0/output/pdf/ZChip-Auto-Verified-ZIP-Memory.pdf) · [Numerical data and scripts](papers/zchip-zip-memory-1.0/output/ZChip-ZIP-replication-v1.0.zip) · [Study guide](papers/zchip-zip-memory-1.0/) · [CC BY-NC 4.0](papers/zchip-zip-memory-1.0/REUSE.md)
+
+Two files selected before the final test used 34.07% and 35.48% less peak memory at the paired median with the revised writer. Both comparisons held the verification method fixed. All 234 ZIPs in the six-file series passed independent extraction and byte comparison. A separate repeat tested whether giving the archive lower priority helps other programs and how much longer a save takes.
+
 ## Adaptive worker selection in ZChip Auto · 29 December 2026
 
 [Read the 14-page preprint](papers/zchip-adaptive-workers-1.0/output/pdf/ZChip-Auto-Adaptive-Workers.pdf) · [Download the replication archive](papers/zchip-adaptive-workers-1.0/output/ZChip-Auto-replication-v1.0.zip) · [Study guide](papers/zchip-adaptive-workers-1.0/) · [CC BY-NC 4.0](papers/zchip-adaptive-workers-1.0/REUSE.md)
