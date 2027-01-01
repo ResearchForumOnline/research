@@ -8,7 +8,13 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
-## Two probes after the difference is known · 1 January 2027
+## Two probes after the difference is known · Version 1.1 · 1 January 2027
+
+[Expanded preprint](papers/v14-two-probes-1.1/V14-Two-Probes-v1.1.pdf) · [14 ZMath Code checks](papers/v14-two-probes-1.1/V14-Reproducibility-v1.1.zip) · [Study guide and licences](papers/v14-two-probes-1.1/)
+
+Theorem 8 shows that every balanced 32-word family under the V14 constraints has exactly two maximum completions. Both share the same 40-word core. The new applications use 36 labels for two-qubit Pauli measurement records and compare additive and product features on a finite classification task.
+
+## Two probes after the difference is known · Version 1.0 · 1 January 2027
 
 [Read the paper](papers/v14-two-probes-1.0/V14-Two-Probes.pdf) · [Run the checks](papers/v14-two-probes-1.0/V14-Reproducibility.zip) · [Study guide and licences](papers/v14-two-probes-1.0/)
 

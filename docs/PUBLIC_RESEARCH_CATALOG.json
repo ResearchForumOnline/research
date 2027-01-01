@@ -7,13 +7,13 @@
   "counts": {
     "archive-metadata": 2,
     "formatted-manuscript": 22,
-    "manuscript": 167,
-    "manuscript-companion": 449,
+    "manuscript": 168,
+    "manuscript-companion": 453,
     "public-data-or-metadata": 13,
     "reproducibility-artifact": 387,
     "source-ledger": 5
   },
-  "file_count": 1045,
+  "file_count": 1050,
   "files": [
     {
       "path": "artifacts/agent-zero-persona-fine-tunes-2026-12-22/AI-Person-Agent-Zero-and-Agent-Zero-Research-Paper-v2.md",
@@ -7325,6 +7325,36 @@
       "category": "manuscript-companion",
       "bytes": 346,
       "sha256": "1b1c83959bbfb407b141ed643bb99dbfe059dd2fa137916eb50cea6b482bce6e"
+    },
+    {
+      "path": "papers/v14-two-probes-1.1/README.md",
+      "category": "manuscript",
+      "bytes": 3763,
+      "sha256": "f80cb7475b869fc50637a1ad4312f7bd957d855484d2c5adee34c8ccb036de2b"
+    },
+    {
+      "path": "papers/v14-two-probes-1.1/SHA256SUMS.txt",
+      "category": "manuscript-companion",
+      "bytes": 185,
+      "sha256": "69b4aa51cc4999fb5d34a6d2d8b8207523cdeaa9c48848218dc27c5be504c257"
+    },
+    {
+      "path": "papers/v14-two-probes-1.1/V14-Reproducibility-v1.1.zip",
+      "category": "manuscript-companion",
+      "bytes": 1983553,
+      "sha256": "80c06f61a98bf908d8c99c95c90f8fc27b1c52dd0b33b78efca3b7cfc15a02d1"
+    },
+    {
+      "path": "papers/v14-two-probes-1.1/V14-Two-Probes-v1.1.pdf",
+      "category": "manuscript-companion",
+      "bytes": 432723,
+      "sha256": "56c8802da1aa12b64c63ef767ca2f67cce8b65370ed2f4740e50631331ba5b90"
+    },
+    {
+      "path": "papers/v14-two-probes-1.1/cite.bib",
+      "category": "manuscript-companion",
+      "bytes": 349,
+      "sha256": "c97641f04a9688c6c39fcfab85134d23f643453fe432cb19dcc53fbac036e1a0"
     },
     {
       "path": "papers/v14-verification-1.0/.gitattributes",
