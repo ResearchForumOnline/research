@@ -12,6 +12,8 @@ Preserved public research papers, mathematical specifications and reproducibilit
 
 [Read the paper](papers/v14-two-probes-1.0/V14-Two-Probes.pdf) · [Run the checks](papers/v14-two-probes-1.0/V14-Reproducibility.zip) · [Study guide and licences](papers/v14-two-probes-1.0/)
 
+Direct downloads · [V14-Two-Probes.pdf](https://github.com/ResearchForumOnline/research/raw/f0355e1e4986a3d7fddae92341c84f7048c333d0/papers/v14-two-probes-1.0/V14-Two-Probes.pdf) · [V14-Reproducibility.zip](https://github.com/ResearchForumOnline/research/raw/f0355e1e4986a3d7fddae92341c84f7048c333d0/papers/v14-two-probes-1.0/V14-Reproducibility.zip)
+
 Given the exact change mask, two reads of the old V14 word recover both direction scores even with five known erasures. Theorem 7 classifies the 44-word maximisers under the stated tag, distance and translation constraints. The AI-assisted preprint includes proofs and seven ZMath Code verifiers.
 
 ## Verifying V14 burst detection and the six-label minimum · 30 December 2026
