@@ -8,6 +8,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Two probes after the difference is known · 1 January 2027
+
+[Read the paper](papers/v14-two-probes-1.0/V14-Two-Probes.pdf) · [Run the checks](papers/v14-two-probes-1.0/V14-Reproducibility.zip) · [Study guide and licences](papers/v14-two-probes-1.0/)
+
+Given the exact change mask, two reads of the old V14 word recover both direction scores even with five known erasures. Theorem 7 classifies the 44-word maximisers under the stated tag, distance and translation constraints. The AI-assisted preprint includes proofs and seven ZMath Code verifiers.
+
 ## Verifying V14 burst detection and the six-label minimum · 30 December 2026
 
 [Read the paper](papers/v14-verification-1.0/V14-verification.pdf) · [Try the layouts](https://talktoai.org/research/v14-verification/) · [Run the checks](papers/v14-verification-1.0/V14-replication.zip) · [Study guide](papers/v14-verification-1.0/) · [CC BY-NC 4.0](papers/v14-verification-1.0/REUSE.md)
