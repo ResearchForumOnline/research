@@ -63,6 +63,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Preprint | Replication files | Archived version |
 | --- | --- | --- |
+| [Can an AI Agent Deliver the Work? Qwen3.5 and Gemma 4 on Physical-Engineering’s Last Exam](../papers/recheck-ple-1.0/Recheck-PLE.pdf) | [Reader and data](../papers/recheck-ple-1.0/) | 2027-01-01 · [10.5281/zenodo.25855316](https://doi.org/10.5281/zenodo.25855316) |
 | [SpectraMind Q · Ten GGUF models on 200 questions](../papers/spectramind-q-uncensored-gguf-2.0/) | [2,000 replies, answer keys and replay code](../artifacts/spectramind-q-uncensored-gguf-2.0/) | 21 December 2026 · [10.5281/zenodo.25502516](https://doi.org/10.5281/zenodo.25502516) |
 | [SpectraMind Q on Muse Glimmer 1.5 30B Uncensored](../papers/spectramind-q-uncensored-gguf-1.0/) | [Q2 to Q5 controls, 512 replies and replay code](../artifacts/spectramind-q-uncensored-gguf-1.0/) | 21 Dec 2026 · [10.5281/zenodo.25496189](https://doi.org/10.5281/zenodo.25496189) |
 | [Muse Q vs SpectraMind Q on Qwen4](../papers/muse-q-glimmer-qwen4-1.0/) | [Matched replies, verification code and Q4 control](../artifacts/muse-q-glimmer-qwen4-1.0/) | 19 Dec 2026 · [10.5281/zenodo.25402902](https://doi.org/10.5281/zenodo.25402902) |

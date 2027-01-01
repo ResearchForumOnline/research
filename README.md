@@ -8,6 +8,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Qwen3.5 and Gemma 4 on Physical-Engineering’s Last Exam · 1 January 2027
+
+[Research paper](papers/recheck-ple-1.0/Recheck-PLE.pdf) · [Offline reader and data](papers/recheck-ple-1.0/Recheck-Replication.zip) · [Study guide](papers/recheck-ple-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25855316)
+
+Can an engineering agent deliver a file a grader can actually use? Recheck traces 29 PLE development tasks and compares two model families on three of them. One report earned local partial credit even though it was plain text with a Word extension. The study includes a read-only format checker and a reproducible breakdown of time, tokens and delivery failures.
+
 ## Prefix recovery in V14 under erasures and burst constraints · 1 January 2027
 
 [Preprint](papers/v14-prefix-recovery-1.0/V14-Prefix-Recovery.pdf) · [Offline reader and verification scripts](papers/v14-prefix-recovery-1.0/V14-Replication.zip) · [Study guide](papers/v14-prefix-recovery-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25859343)

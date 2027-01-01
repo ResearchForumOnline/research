@@ -1,0 +1,1558 @@
+{
+  "ledger_rows": 42,
+  "qwen": {
+    "tasks": 29,
+    "measured": 26,
+    "usable": 5,
+    "files": 4,
+    "messages": 4,
+    "partial": 0,
+    "score_sum": 0.483871,
+    "zero_filled": 0.016685206896551723,
+    "conditional_mean": 0.0967742,
+    "status": {
+      "No usable submission": 21,
+      "Usable, zero credit": 4,
+      "Positive credit": 1,
+      "Unmeasured": 3
+    },
+    "metrics": {
+      "agent_seconds": {
+        "n": 26,
+        "total": 11725.0,
+        "median": 343.0,
+        "low": 127.0,
+        "high": 834.0
+      },
+      "input": {
+        "n": 24,
+        "total": 196056,
+        "median": 6758.5,
+        "low": 1980,
+        "high": 31028
+      },
+      "cache": {
+        "n": 24,
+        "total": 89598,
+        "median": 3247.0,
+        "low": 0,
+        "high": 21199
+      },
+      "new_input": {
+        "n": 24,
+        "total": 106458,
+        "median": 3726.5,
+        "low": 1372,
+        "high": 17125
+      },
+      "output": {
+        "n": 24,
+        "total": 9554,
+        "median": 184.0,
+        "low": 43,
+        "high": 1798
+      },
+      "bash": {
+        "n": 26,
+        "total": 53,
+        "median": 1.0,
+        "low": 0,
+        "high": 8
+      },
+      "read": {
+        "n": 26,
+        "total": 32,
+        "median": 1.0,
+        "low": 0,
+        "high": 7
+      },
+      "write_edit": {
+        "n": 26,
+        "total": 7,
+        "median": 0.0,
+        "low": 0,
+        "high": 3
+      },
+      "solve_calls": {
+        "n": 26,
+        "total": 93,
+        "median": 3.0,
+        "low": 0,
+        "high": 11
+      },
+      "model_errors": {
+        "n": 26,
+        "total": 9,
+        "median": 0.0,
+        "low": 0,
+        "high": 7
+      },
+      "pip_installs": {
+        "n": 26,
+        "total": 0,
+        "median": 0.0,
+        "low": 0,
+        "high": 0
+      }
+    }
+  },
+  "matched_qwen": {
+    "tasks": 3,
+    "measured": 3,
+    "usable": 0,
+    "files": 0,
+    "messages": 0,
+    "partial": 0,
+    "score_sum": 0.0,
+    "zero_filled": 0.0,
+    "conditional_mean": null,
+    "status": {
+      "No usable submission": 3
+    },
+    "metrics": {
+      "agent_seconds": {
+        "n": 3,
+        "total": 1028.0,
+        "median": 343.0,
+        "low": 342.0,
+        "high": 343.0
+      },
+      "input": {
+        "n": 3,
+        "total": 25165,
+        "median": 8418,
+        "low": 7269,
+        "high": 9478
+      },
+      "cache": {
+        "n": 3,
+        "total": 15493,
+        "median": 5087,
+        "low": 4269,
+        "high": 6137
+      },
+      "new_input": {
+        "n": 3,
+        "total": 9672,
+        "median": 2281,
+        "low": 2182,
+        "high": 5209
+      },
+      "output": {
+        "n": 3,
+        "total": 670,
+        "median": 200,
+        "low": 168,
+        "high": 302
+      },
+      "bash": {
+        "n": 3,
+        "total": 7,
+        "median": 2,
+        "low": 2,
+        "high": 3
+      },
+      "read": {
+        "n": 3,
+        "total": 4,
+        "median": 1,
+        "low": 0,
+        "high": 3
+      },
+      "write_edit": {
+        "n": 3,
+        "total": 0,
+        "median": 0,
+        "low": 0,
+        "high": 0
+      },
+      "solve_calls": {
+        "n": 3,
+        "total": 11,
+        "median": 3,
+        "low": 3,
+        "high": 5
+      },
+      "model_errors": {
+        "n": 3,
+        "total": 0,
+        "median": 0,
+        "low": 0,
+        "high": 0
+      },
+      "pip_installs": {
+        "n": 3,
+        "total": 0,
+        "median": 0,
+        "low": 0,
+        "high": 0
+      }
+    }
+  },
+  "matched_gemma": {
+    "tasks": 3,
+    "measured": 3,
+    "usable": 0,
+    "files": 0,
+    "messages": 0,
+    "partial": 0,
+    "score_sum": 0.0,
+    "zero_filled": 0.0,
+    "conditional_mean": null,
+    "status": {
+      "No usable submission": 3
+    },
+    "metrics": {
+      "agent_seconds": {
+        "n": 3,
+        "total": 1027.0,
+        "median": 342.0,
+        "low": 342.0,
+        "high": 343.0
+      },
+      "input": {
+        "n": 3,
+        "total": 37725,
+        "median": 14135,
+        "low": 8455,
+        "high": 15135
+      },
+      "cache": {
+        "n": 3,
+        "total": 23913,
+        "median": 8941,
+        "low": 6019,
+        "high": 8953
+      },
+      "new_input": {
+        "n": 3,
+        "total": 13812,
+        "median": 5182,
+        "low": 2436,
+        "high": 6194
+      },
+      "output": {
+        "n": 3,
+        "total": 5053,
+        "median": 1303,
+        "low": 1210,
+        "high": 2540
+      },
+      "bash": {
+        "n": 3,
+        "total": 4,
+        "median": 1,
+        "low": 1,
+        "high": 2
+      },
+      "read": {
+        "n": 3,
+        "total": 5,
+        "median": 2,
+        "low": 1,
+        "high": 2
+      },
+      "write_edit": {
+        "n": 3,
+        "total": 3,
+        "median": 0,
+        "low": 0,
+        "high": 3
+      },
+      "solve_calls": {
+        "n": 3,
+        "total": 12,
+        "median": 3,
+        "low": 3,
+        "high": 6
+      },
+      "model_errors": {
+        "n": 3,
+        "total": 0,
+        "median": 0,
+        "low": 0,
+        "high": 0
+      },
+      "pip_installs": {
+        "n": 3,
+        "total": 0,
+        "median": 0,
+        "low": 0,
+        "high": 0
+      }
+    }
+  },
+  "Domain": {
+    "Civil engineering": {
+      "tasks": 9,
+      "measured": 9,
+      "usable": 3,
+      "files": 2,
+      "messages": 3,
+      "partial": 0,
+      "score_sum": 0.483871,
+      "zero_filled": 0.05376344444444445,
+      "conditional_mean": 0.16129033333333334,
+      "status": {
+        "No usable submission": 6,
+        "Usable, zero credit": 2,
+        "Positive credit": 1
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 9,
+          "total": 4082.0,
+          "median": 413.0,
+          "low": 127.0,
+          "high": 825.0
+        },
+        "input": {
+          "n": 8,
+          "total": 74240,
+          "median": 5162.0,
+          "low": 1980,
+          "high": 31028
+        },
+        "cache": {
+          "n": 8,
+          "total": 37854,
+          "median": 1354.0,
+          "low": 0,
+          "high": 21199
+        },
+        "new_input": {
+          "n": 8,
+          "total": 36386,
+          "median": 4087.5,
+          "low": 1372,
+          "high": 9829
+        },
+        "output": {
+          "n": 8,
+          "total": 5497,
+          "median": 716.0,
+          "low": 83,
+          "high": 1798
+        },
+        "bash": {
+          "n": 9,
+          "total": 21,
+          "median": 1,
+          "low": 0,
+          "high": 8
+        },
+        "read": {
+          "n": 9,
+          "total": 15,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "write_edit": {
+          "n": 9,
+          "total": 6,
+          "median": 0,
+          "low": 0,
+          "high": 3
+        },
+        "solve_calls": {
+          "n": 9,
+          "total": 43,
+          "median": 4,
+          "low": 0,
+          "high": 11
+        },
+        "model_errors": {
+          "n": 9,
+          "total": 8,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "pip_installs": {
+          "n": 9,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "Electrical engineering": {
+      "tasks": 9,
+      "measured": 6,
+      "usable": 2,
+      "files": 2,
+      "messages": 0,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": 0.0,
+      "status": {
+        "No usable submission": 4,
+        "Usable, zero credit": 2,
+        "Unmeasured": 3
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 6,
+          "total": 3519.0,
+          "median": 583.5,
+          "low": 342.0,
+          "high": 834.0
+        },
+        "input": {
+          "n": 5,
+          "total": 48093,
+          "median": 7169,
+          "low": 3745,
+          "high": 21798
+        },
+        "cache": {
+          "n": 5,
+          "total": 17107,
+          "median": 3384,
+          "low": 608,
+          "high": 5332
+        },
+        "new_input": {
+          "n": 5,
+          "total": 30986,
+          "median": 3701,
+          "low": 3137,
+          "high": 17125
+        },
+        "output": {
+          "n": 5,
+          "total": 935,
+          "median": 142,
+          "low": 43,
+          "high": 456
+        },
+        "bash": {
+          "n": 6,
+          "total": 11,
+          "median": 1.0,
+          "low": 0,
+          "high": 8
+        },
+        "read": {
+          "n": 6,
+          "total": 4,
+          "median": 1.0,
+          "low": 0,
+          "high": 1
+        },
+        "write_edit": {
+          "n": 6,
+          "total": 1,
+          "median": 0.0,
+          "low": 0,
+          "high": 1
+        },
+        "solve_calls": {
+          "n": 6,
+          "total": 16,
+          "median": 2.0,
+          "low": 0,
+          "high": 8
+        },
+        "model_errors": {
+          "n": 6,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        },
+        "pip_installs": {
+          "n": 6,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "Mechanical engineering": {
+      "tasks": 7,
+      "measured": 7,
+      "usable": 0,
+      "files": 0,
+      "messages": 0,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": null,
+      "status": {
+        "No usable submission": 7
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 7,
+          "total": 2703.0,
+          "median": 343.0,
+          "low": 165.0,
+          "high": 825.0
+        },
+        "input": {
+          "n": 7,
+          "total": 48229,
+          "median": 7269,
+          "low": 4145,
+          "high": 8941
+        },
+        "cache": {
+          "n": 7,
+          "total": 25643,
+          "median": 4769,
+          "low": 608,
+          "high": 6347
+        },
+        "new_input": {
+          "n": 7,
+          "total": 22586,
+          "median": 2594,
+          "low": 2182,
+          "high": 5710
+        },
+        "output": {
+          "n": 7,
+          "total": 1318,
+          "median": 168,
+          "low": 68,
+          "high": 394
+        },
+        "bash": {
+          "n": 7,
+          "total": 14,
+          "median": 2,
+          "low": 0,
+          "high": 5
+        },
+        "read": {
+          "n": 7,
+          "total": 8,
+          "median": 1,
+          "low": 0,
+          "high": 3
+        },
+        "write_edit": {
+          "n": 7,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        },
+        "solve_calls": {
+          "n": 7,
+          "total": 22,
+          "median": 3,
+          "low": 1,
+          "high": 7
+        },
+        "model_errors": {
+          "n": 7,
+          "total": 1,
+          "median": 0,
+          "low": 0,
+          "high": 1
+        },
+        "pip_installs": {
+          "n": 7,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "Structural engineering": {
+      "tasks": 4,
+      "measured": 4,
+      "usable": 0,
+      "files": 0,
+      "messages": 1,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": null,
+      "status": {
+        "No usable submission": 4
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 4,
+          "total": 1421.0,
+          "median": 343.5,
+          "low": 343.0,
+          "high": 391.0
+        },
+        "input": {
+          "n": 4,
+          "total": 25494,
+          "median": 6116.0,
+          "low": 3784,
+          "high": 9478
+        },
+        "cache": {
+          "n": 4,
+          "total": 8994,
+          "median": 2362.5,
+          "low": 0,
+          "high": 4269
+        },
+        "new_input": {
+          "n": 4,
+          "total": 16500,
+          "median": 4259.0,
+          "low": 2773,
+          "high": 5209
+        },
+        "output": {
+          "n": 4,
+          "total": 1804,
+          "median": 305.0,
+          "low": 130,
+          "high": 1064
+        },
+        "bash": {
+          "n": 4,
+          "total": 7,
+          "median": 1.5,
+          "low": 0,
+          "high": 4
+        },
+        "read": {
+          "n": 4,
+          "total": 5,
+          "median": 1.0,
+          "low": 0,
+          "high": 3
+        },
+        "write_edit": {
+          "n": 4,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        },
+        "solve_calls": {
+          "n": 4,
+          "total": 12,
+          "median": 3.5,
+          "low": 0,
+          "high": 5
+        },
+        "model_errors": {
+          "n": 4,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        },
+        "pip_installs": {
+          "n": 4,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "Scoring": {
+    "checks": {
+      "tasks": 12,
+      "measured": 12,
+      "usable": 0,
+      "files": 0,
+      "messages": 0,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": null,
+      "status": {
+        "No usable submission": 12
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 12,
+          "total": 4113.0,
+          "median": 343.0,
+          "low": 342.0,
+          "high": 344.0
+        },
+        "input": {
+          "n": 12,
+          "total": 72528,
+          "median": 6333.0,
+          "low": 1980,
+          "high": 9478
+        },
+        "cache": {
+          "n": 12,
+          "total": 31415,
+          "median": 2060.5,
+          "low": 608,
+          "high": 6347
+        },
+        "new_input": {
+          "n": 12,
+          "total": 41113,
+          "median": 3348.5,
+          "low": 1372,
+          "high": 5710
+        },
+        "output": {
+          "n": 12,
+          "total": 1718,
+          "median": 128.0,
+          "low": 43,
+          "high": 308
+        },
+        "bash": {
+          "n": 12,
+          "total": 15,
+          "median": 1.0,
+          "low": 0,
+          "high": 4
+        },
+        "read": {
+          "n": 12,
+          "total": 16,
+          "median": 1.0,
+          "low": 0,
+          "high": 4
+        },
+        "write_edit": {
+          "n": 12,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        },
+        "solve_calls": {
+          "n": 12,
+          "total": 31,
+          "median": 2.0,
+          "low": 1,
+          "high": 5
+        },
+        "model_errors": {
+          "n": 12,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        },
+        "pip_installs": {
+          "n": 12,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "checks-judge": {
+      "tasks": 3,
+      "measured": 3,
+      "usable": 1,
+      "files": 1,
+      "messages": 2,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": 0.0,
+      "status": {
+        "No usable submission": 2,
+        "Usable, zero credit": 1
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 3,
+          "total": 1628.0,
+          "median": 413.0,
+          "low": 391.0,
+          "high": 824.0
+        },
+        "input": {
+          "n": 3,
+          "total": 31504,
+          "median": 4940,
+          "low": 4766,
+          "high": 21798
+        },
+        "cache": {
+          "n": 3,
+          "total": 4673,
+          "median": 0,
+          "low": 0,
+          "high": 4673
+        },
+        "new_input": {
+          "n": 3,
+          "total": 26831,
+          "median": 4940,
+          "low": 4766,
+          "high": 17125
+        },
+        "output": {
+          "n": 3,
+          "total": 2343,
+          "median": 1064,
+          "low": 142,
+          "high": 1137
+        },
+        "bash": {
+          "n": 3,
+          "total": 1,
+          "median": 0,
+          "low": 0,
+          "high": 1
+        },
+        "read": {
+          "n": 3,
+          "total": 1,
+          "median": 0,
+          "low": 0,
+          "high": 1
+        },
+        "write_edit": {
+          "n": 3,
+          "total": 1,
+          "median": 0,
+          "low": 0,
+          "high": 1
+        },
+        "solve_calls": {
+          "n": 3,
+          "total": 3,
+          "median": 0,
+          "low": 0,
+          "high": 3
+        },
+        "model_errors": {
+          "n": 3,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        },
+        "pip_installs": {
+          "n": 3,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "rubric": {
+      "tasks": 14,
+      "measured": 11,
+      "usable": 4,
+      "files": 3,
+      "messages": 2,
+      "partial": 0,
+      "score_sum": 0.483871,
+      "zero_filled": 0.034562214285714286,
+      "conditional_mean": 0.12096775,
+      "status": {
+        "No usable submission": 7,
+        "Usable, zero credit": 3,
+        "Positive credit": 1,
+        "Unmeasured": 3
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 11,
+          "total": 5984.0,
+          "median": 494.0,
+          "low": 127.0,
+          "high": 834.0
+        },
+        "input": {
+          "n": 9,
+          "total": 92024,
+          "median": 8668,
+          "low": 3415,
+          "high": 31028
+        },
+        "cache": {
+          "n": 9,
+          "total": 53510,
+          "median": 4769,
+          "low": 1012,
+          "high": 21199
+        },
+        "new_input": {
+          "n": 9,
+          "total": 38514,
+          "median": 3701,
+          "low": 1719,
+          "high": 9829
+        },
+        "output": {
+          "n": 9,
+          "total": 5493,
+          "median": 456,
+          "low": 134,
+          "high": 1798
+        },
+        "bash": {
+          "n": 11,
+          "total": 37,
+          "median": 3,
+          "low": 0,
+          "high": 8
+        },
+        "read": {
+          "n": 11,
+          "total": 15,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "write_edit": {
+          "n": 11,
+          "total": 6,
+          "median": 0,
+          "low": 0,
+          "high": 3
+        },
+        "solve_calls": {
+          "n": 11,
+          "total": 59,
+          "median": 4,
+          "low": 0,
+          "high": 11
+        },
+        "model_errors": {
+          "n": 11,
+          "total": 9,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "pip_installs": {
+          "n": 11,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "Reads final message": {
+    "false": {
+      "tasks": 15,
+      "measured": 15,
+      "usable": 1,
+      "files": 1,
+      "messages": 2,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": 0.0,
+      "status": {
+        "No usable submission": 14,
+        "Usable, zero credit": 1
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 15,
+          "total": 5741.0,
+          "median": 343.0,
+          "low": 342.0,
+          "high": 824.0
+        },
+        "input": {
+          "n": 15,
+          "total": 104032,
+          "median": 6318,
+          "low": 1980,
+          "high": 21798
+        },
+        "cache": {
+          "n": 15,
+          "total": 36088,
+          "median": 1011,
+          "low": 0,
+          "high": 6347
+        },
+        "new_input": {
+          "n": 15,
+          "total": 67944,
+          "median": 3752,
+          "low": 1372,
+          "high": 17125
+        },
+        "output": {
+          "n": 15,
+          "total": 4061,
+          "median": 142,
+          "low": 43,
+          "high": 1137
+        },
+        "bash": {
+          "n": 15,
+          "total": 16,
+          "median": 1,
+          "low": 0,
+          "high": 4
+        },
+        "read": {
+          "n": 15,
+          "total": 17,
+          "median": 1,
+          "low": 0,
+          "high": 4
+        },
+        "write_edit": {
+          "n": 15,
+          "total": 1,
+          "median": 0,
+          "low": 0,
+          "high": 1
+        },
+        "solve_calls": {
+          "n": 15,
+          "total": 34,
+          "median": 2,
+          "low": 0,
+          "high": 5
+        },
+        "model_errors": {
+          "n": 15,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        },
+        "pip_installs": {
+          "n": 15,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "true": {
+      "tasks": 14,
+      "measured": 11,
+      "usable": 4,
+      "files": 3,
+      "messages": 2,
+      "partial": 0,
+      "score_sum": 0.483871,
+      "zero_filled": 0.034562214285714286,
+      "conditional_mean": 0.12096775,
+      "status": {
+        "No usable submission": 7,
+        "Usable, zero credit": 3,
+        "Positive credit": 1,
+        "Unmeasured": 3
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 11,
+          "total": 5984.0,
+          "median": 494.0,
+          "low": 127.0,
+          "high": 834.0
+        },
+        "input": {
+          "n": 9,
+          "total": 92024,
+          "median": 8668,
+          "low": 3415,
+          "high": 31028
+        },
+        "cache": {
+          "n": 9,
+          "total": 53510,
+          "median": 4769,
+          "low": 1012,
+          "high": 21199
+        },
+        "new_input": {
+          "n": 9,
+          "total": 38514,
+          "median": 3701,
+          "low": 1719,
+          "high": 9829
+        },
+        "output": {
+          "n": 9,
+          "total": 5493,
+          "median": 456,
+          "low": 134,
+          "high": 1798
+        },
+        "bash": {
+          "n": 11,
+          "total": 37,
+          "median": 3,
+          "low": 0,
+          "high": 8
+        },
+        "read": {
+          "n": 11,
+          "total": 15,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "write_edit": {
+          "n": 11,
+          "total": 6,
+          "median": 0,
+          "low": 0,
+          "high": 3
+        },
+        "solve_calls": {
+          "n": 11,
+          "total": 59,
+          "median": 4,
+          "low": 0,
+          "high": 11
+        },
+        "model_errors": {
+          "n": 11,
+          "total": 9,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "pip_installs": {
+          "n": 11,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "Application environment": {
+    "No": {
+      "tasks": 17,
+      "measured": 17,
+      "usable": 2,
+      "files": 2,
+      "messages": 3,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": 0.0,
+      "status": {
+        "No usable submission": 15,
+        "Usable, zero credit": 2
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 17,
+          "total": 6382.0,
+          "median": 343.0,
+          "low": 298.0,
+          "high": 824.0
+        },
+        "input": {
+          "n": 17,
+          "total": 116685,
+          "median": 6318,
+          "low": 1980,
+          "high": 21798
+        },
+        "cache": {
+          "n": 17,
+          "total": 42187,
+          "median": 1012,
+          "low": 0,
+          "high": 6347
+        },
+        "new_input": {
+          "n": 17,
+          "total": 74498,
+          "median": 3752,
+          "low": 1372,
+          "high": 17125
+        },
+        "output": {
+          "n": 17,
+          "total": 5043,
+          "median": 145,
+          "low": 43,
+          "high": 1137
+        },
+        "bash": {
+          "n": 17,
+          "total": 21,
+          "median": 1,
+          "low": 0,
+          "high": 4
+        },
+        "read": {
+          "n": 17,
+          "total": 18,
+          "median": 1,
+          "low": 0,
+          "high": 4
+        },
+        "write_edit": {
+          "n": 17,
+          "total": 2,
+          "median": 0,
+          "low": 0,
+          "high": 1
+        },
+        "solve_calls": {
+          "n": 17,
+          "total": 41,
+          "median": 2,
+          "low": 0,
+          "high": 5
+        },
+        "model_errors": {
+          "n": 17,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        },
+        "pip_installs": {
+          "n": 17,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "Yes": {
+      "tasks": 12,
+      "measured": 9,
+      "usable": 3,
+      "files": 2,
+      "messages": 1,
+      "partial": 0,
+      "score_sum": 0.483871,
+      "zero_filled": 0.040322583333333335,
+      "conditional_mean": 0.16129033333333334,
+      "status": {
+        "No usable submission": 6,
+        "Positive credit": 1,
+        "Usable, zero credit": 2,
+        "Unmeasured": 3
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 9,
+          "total": 5343.0,
+          "median": 824.0,
+          "low": 127.0,
+          "high": 834.0
+        },
+        "input": {
+          "n": 7,
+          "total": 79371,
+          "median": 9033,
+          "low": 3415,
+          "high": 31028
+        },
+        "cache": {
+          "n": 7,
+          "total": 47411,
+          "median": 4769,
+          "low": 1684,
+          "high": 21199
+        },
+        "new_input": {
+          "n": 7,
+          "total": 31960,
+          "median": 3701,
+          "low": 1719,
+          "high": 9829
+        },
+        "output": {
+          "n": 7,
+          "total": 4511,
+          "median": 456,
+          "low": 134,
+          "high": 1798
+        },
+        "bash": {
+          "n": 9,
+          "total": 32,
+          "median": 4,
+          "low": 0,
+          "high": 8
+        },
+        "read": {
+          "n": 9,
+          "total": 14,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "write_edit": {
+          "n": 9,
+          "total": 5,
+          "median": 0,
+          "low": 0,
+          "high": 3
+        },
+        "solve_calls": {
+          "n": 9,
+          "total": 52,
+          "median": 7,
+          "low": 0,
+          "high": 11
+        },
+        "model_errors": {
+          "n": 9,
+          "total": 9,
+          "median": 0,
+          "low": 0,
+          "high": 7
+        },
+        "pip_installs": {
+          "n": 9,
+          "total": 0,
+          "median": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "qwen_by_controller": {
+    "360": {
+      "tasks": 14,
+      "measured": 14,
+      "usable": 1,
+      "files": 1,
+      "messages": 1,
+      "partial": 0,
+      "score_sum": 0.0,
+      "zero_filled": 0.0,
+      "conditional_mean": 0.0,
+      "status": {
+        "No usable submission": 13,
+        "Usable, zero credit": 1
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 14,
+          "total": 4754.0,
+          "median": 343.0,
+          "low": 298.0,
+          "high": 344.0
+        },
+        "input": {
+          "n": 14,
+          "total": 85181,
+          "median": 6333.0,
+          "low": 1980,
+          "high": 9478
+        },
+        "cache": {
+          "n": 14,
+          "total": 37514,
+          "median": 2061.0,
+          "low": 608,
+          "high": 6347
+        },
+        "new_input": {
+          "n": 14,
+          "total": 47667,
+          "median": 3348.5,
+          "low": 1372,
+          "high": 5710
+        },
+        "output": {
+          "n": 14,
+          "total": 2700,
+          "median": 137.5,
+          "low": 43,
+          "high": 782
+        },
+        "bash": {
+          "n": 14,
+          "total": 20,
+          "median": 1.0,
+          "low": 0,
+          "high": 4
+        },
+        "read": {
+          "n": 14,
+          "total": 17,
+          "median": 1.0,
+          "low": 0,
+          "high": 4
+        },
+        "write_edit": {
+          "n": 14,
+          "total": 1,
+          "median": 0.0,
+          "low": 0,
+          "high": 1
+        },
+        "solve_calls": {
+          "n": 14,
+          "total": 38,
+          "median": 2.5,
+          "low": 1,
+          "high": 5
+        },
+        "model_errors": {
+          "n": 14,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        },
+        "pip_installs": {
+          "n": 14,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "840": {
+      "tasks": 15,
+      "measured": 12,
+      "usable": 4,
+      "files": 3,
+      "messages": 3,
+      "partial": 0,
+      "score_sum": 0.483871,
+      "zero_filled": 0.03225806666666667,
+      "conditional_mean": 0.12096775,
+      "status": {
+        "No usable submission": 8,
+        "Usable, zero credit": 3,
+        "Positive credit": 1,
+        "Unmeasured": 3
+      },
+      "metrics": {
+        "agent_seconds": {
+          "n": 12,
+          "total": 6971.0,
+          "median": 659.0,
+          "low": 127.0,
+          "high": 834.0
+        },
+        "input": {
+          "n": 10,
+          "total": 110875,
+          "median": 8850.5,
+          "low": 3415,
+          "high": 31028
+        },
+        "cache": {
+          "n": 10,
+          "total": 52084,
+          "median": 4238.5,
+          "low": 0,
+          "high": 21199
+        },
+        "new_input": {
+          "n": 10,
+          "total": 58791,
+          "median": 4332.5,
+          "low": 1719,
+          "high": 17125
+        },
+        "output": {
+          "n": 10,
+          "total": 6854,
+          "median": 553.0,
+          "low": 134,
+          "high": 1798
+        },
+        "bash": {
+          "n": 12,
+          "total": 33,
+          "median": 1.0,
+          "low": 0,
+          "high": 8
+        },
+        "read": {
+          "n": 12,
+          "total": 15,
+          "median": 0.0,
+          "low": 0,
+          "high": 7
+        },
+        "write_edit": {
+          "n": 12,
+          "total": 6,
+          "median": 0.0,
+          "low": 0,
+          "high": 3
+        },
+        "solve_calls": {
+          "n": 12,
+          "total": 55,
+          "median": 3.5,
+          "low": 0,
+          "high": 11
+        },
+        "model_errors": {
+          "n": 12,
+          "total": 9,
+          "median": 0.0,
+          "low": 0,
+          "high": 7
+        },
+        "pip_installs": {
+          "n": 12,
+          "total": 0,
+          "median": 0.0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "retries_and_unmeasured": [
+    22,
+    31,
+    32
+  ],
+  "pilot_records": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "unmeasured": [
+    4,
+    5,
+    22,
+    31,
+    32,
+    40,
+    41,
+    42
+  ],
+  "unmeasured_tasks": [
+    "pre-application-capacity-response",
+    "permission-to-operate-memo",
+    "backfeed-energization-reply"
+  ],
+  "possible_mean": [
+    0.016685206896551723,
+    0.1201334827586207
+  ],
+  "suite_seconds": 17640
+}
