@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V14 · Extension explorer</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112f40;--teal:#00685e;--mid:#426173;--line:#c9dada;--white:#fff;--pale:#e3f4ef;--bad:#8d3b1a}
+body{margin:0;color:var(--ink);background:#f4f8f7;font:16px/1.52 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:30px 24px 42px}
+header{display:flex;gap:22px;align-items:center;justify-content:space-between;margin-bottom:16px}
+h1,h2{font:normal 2.6rem/1.18 Georgia,serif;letter-spacing:-.035em;margin:5px 0 12px}
+h2{font-size:1.55rem;letter-spacing:-.02em}
+p{margin:6px 0 11px}
+small,.help,footer{color:var(--mid);font-size:.87rem}
+mark{background:none;color:var(--teal);font-weight:bold;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem}
+.emblem{width:88px;height:auto;flex-shrink:0}
+section,details{background:white;padding:21px 24px;border:1px solid var(--line);border-radius:13px;margin:12px 0}
+details{padding:15px 22px}
+section>*:last-child{margin-bottom:0}
+summary{cursor:pointer;color:var(--teal);font-weight:600}
+ .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grow,select{flex:1;min-width:0}
+input,select,button{font:inherit;font-size:.94rem;padding:.57rem .85rem;border:1px solid #92adaa;color:inherit;border-radius:7px;background:white}
+input{font-family:Consolas,monospace;width:100%;font-size:1rem}
+button{cursor:pointer;font-weight:600;transition:background .12s}
+button:hover,button:focus-visible{background:var(--pale)}
+button.main{background:var(--teal);color:white;border-color:var(--teal)}
+button.main:hover{background:#07564c}
+button:disabled{opacity:.45;cursor:default}
+button.on{background:var(--pale);border-color:var(--teal);color:var(--teal)}
+:focus-visible{outline:3px solid #bc6615;outline-offset:2px}
+label{font-weight:600;font-size:.95rem}
+#original button{font-size: .86rem; padding: .35rem .65rem}
+#original{gap:6px}
+#entry{margin-top:14px}
+#err,.warning{color:var(--bad);font-weight:600}
+#err:empty{display:none}
+#metrics{display:grid;grid-template-columns:repeat(4,1fr);border-radius:12px;background:var(--ink);color:white;overflow:hidden}
+#metrics div{padding:16px 19px 20px}
+#metrics div:last-child{background:var(--teal)}
+#metrics strong{display:block;font:normal clamp(1.65rem,3.2vw,2.18rem) Georgia,serif;margin-top:4px}
+#metrics span{color:#d9eee9;font-size:.86rem}
+.cols{display:grid;grid-template-columns:1.05fr 1fr;gap:14px}
+.cols>section{min-width:0;display:flex;flex-direction:column;margin-bottom:0}
+#choices .choice{padding:12px 0;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;justify-content:space-between}
+.choice small{display:block}
+#actions{margin-top:14px}
+.kicker{margin-top:12px}
+#story{border-left:4px solid var(--teal);background:var(--pale);padding:11px 14px;font-size:.95rem;margin:12px 0 0}
+#story.bad{border-left-color:var(--bad);background:#fff1e9}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:.9rem}
+th,td{padding:6px 5px;border-bottom:1px solid #dfe9e7}
+th{color:var(--mid);font-weight:600}
+td:first-child,th:first-child{text-align:left}
+#chart td:nth-child(2){width:48%;background:linear-gradient(to right,#ddf2ea var(--pct),transparent var(--pct))}
+#chart tr:last-child{color:var(--teal);font-weight:bold}
+.gap{margin-top:14px}
+.scroll{overflow:auto;max-height:375px;margin-top:10px}
+.scroll th{background:white;position:sticky;top:0}
+.scroll td{white-space:nowrap}
+code{font:normal .94rem Consolas,monospace}
+#words code{white-space:nowrap}
+footer{margin-top:22px}
+@media(max-width:760px){
+main{padding:16px 12px}section,details{padding:16px}
+h1{font-size:2rem}.cols{grid-template-columns:minmax(0,1fr);gap:0}
+#metrics{grid-template-columns:repeat(2,1fr)}#metrics div{padding:13px}
+.emblem{display:none}.row>label{width:100%}
+.row>#reps{flex-basis:100%}.row>select{flex-basis:100%}.row{gap:7px}
+}
+</style></head><body><main>
+<header><div><mark>V14 &nbsp; / &nbsp; 29 states</mark>
+<h1>Which choices keep 44 in reach?</h1>
+<p>Start with whole groups of four words. Test the next move or build the largest possible extension.</p></div>
+<svg class="emblem" viewBox="0 0 90 90" aria-hidden="true"><path fill="#c7e1df" d="M0 0h26v26H0zM32 0h26v26H32zM64 0h26v26H64zM0 32h26v26H0zM32 32h26v26H32zM64 32h26v26H64zM0 64h26v26H0zM32 64h26v26H32zM64 64h26v26H64z"/><path fill="#00685e" d="M0 0h26v26H0zM32 32h26v26H32zM64 64h26v26H64z"/></svg></header>
+<section>
+<div class="row"><label for="preset">Try a start</label><select id="preset"></select><button id="clear">Clear</button><button id="undo">Undo</button></div>
+<p class="help gap">Toggle the eight groups in the original 32-word table. A filled button means the group is included.</p>
+<div class="row" id="original"></div>
+<form id="entry"><label for="reps">One decimal word per group</label><div class="row"><input class="grow" id="reps" aria-describedby="instructions" autocomplete="off" spellcheck="false"><button class="main" type="submit">Check start</button></div></form>
+<p id="instructions" class="help">Separate words by spaces or commas. Any of the four members identifies its group. Clear the field for an empty start.</p><p id="err" role="alert"></p></section>
+<div id="results" aria-live="polite"><div id="metrics"></div><div id="story"></div></div>
+<div class="cols"><section><h2>Choose the next group</h2>
+<p id="hint" class="help"></p><div id="choices"></div>
+<div class="row" id="actions"><button class="main" id="go">Finish greedily</button><button id="random">Random step</button></div>
+<p class="help gap" id="odds"></p></section>
+<section><h2>Supersets at each size</h2><p class="help">Each distinct set is counted once. Terminal sets have no legal additions. Bar lengths use a logarithmic scale.</p>
+<table id="chart"></table></section></div>
+<details><summary id="listtitle">All legal next groups</summary><div class="scroll" id="list"></div></details>
+<details><summary>Inspect the selected 14-bit words</summary><p class="help">The table uses the tag-01 representative below 8,192. Each group is generated by XOR with M = 0x3ffc and Q = 0x1717.</p><div class="scroll" id="words"></div></details>
+<details><summary>How the calculation works</summary>
+<p>Count the selected groups k and the legal additions d. The resulting pair identifies one of 29 states. The calculator checks distances in the original bit positions and verifies the list of child degrees against the embedded transition table. The number of supersets with j extra groups equals the sum of the corresponding counts with j − 1 extras over all legal children, divided by j.</p>
+<p>A largest-degree choice leaves the most legal additions. In this model it maximizes the remaining number of supersets at every target size. Repeating this choice reaches the largest attainable size from the current start. Ties are resolved by the smallest representative here. To try any other tie, use the full additions list.</p>
+<p>A core is a balanced 40-word set. Every word in a balanced set has seven ones. When the start is balanced, a and b count coordinate pairs in halves A and B that differ in every chosen tag-01 row. A uses positions 2, 4, 8, 9, 10, 12. B uses 3, 5, 6, 7, 11, 13. The bit on the right is position 0.</p>
+<p>Only the prefix masks, tags 01 or 10, full group closure and minimum distance six are enforced here. Additional words may have other weights. Labels and probe recovery are separate questions.</p></details>
+<footer>A law for extending V14 codes · Shafaet Brady Hussain · DOI 10.5281/zenodo.25859138. AI-assisted software, Apache-2.0. Runs locally with no network requests. Original V14 groups from Table 2 of DOI 10.5281/zenodo.25858095. See the companion preprint for proofs and references.</footer>
+</main><script>
+'use strict';
+const records=[{"k":0,"words":0,"d":2048,"starts":1,"next":{"425":2048},"supersets":[1,2048,435200,23961600,354355200,1344798720,1490780160,796262400,420249600,147456000,30965760,2949120],"terminal":[0,0,0,0,5990400,0,460062720,0,0,0,0,2949120],"largest_words":44,"to44":2949120,"reps":[],"prob":0.46912501150044505},{"k":1,"words":4,"d":425,"starts":2048,"next":{"162":200,"168":225},"supersets":[1,425,35100,692100,3283200,4367520,2721600,1641600,648000,151200,15840],"terminal":[0,0,0,11700,0,1347840,0,0,0,0,15840],"largest_words":44,"to44":15840,"reps":[1],"prob":0.46912501150044505},{"k":2,"words":8,"d":162,"starts":204800,"next":{"57":162},"supersets":[1,162,4617,26784,36288,18144,12096,5184,1296,144],"terminal":[0,0,81,0,18144,0,0,0,0,144],"largest_words":44,"to44":144,"reps":[1,381],"prob":0.33346524205249967},{"k":2,"words":8,"d":168,"starts":230400,"next":{"57":72,"64":96},"supersets":[1,168,5124,34560,64800,56448,40320,18432,4896,576],"terminal":[0,0,84,0,13824,0,0,0,0,576],"largest_words":44,"to44":576,"reps":[1,253],"prob":0.589711473231952},{"k":3,"words":12,"d":57,"starts":16588800,"next":{"0":1,"16":24,"19":32},"supersets":[1,57,496,896,560,448,224,64,8],"terminal":[0,1,0,448,0,0,0,0,8],"largest_words":44,"to44":8,"reps":[1,253,2861],"prob":0.33346524205249967},{"k":3,"words":12,"d":64,"starts":7372800,"next":{"0":1,"19":24,"24":36,"32":3},"supersets":[1,64,708,2028,2520,2184,1176,360,48],"terminal":[0,1,0,240,0,0,0,0,48],"largest_words":44,"to44":48,"reps":[1,253,1837],"prob":0.7818961466165414},{"k":4,"words":16,"d":0,"starts":5990400,"next":{},"supersets":[1],"terminal":[1],"largest_words":16,"to44":0,"reps":[1,253,1837,2001],"prob":0.0},{"k":4,"words":16,"d":16,"starts":99532800,"next":{"4":16},"supersets":[1,16,32],"terminal":[0,0,32],"largest_words":24,"to44":0,"reps":[1,253,2861,3417],"prob":0.0},{"k":4,"words":16,"d":19,"starts":176947200,"next":{"4":6,"7":12,"12":1},"supersets":[1,19,60,70,70,42,14,2],"terminal":[0,0,18,0,0,0,0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,2905],"prob":0.5939849624060151},{"k":4,"words":16,"d":24,"starts":66355200,"next":{"7":8,"8":8,"13":8},"supersets":[1,24,112,200,220,144,52,8],"terminal":[0,0,8,0,0,0,0,8],"largest_words":44,"to44":8,"reps":[1,253,1837,4953],"prob":0.9107142857142857},{"k":4,"words":16,"d":32,"starts":5529600,"next":{"12":8,"13":24},"supersets":[1,32,204,400,440,288,104,16],"terminal":[0,0,0,0,0,0,0,16],"largest_words":44,"to44":16,"reps":[1,253,1837,5061],"prob":1.0},{"k":5,"words":20,"d":4,"starts":530841600,"next":{"0":4},"supersets":[1,4],"terminal":[0,4],"largest_words":24,"to44":0,"reps":[1,253,1837,2905,6501],"prob":0.0},{"k":5,"words":20,"d":7,"starts":530841600,"next":{"0":1,"5":6},"supersets":[1,7,15,20,15,6,1],"terminal":[0,1,0,0,0,0,1],"largest_words":44,"to44":1,"reps":[1,253,1837,4953,3441],"prob":0.8571428571428571},{"k":5,"words":20,"d":8,"starts":106168320,"next":{"0":1,"5":2,"6":5},"supersets":[1,8,20,30,25,11,2],"terminal":[0,1,0,0,0,0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,4953,6453],"prob":0.875},{"k":5,"words":20,"d":12,"starts":44236800,"next":{"5":12},"supersets":[1,12,30,40,30,12,2],"terminal":[0,0,0,0,0,0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,5061,2905],"prob":1.0},{"k":5,"words":20,"d":13,"starts":132710400,"next":{"5":4,"6":8,"12":1},"supersets":[1,13,40,60,50,22,4],"terminal":[0,0,0,0,0,0,4],"largest_words":44,"to44":4,"reps":[1,253,1837,4953,5553],"prob":1.0},{"k":6,"words":24,"d":0,"starts":460062720,"next":{},"supersets":[1],"terminal":[1],"largest_words":24,"to44":0,"reps":[1,253,1837,4953,6453,6825],"prob":0.0},{"k":6,"words":24,"d":5,"starts":743178240,"next":{"4":5},"supersets":[1,5,10,10,5,1],"terminal":[0,0,0,0,0,1],"largest_words":44,"to44":1,"reps":[1,253,1837,4953,5553,3697],"prob":1.0},{"k":6,"words":24,"d":6,"starts":265420800,"next":{"4":2,"5":4},"supersets":[1,6,14,16,9,2],"terminal":[0,0,0,0,0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,4953,5553,7197],"prob":1.0},{"k":6,"words":24,"d":12,"starts":22118400,"next":{"4":4,"5":8},"supersets":[1,12,28,32,18,4],"terminal":[0,0,0,0,0,4],"largest_words":44,"to44":4,"reps":[1,253,1837,4953,5553,5829],"prob":1.0},{"k":7,"words":28,"d":4,"starts":619315200,"next":{"3":4},"supersets":[1,4,6,4,1],"terminal":[0,0,0,0,1],"largest_words":44,"to44":1,"reps":[1,253,1837,4953,5553,5829,3697],"prob":1.0},{"k":7,"words":28,"d":5,"starts":176947200,"next":{"3":2,"4":3},"supersets":[1,5,9,7,2],"terminal":[0,0,0,0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,4953,5553,5829,7197],"prob":1.0},{"k":8,"words":32,"d":3,"starts":353894400,"next":{"2":3},"supersets":[1,3,3,1],"terminal":[0,0,0,1],"largest_words":44,"to44":1,"reps":[1,253,1837,4953,5553,5829,7197,3697],"prob":1.0},{"k":8,"words":32,"d":4,"starts":66355200,"next":{"2":2,"3":2},"supersets":[1,4,5,2],"terminal":[0,0,0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,4953,5553,5829,7197,2965],"prob":1.0},{"k":9,"words":36,"d":2,"starts":132710400,"next":{"1":2},"supersets":[1,2,1],"terminal":[0,0,1],"largest_words":44,"to44":1,"reps":[1,253,1837,4953,5553,5829,7197,3697,2965],"prob":1.0},{"k":9,"words":36,"d":3,"starts":14745600,"next":{"1":2,"2":1},"supersets":[1,3,2],"terminal":[0,0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,4953,5553,5829,7197,2965,6825],"prob":1.0},{"k":10,"words":40,"d":1,"starts":29491200,"next":{"0":1},"supersets":[1,1],"terminal":[0,1],"largest_words":44,"to44":1,"reps":[1,253,1837,4953,5553,5829,7197,3697,2965,6825],"prob":1.0},{"k":10,"words":40,"d":2,"starts":1474560,"next":{"0":2},"supersets":[1,2],"terminal":[0,2],"largest_words":44,"to44":2,"reps":[1,253,1837,4953,5553,5829,7197,2965,6825,3529],"prob":1.0},{"k":11,"words":44,"d":0,"starts":2949120,"next":{},"supersets":[1],"terminal":[1],"largest_words":44,"to44":1,"reps":[1,253,1837,4953,5553,5829,7197,3697,2965,6825,3529],"prob":1.0}], balanceRows=[{"words":4,"identical_pairs":12,"smaller_separation_count":9,"larger_separation_count":9,"cores":72,"maxima":15840,"next_any":425,"next_balanced":81,"population":200,"example":[381]},{"words":8,"identical_pairs":4,"smaller_separation_count":5,"larger_separation_count":5,"cores":8,"maxima":576,"next_any":168,"next_balanced":32,"population":8100,"example":[381,7521]},{"words":12,"identical_pairs":1,"smaller_separation_count":2,"larger_separation_count":3,"cores":2,"maxima":48,"next_any":64,"next_balanced":13,"population":86400,"example":[381,7521,6745]},{"words":16,"identical_pairs":0,"smaller_separation_count":1,"larger_separation_count":1,"cores":1,"maxima":8,"next_any":24,"next_balanced":6,"population":259200,"example":[381,7521,6745,6541]},{"words":16,"identical_pairs":1,"smaller_separation_count":0,"larger_separation_count":3,"cores":2,"maxima":16,"next_any":32,"next_balanced":12,"population":21600,"example":[381,7521,6745,3629]},{"words":20,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":0,"cores":1,"maxima":2,"next_any":8,"next_balanced":5,"population":103680,"example":[381,7521,6745,6541,3285]},{"words":20,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":1,"cores":1,"maxima":4,"next_any":13,"next_balanced":5,"population":259200,"example":[381,7521,6745,6541,5305]},{"words":24,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":0,"cores":1,"maxima":2,"next_any":6,"next_balanced":4,"population":259200,"example":[381,7521,6745,6541,5305,4837]},{"words":24,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":1,"cores":1,"maxima":4,"next_any":12,"next_balanced":4,"population":43200,"example":[381,7521,6745,6541,5305,2993]},{"words":28,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":0,"cores":1,"maxima":2,"next_any":5,"next_balanced":3,"population":172800,"example":[381,7521,6745,6541,5305,4837,3629]},{"words":32,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":0,"cores":1,"maxima":2,"next_any":4,"next_balanced":2,"population":64800,"example":[381,7521,6745,6541,5305,4837,3629,3285]},{"words":36,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":0,"cores":1,"maxima":2,"next_any":3,"next_balanced":1,"population":14400,"example":[381,7521,6745,6541,5305,4837,3629,3285,2993]},{"words":40,"identical_pairs":0,"smaller_separation_count":0,"larger_separation_count":0,"cores":1,"maxima":2,"next_any":2,"next_balanced":0,"population":1440,"example":[381,7521,6745,6541,5305,4837,3629,3285,2993,1993]}];
+const original=[3629,7257,6325,4461,733,1465,2929,5857];
+const all=Array.from({length:2048},(_,i)=>4*i+1), M=0x3ffc, Q=0x1717;
+const wt=new Uint8Array(16384);
+for(let x=1;x<16384;x++)wt[x]=wt[x>>1]+(x&1);
+function orbit(x){return [x,x^M,x^Q,x^M^Q]}
+function norm(x){if((x&3)===2)x^=Q; return x>=8192?x^M:x}
+function balanced(x){return wt[x]===7&&wt[x^Q]===7}
+function ok(a,b){const t=a^b;return wt[t]>=6 && wt[t^M]>=6 && wt[t^Q]>=6 && wt[t^M^Q]>=6}
+function parse(v){
+ const a=[];
+ for(const s of v.trim().split(/[,;\s]+/).filter(Boolean)){
+   if(!/^\d+$/.test(s)||Number(s)>16383||![1,2].includes(Number(s)&3))throw Error('Use integers from 0 to 16383 with low bits 01 or 10.');
+   const x=norm(Number(s));
+   if(a.includes(x))throw Error('Two entries represent the same group. Keep only one word per group.');
+   for(const y of a)if(!ok(x,y))throw Error('Groups '+x+' and '+y+' have minimum distance '+Math.min(...orbit(x).map(z=>wt[z^y]))+'. Six is required.');
+   a.push(x);
+ }
+ return a
+}
+const lookup=(k,d)=>records.find(r=>r.k===k&&r.d===d);
+const fmt=n=>n.toLocaleString('en-US');
+function countPairs(S,half){
+ let eq=0,diff=0;
+ for(let i=0;i<6;i++)for(let j=0;j<i;j++){
+   const mask=(1<<half[i])|(1<<half[j]);
+   if(S.every(x=>wt[x&mask]===1))diff++;
+   if(S.every(x=>wt[x&mask]!==1))eq++;
+ }
+ return {eq,diff}
+}
+function inspect(S){
+ const L=all.filter(x=>S.every(y=>ok(x,y))),k=S.length;
+ const r=lookup(k,L.length);
+ if(!r)throw Error('Unknown state. Check the group list.');
+ const by={},moves=[];
+ for(const x of L){
+   let e=0;
+   for(const y of L)if(ok(x,y))e++;
+   const h=lookup(k+1,e);
+   if(!h)throw Error('Unknown next state.');
+   moves.push({x,e,h});
+   by[e]=(by[e]||0)+1
+ }
+ if(JSON.stringify(by)!==JSON.stringify(r.next))throw Error('Child degrees disagree with the transition table.');
+ moves.sort((a,b)=>b.e-a.e||a.x-b.x);
+ let core=0,a=0,b=0;
+ if(S.every(balanced)){
+   if(!k)core=1440;
+   else{
+    const A=countPairs(S,[2,4,8,9,10,12]),B=countPairs(S,[3,5,6,7,11,13]);
+    a=A.diff;b=B.diff;
+    core=k===1?72:k===2?8:k===3?2:k===4?1+A.eq+B.eq:1;
+    if(2*(1+a)*(1+b)*core+(k===1?1440:0)!==r.to44)throw Error('The balanced formula did not agree.');
+   }
+ }
+ return {r,moves,by,core,a,b}
+}
+function greedy(S){
+ const out=S.slice();
+ for(;;){
+   const m=inspect(out).moves[0];
+   if(!m)return out;
+   out.push(m.x)
+ }
+}
+const $=id=>document.getElementById(id);
+const cases=[['Original 32 words',original],['First 12 words by group order',original.slice(0,3)],['First 20 words by group order',original.slice(0,5)],['Empty start',[]],['Same counts · connected next graph',[1,253,2861,3417]],['Same counts · two components',[1,253,2861,7245]],...balanceRows.map(q=>['Balanced · '+q.words+' words · '+fmt(q.maxima)+' maxima',q.example]),...records.map(q=>['State ('+q.k+', '+q.d+') · '+q.words+' words',q.reps])];
+const preset=$('preset');
+preset.innerHTML='<option value="-1" disabled>Custom start</option>'+cases.map(([label],i)=>'<option value="'+i+'">'+label+'</option>').join('');
+let current=[],past=[],last;
+function setStart(S,save=true,idx=-1){
+ try{
+  const T=parse(S.join(' ')),q=inspect(T);
+  if(save && current.join(',')!==T.join(','))past.push(current.slice());
+  current=T;last=q;
+  $('reps').value=T.join(' ');preset.value=String(idx);$('err').textContent='';render();
+ }catch(e){$('err').textContent=e.message+' Results still show the last valid start.'}
+}
+function render(){
+ const {r,moves,by,core,a,b}=last;
+ $('original').innerHTML=original.map(x=>'<button data-toggle="'+x+'" aria-pressed="'+current.includes(x)+'" class="'+(current.includes(x)?'on':'')+'">'+x+'</button>').join('');
+ $('undo').disabled=!past.length;
+ $('go').disabled=$('random').disabled=!moves.length;
+ $('metrics').innerHTML=[['Words selected',r.words],['Legal next groups',r.d],['Largest size',r.largest_words],['44-word supersets',r.to44]].map(([t,v])=>'<div><span>'+t+'</span><strong>'+fmt(v)+'</strong></div>').join('');
+ let text='<b>State ('+r.k+', '+r.d+')</b> &nbsp; ';
+ if(!r.k)text+='All '+fmt(core)+' balanced cores and all 44-word sets are open.';
+ else if(core)text+='Balanced start with <b>'+fmt(core)+'</b> possible 40-word core'+(core===1?'':'s')+'. Separated pairs give a = '+a+' and b = '+b+'. The 44-word count is 2 × '+(1+a)+' × '+(1+b)+' × '+core+(r.k===1?' + 1,440':'')+' = <b>'+fmt(r.to44)+'</b>.';
+ else if(!r.to44)text+='This start cannot reach 44. Its largest possible size is '+r.largest_words+' words.';
+ else if(r.words===44)text+='Maximum reached. The finished set counts itself once.';
+ else text+='This start includes other weights. A balanced core cannot contain it. A 44-word extension remains possible.';
+ $('story').innerHTML=text;$('story').className=r.to44?'':'bad';
+ const choices=Object.keys(by).map(Number).sort((a,b)=>b-a);
+ $('hint').textContent=moves.length?'Groups are sorted by the number of choices they leave. Try one representative of each outcome below.':'No group can be added. Use Undo or remove a group to try another branch.';
+ $('choices').innerHTML=choices.map((e,i)=>{
+    const {x,h}=moves.find(m=>m.e===e);
+    return '<div class="choice"><div><b>'+fmt(by[e])+(by[e]===1?' move leaves ':' moves leave ')+fmt(e)+'</b><small class="'+(h.to44?'':'warning')+'">'+(h.to44?fmt(h.to44)+' ways to reach 44':'Stops by '+h.largest_words+' words')+(i===0?' · Greedy':'')+'</small></div><button data-add="'+x+'">Add '+x+'</button></div>'
+ }).join('');
+ $('odds').textContent='Chance of reaching 44 by choosing each next group uniformly at random from here is '+(100*r.prob).toFixed(2)+'%.';
+ const mx=Math.max(...r.supersets);
+ $('chart').innerHTML='<thead><tr><th>Words</th><th>All sets</th><th>Terminal</th></tr></thead><tbody>'+r.supersets.map((v,i)=>'<tr><td>'+(r.words+4*i)+'</td><td style="--pct:'+(100*Math.log1p(v)/Math.log1p(mx))+'%">'+fmt(v)+'</td><td>'+fmt(r.terminal[i])+'</td></tr>').join('')+'</tbody>';
+ $('listtitle').textContent='All legal next groups ('+fmt(r.d)+')';
+ $('list').innerHTML=moves.length?'<table><thead><tr><th>Representative</th><th>Group balanced</th><th>Next d</th><th>44s</th><th>Add</th></tr></thead><tbody>'+moves.map(({x,e,h})=>'<tr><td>'+x+'</td><td>'+(balanced(x)?'Yes':'No')+'</td><td>'+e+'</td><td>'+fmt(h.to44)+'</td><td><button data-add="'+x+'">Add '+x+'</button></td></tr>').join('')+'</tbody></table>':'No legal additions.';
+ $('words').innerHTML=current.length?'<table><tr><th>Group</th><th>Word</th><th>With M</th><th>With Q</th><th>With M and Q</th><th>Remove</th></tr>'+current.map(x=>'<tr><td>'+x+'</td>'+orbit(x).map(y=>'<td><code>'+y.toString(2).padStart(14,'0')+'</code></td>').join('')+'<td><button data-toggle="'+x+'">Remove '+x+'</button></td></tr>').join('')+'</table>':'No groups selected.';
+}
+preset.onchange=()=>setStart(cases[Number(preset.value)][1],true,Number(preset.value));
+$('entry').onsubmit=e=>{e.preventDefault();try{setStart(parse($('reps').value))}catch(err){$('err').textContent=err.message+' Results still show the last valid start.'}};
+$('clear').onclick=()=>setStart([]);
+$('undo').onclick=()=>{if(past.length)setStart(past.pop(),false)};
+$('go').onclick=()=>setStart(greedy(current));
+$('random').onclick=()=>{if(last.moves.length)setStart([...current,last.moves[Math.floor(Math.random()*last.moves.length)].x])};
+document.addEventListener('click',e=>{
+ if(e.target.dataset.add)setStart([...current,Number(e.target.dataset.add)]);
+ if(e.target.dataset.toggle){const x=Number(e.target.dataset.toggle);setStart(current.includes(x)?current.filter(y=>y!==x):[...current,x])}
+});
+setStart(original.slice(0,3),false,1);
+</script></body></html>
+
