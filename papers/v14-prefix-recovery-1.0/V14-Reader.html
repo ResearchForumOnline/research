@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>V14 prefix reader | Erasure recovery and burst detection</title><meta name="description" content="Erase readings from a V14 word. Compare guaranteed label and whole-word recovery at burst widths eight and nine. A reproducible example by Shafaet Brady Hussain.">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:#f5f5ee;color:#183443}main{margin:0 auto;max-width:1070px;padding:32px 4%}header,footer{border-block:1px solid #b4c2c4;padding:12px 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:9px;font-size:.89rem}a{color:#04645e}header strong,small{letter-spacing:.09em;text-transform:uppercase;font-size:.75rem;color:#04645e}h1{font:normal clamp(2.3rem,6vw,4rem)/1 Georgia;margin:.6em 0 .3em;letter-spacing:-.04em}p{max-width:78ch}h2{font:normal 1.55rem Georgia;margin:22px 0 4px}section{background:white;border:1px solid #cdd7d6;padding:20px;border-radius:12px;margin:20px 0}.controls{display:flex;flex-wrap:wrap;align-items:end;gap:15px}label{display:grid;gap:4px;font-weight:600}select,button{color:#193743;background:white;border:1px solid #9aaeb0;padding:.59em;border-radius:6px;font-size:1rem;font-family:inherit;max-width:100%}button,select,input{cursor:pointer}button:hover{background:#e5f7f5}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #247dbe;outline-offset:3px}input{accent-color:#007a6b;height:36px}#cells{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;margin:20px 0}#cells button{display:grid;min-width:0;gap:5px;padding:7px 0;font-size:.83rem;background:#006d66;color:white;border:1px solid #005d57}#cells b{font-size:1.5rem}#cells button[aria-pressed=true]{background:#fff0de;border:2px dashed #934418;color:#883715}#cells button:disabled{background:#ecf0f0;color:#546670;border:1px solid #dce3e3;cursor:default}.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.cards div{background:#eff6f5;padding:14px;border-radius:8px}.cards strong{display:block;font:normal 1.7rem Georgia}.cards span{font-size:.92rem}.muted{font-size:.87rem;color:#53636a}.actions{display:flex;gap:6px;flex-wrap:wrap}.key{background:#183443;color:white}.key:hover{background:#164f57}#possible{font-family:monospace;font-size:.95rem;overflow-wrap:anywhere}details{margin:16px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;text-align:left;width:100%;font-variant-numeric:tabular-nums}td,th{padding:5px 8px;border-bottom:1px solid #dce3e3;text-align:center}th:first-child{text-align:left}.scroll{overflow:auto}
+@media(max-width:710px){.cards{grid-template-columns:1fr}#cells{grid-template-columns:repeat(7,minmax(0,1fr))}section{padding:12px}main{padding:18px 3.5%}.controls label{width:100%}td,th{padding:3px 5px}footer{display:grid}}
+</style></head>
+<body><main><header><strong>TalkToAi &nbsp; / &nbsp; V14 research</strong><span>32 words &nbsp; · &nbsp; 14 slots &nbsp; · &nbsp; 6 labels</span></header>
+<h1>When can you know the label?</h1>
+<p>Try reading a word one slot at a time. Tap any visible bit to mark it missing. The reader checks every possible word and reports exactly what you can still infer.</p>
+<section><div class="controls">
+<label>Reading order<select id="layout"><option>9 slots · joint optimum</option><option>9 slots · label optimum</option><option>8 slots · profile A</option><option>8 slots · profile B</option><option>8 slots · word profile C</option><option>Original coordinate order</option></select></label>
+<label>Sent row<select id="row"></select></label>
+<label>First <output id="len">7 of 14 slots</output><input id="prefix" type="range" min="0" max="14" value="7"></label><button id="reset">Restore all</button></div>
+<div id="cells" aria-label="Arrival slots"></div><p class="muted">Each tile shows the arrival slot, the reading and its original coordinate. A question mark means a known erasure. A dash means the slot has yet to arrive.</p>
+<div class="actions"><button class="key" id="try">Try the ambiguous pair</button><button id="next">Read one more</button><button id="three">Try three losses</button></div>
+<div aria-live="polite"><h2 id="outcome"></h2><div class="cards" id="cards"></div><p id="possible"></p></div></section>
+<h2>How many slots guarantee a decision?</h2><p id="width"></p><div class="scroll"><table id="guarantees"></table></div>
+<p class="muted">Each entry is the earliest prefix that works for every input and every erased set up to the indicated size. The example above can resolve sooner. A burst guarantee applies only to the full ordered word.</p>
+<details><summary>What is the calculation?</summary><p>Coordinate zero is the least significant bit. Write b(i) for coordinate i. The label is three times the XOR of bits 10 and 11, plus bit 0, plus the XOR of bits 11 and 12. The additions are ordinary integer additions. This label is calculated before any information about a later write is known.</p><p>For each prefix, count the visible differences for every pair of rows that have distinct labels. The minimum must exceed the erasure allowance. Whole-word recovery uses every distinct pair. A layout detects bursts of width w if every pair differs on at least one position outside each possible w-slot window.</p></details>
+<p>Start with the ambiguous pair. Rows 2 and 6 agree on every surviving reading after slot 7. Read one more slot to see how a single extra bit separates them. In the three-loss example the label survives even though the word is ambiguous.</p>
+<footer><span>Shafaet Brady Hussain · 2027 · Works offline</span><a href="https://doi.org/10.5281/zenodo.25859343">Read the preprint</a><a href="https://github.com/ResearchForumOnline/research/tree/main/papers/v14-prefix-recovery-1.0">Reproduce the counts</a></footer></main>
+<script>
+"use strict";
+const W=[3629,7257,6325,4461,733,1465,2929,5857,6458,2894,4002,1658,5578,4782,7270,502,15882,9114,11602,10806,14726,12382,13490,9926,10525,13453,14917,15649,11921,10057,9125,12753];
+const orders=[[12,10,0,11,5,3,4,6,8,9,2,1,7,13],[10,12,0,11,5,3,4,6,8,2,9,1,7,13],[0,10,12,11,3,4,6,5,8,2,9,1,7,13],[2,0,3,5,9,7,6,11,13,1,10,4,8,12],[2,5,0,7,9,3,12,4,6,11,1,10,8,13],[0,1,2,3,4,5,6,7,8,9,10,11,12,13]];
+const label=x=>3*((x>>10^x>>11)&1)+(x&1)+((x>>11^x>>12)&1);
+const pop=x=>{let n=0;for(;x;x&=x-1)n++;return n};
+const mask=a=>a.reduce((m,i)=>m|1<<i,0);
+function analyse(o){
+ let delta=[],labels=[],words=[],width=14;
+ for(let i=0;i<W.length;i++)for(let j=0;j<i;j++){
+  let x=W[i]^W[j], slots=o.map((c,k)=>x>>c&1?k:-1).filter(k=>k>=0);
+  width=Math.min(width,slots[slots.length-1]-slots[0]);
+  delta.push([x,label(W[i])!==label(W[j])]);
+ }
+ for(let t=0;t<=14;t++){
+  const m=mask(o.slice(0,t));let l=15,w=15;
+  for(const [x,y] of delta){let d=pop(m&x);w=Math.min(w,d);if(y)l=Math.min(l,d)}
+  if(l>labels.length)labels.push(t);if(w>words.length)words.push(t)
+ }
+ return {labels,words,width}
+}
+function decode(o,t,i,lost){
+ let visible=mask(o.slice(0,t).filter(k=>!lost.has(k)));
+ let rows=W.map((x,j)=>j).filter(j=>!((W[j]^W[i])&visible));
+ let labs=[...new Set(rows.map(k=>label(W[k])))].sort();
+ return {rows,labs}
+}
+const get=id=>document.getElementById(id);
+const lost=new Set();
+W.forEach((x,i)=>get("row").add(new Option(i+" · "+x,i)));
+function render(){
+ let o=orders[get('layout').selectedIndex],i=+get('row').value,t=+get('prefix').value;
+ let n=o.slice(0,t).filter(k=>lost.has(k)).length;
+ get("len").value=t+" of 14 slots";get("next").disabled=t===14;
+ get("cells").replaceChildren(...o.map((k,j)=>{
+  const b=document.createElement("button"),shown=j<t,erased=shown&&lost.has(k);
+  let sym=shown?(erased?"?":W[i]>>k&1):"–";
+  b.innerHTML="<span>"+(j+1)+"</span><b>"+sym+"</b><span>b"+k+"</span>";
+  b.disabled=!shown;b.setAttribute("aria-label","Slot "+(j+1)+", coordinate "+k+", "+(erased?"erased":sym));
+  b.setAttribute("aria-pressed",String(erased));b.onclick=()=>{if(lost.has(k))lost.delete(k);else lost.add(k);render();get('cells').children[j].focus()};return b
+ }));
+ let {rows,labs}=decode(o,t,i,lost),{width,labels,words}=analyse(o);
+ get("outcome").textContent=rows.length===1?"The entire word is determined.":labs.length===1?"The label is known. The word is still ambiguous.":"More than one label is possible.";
+ get("cards").innerHTML=[["Surviving readings",(t-n)+" / "+t,n+" marked missing"],["Possible labels",labs.join(", "),labs.length===1?"Unique label":"Keep reading"],["Possible words",rows.length,rows.length===1?"Row "+rows[0]:"Compatible with all readings"]].map(([a,b,c])=>"<div><small>"+a+"</small><strong>"+b+"</strong><span>"+c+"</span></div>").join("");
+ get("possible").textContent="Compatible rows · "+rows.join(", ");
+ get("width").textContent="This order detects every non-wrapping burst spanning at most "+width+" slots.";
+ get("guarantees").innerHTML=[["Known erasures",[0,1,2,3,4,5]],["Label",labels],["Whole word",words]].map(([h,a])=>"<tr><th scope='row'>"+h+"</th>"+a.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("");
+}
+function example(i,t,a){get("layout").selectedIndex=0;get("row").value=i;get("prefix").value=t;lost.clear();a.forEach(v=>lost.add(v));render()}
+get("row").onchange=render;get("prefix").oninput=render;get("layout").onchange=()=>{lost.clear();render()};
+get("reset").onclick=()=>{lost.clear();render()};get("next").onclick=()=>{get('prefix').value=+get('prefix').value+1;render()};
+get("try").onclick=()=>example(2,7,[12]);get("three").onclick=()=>example(2,11,[12,0,9]);example(2,7,[12]);
+</script></body></html>

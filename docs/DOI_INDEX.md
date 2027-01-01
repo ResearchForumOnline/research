@@ -14,6 +14,7 @@ Each DOI below identifies the version listed here. For a result from a collectio
 
 | Preprint | Replication files | Archived version |
 | --- | --- | --- |
+| [Prefix Recovery in V14 under Erasures and Burst Constraints](../papers/v14-prefix-recovery-1.0/V14-Prefix-Recovery.pdf) | [Reader and proofs](../papers/v14-prefix-recovery-1.0/) | 2027-01-01 · [10.5281/zenodo.25859343](https://doi.org/10.5281/zenodo.25859343) |
 | [Verifying V14 burst detection and the six-label minimum](../papers/v14-verification-1.0/V14-verification.pdf) · [Academia.edu](https://www.academia.edu/185194299/Verifying_V14_burst_detection_and_the_six_label_minimum) | [Proof and replication](../papers/v14-verification-1.0/) · [Interactive example](https://talktoai.org/research/v14-verification/) | 2026-12-30 · [10.5281/zenodo.25809432](https://doi.org/10.5281/zenodo.25809432) |
 | [Six labels suffice for exact direction scores from V14 differences](../papers/zmath-directions-1.0/ZMath-Directions.pdf) | [Proof and replay](../papers/zmath-directions-1.0/) | 2026-12-23 · [10.5281/zenodo.25567741](https://doi.org/10.5281/zenodo.25567741) |
 | [Optimal nine-bit burst detection in two 42-word constant-weight codes](../papers/v14-burst-classification-1.0/V14.pdf) | [Source and checks](../papers/v14-burst-classification-1.0/) | 2026-12-23 · [10.5281/zenodo.25561897](https://doi.org/10.5281/zenodo.25561897) |

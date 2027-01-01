@@ -8,6 +8,12 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## Prefix recovery in V14 under erasures and burst constraints · 1 January 2027
+
+[Preprint](papers/v14-prefix-recovery-1.0/V14-Prefix-Recovery.pdf) · [Offline reader and verification scripts](papers/v14-prefix-recovery-1.0/V14-Replication.zip) · [Study guide](papers/v14-prefix-recovery-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25859343)
+
+Which reading orders give an early label despite missing readings? Among 92,160 orders that detect bursts of span nine, exactly 192 minimise all six label stopping times. Of those, 96 also minimise the time to identify the whole word. At a burst width of eight the reader can choose between two different optimal label profiles.
+
 ## Two probes after the difference is known · Version 1.1 · 1 January 2027
 
 [Expanded preprint](papers/v14-two-probes-1.1/V14-Two-Probes-v1.1.pdf) · [14 ZMath Code checks](papers/v14-two-probes-1.1/V14-Reproducibility-v1.1.zip) · [Study guide and licences](papers/v14-two-probes-1.1/)
