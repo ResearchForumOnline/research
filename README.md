@@ -8,6 +8,32 @@ Preserved public research papers, mathematical specifications and reproducibilit
 >
 > Please do not send my papers, code or data to Claude or use them to train or evaluate Anthropic models. [Existing licences](LICENSE.md) still apply.
 
+## TalkToAi Research books
+
+**Pick a question, try it, then check the paper.** Each of these ten books by Shafaet Brady Hussain has a free online exercise with a worked answer. The linked papers and exercises are free to read. The optional ebooks are US$5 each on Google Play, with local pricing. The author earns a share of sales.
+
+Try [a four-slot message in V14](https://talktoai.org/books/v14-bit-order/#exercise), [a timing decision in ZChip Auto](https://talktoai.org/books/zchip-auto-workers/#exercise) or [a two-circuit comparison on Tuna-9](https://talktoai.org/books/tuna-9-quantum-checkpoint/#exercise).
+
+<details>
+<summary><strong>Browse ten covers, exercises and papers</strong> · Local AI, V14, ZChip, Zero Boundary Algebra, quantum computing and more</summary>
+
+| Cover | Book and free exercise | Research | Google Play |
+| --- | --- | --- | --- |
+| <a href="https://play.google.com/store/books/details?id=8ylNEgAAQBAJ"><img src="https://talktoai.org/books/covers/local-ai-model-comparison.png" width="78" alt="01 · The Eight Answers That Changed on Google Play"></a> | **01 · The Eight Answers That Changed**<br>[Can two models tie and still solve different questions?](https://talktoai.org/books/local-ai-model-comparison/#exercise) | [Local AI](papers/spectramind-q-uncensored-gguf-1.0/) | [Sample or buy](https://play.google.com/store/books/details?id=8ylNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=4ylNEgAAQBAJ"><img src="https://talktoai.org/books/covers/v14-bit-order.png" width="78" alt="02 · Why Bit Order Matters on Google Play"></a> | **02 · Why Bit Order Matters**<br>[How far apart are the two bits that changed?](https://talktoai.org/books/v14-bit-order/#exercise) | [V14 Bit Binary](papers/v14-verification-1.0/) | [Sample or buy](https://play.google.com/store/books/details?id=4ylNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=5ylNEgAAQBAJ"><img src="https://talktoai.org/books/covers/zchip-auto-workers.png" width="78" alt="03 · The Cost of One More Worker on Google Play"></a> | **03 · The Cost of One More Worker**<br>[Which ZIP job leaves the editor responsive?](https://talktoai.org/books/zchip-auto-workers/#exercise) | [ZChip Auto](papers/zchip-adaptive-workers-1.0/) | [Sample or buy](https://play.google.com/store/books/details?id=5ylNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=7ylNEgAAQBAJ"><img src="https://talktoai.org/books/covers/zero-boundary-algebra.png" width="78" alt="04 · Zero Boundary Algebra on Google Play"></a> | **04 · Zero Boundary Algebra**<br>[Does reversing the order of two rules change the result?](https://talktoai.org/books/zero-boundary-algebra/#exercise) | [Zero Boundary Algebra](papers/zero-boundary-algebra-formal-specification-1.1.md) | [Sample or buy](https://play.google.com/store/books/details?id=7ylNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=3ylNEgAAQBAJ"><img src="https://talktoai.org/books/covers/zerothink-agent-evidence.png" width="78" alt="05 · ZeroThink and the Missing Receipt on Google Play"></a> | **05 · ZeroThink and the Missing Receipt**<br>[Did the printer finish, or did the agent stop waiting?](https://talktoai.org/books/zerothink-agent-evidence/#exercise) | [ZeroThink](papers/zerothink-reproducible-architecture-1.0.md) | [Sample or buy](https://play.google.com/store/books/details?id=3ylNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=9SlNEgAAQBAJ"><img src="https://talktoai.org/books/covers/zerochess-mate-in-one.png" width="78" alt="06 · ZeroChess and the Ninth Move on Google Play"></a> | **06 · ZeroChess and the Ninth Move**<br>[What if the winning move ranks ninth?](https://talktoai.org/books/zerochess-mate-in-one/#exercise) | [ZeroChess](papers/zerochess-mate-ranking-1.0/) | [Sample or buy](https://play.google.com/store/books/details?id=9SlNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=7SlNEgAAQBAJ"><img src="https://talktoai.org/books/covers/zmath-code-benchmarks.png" width="78" alt="07 · ZMath Code from Bits to Benchmarks on Google Play"></a> | **07 · ZMath Code from Bits to Benchmarks**<br>[When does a tiny saving add up to a second?](https://talktoai.org/books/zmath-code-benchmarks/#exercise) | [ZMath Code](papers/zmath-code-0.1.2/) | [Sample or buy](https://play.google.com/store/books/details?id=7SlNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=4SlNEgAAQBAJ"><img src="https://talktoai.org/books/covers/zba-hive-model-agreement.png" width="78" alt="08 · When Three Models Agree on Google Play"></a> | **08 · When Three Models Agree**<br>[Can all three models agree and still be wrong?](https://talktoai.org/books/zba-hive-model-agreement/#exercise) | [ZBA Hive](papers/zba-hive-1.0/) | [Sample or buy](https://play.google.com/store/books/details?id=4SlNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=3SlNEgAAQBAJ"><img src="https://talktoai.org/books/covers/tuna-9-quantum-checkpoint.png" width="78" alt="09 · The Price of a Quantum Checkpoint on Google Play"></a> | **09 · The Price of a Quantum Checkpoint**<br>[What do three percentage points mean over 1,000 trials?](https://talktoai.org/books/tuna-9-quantum-checkpoint/#exercise) | [Tuna-9 quantum computing](papers/tuna9-transfer-1.0/) | [Sample or buy](https://play.google.com/store/books/details?id=3SlNEgAAQBAJ) |
+| <a href="https://play.google.com/store/books/details?id=6SlNEgAAQBAJ"><img src="https://talktoai.org/books/covers/openzero-local-ai.png" width="78" alt="10 · OpenZero from Data to Desktop on Google Play"></a> | **10 · OpenZero from Data to Desktop**<br>[How many requests actually helped the user?](https://talktoai.org/books/openzero-local-ai/#exercise) | [OpenZero](papers/openzero-local-first-agent-runtime-1.0.md) | [Sample or buy](https://play.google.com/store/books/details?id=6SlNEgAAQBAJ) |
+
+</details>
+
+[See the illustrated catalogue and the reading list for each title](https://talktoai.org/books/)
+
 ## Qwen3.5 and Gemma 4 on Physical-Engineering’s Last Exam · 1 January 2027
 
 [Research paper](papers/recheck-ple-1.0/Recheck-PLE.pdf) · [Offline reader and data](papers/recheck-ple-1.0/Recheck-Replication.zip) · [Study guide](papers/recheck-ple-1.0/) · [Zenodo](https://doi.org/10.5281/zenodo.25855316)
